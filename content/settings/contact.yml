@@ -6,6 +6,8 @@ signInUrl: https://webuat.neoffice.app/
 demoUrl: /schedule-demo/
 calendlyUrl: https://calendly.com/neoffice_demo/neoffice-demo
 email: sales@neoffice.ai
+# WhatsApp Business number with country code, digits only (e.g. 919876543210). Leave empty to hide the WhatsApp button.
+whatsapp: ''
 phones:
   - +91 93 5377 6558
   - +91 80 7330 2920

@@ -12,7 +12,7 @@ import { site } from "@/lib/content";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://neoffice.ai"),
-  title: { default: "Best Hybrid Workplace Management Solution | NeOffice", template: "%s" },
+  title: { default: "NeOffice | The Workplace OS", template: "%s" },
   openGraph: { siteName: "NeOffice", locale: "en_GB", type: "website" },
   icons: { icon: "/wp-content/uploads/2022/03/cropped-Group-6114-270x270.png" },
 };
@@ -27,6 +27,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <PreFooter site={s} />
         <Footer site={s} />
+        {s.whatsapp ? (
+          <a className="whatsapp-float" href={`https://wa.me/${s.whatsapp.replace(/\D/g, "")}`} target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+            <i className="fab fa-whatsapp" />
+          </a>
+        ) : null}
         <CookieBanner title={s.cookie.title} text={s.cookie.text} />
       </body>
     </html>
