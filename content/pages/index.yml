@@ -1,8 +1,8 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
-title: Best Hybrid Workplace Management Solution | NeOffice
+title: 'NeOffice | The Workplace OS: Employee Transport, Seats, Visitors & Cafeteria'
 description: >-
-  NeOffice offers Hybrid Workplace Solution designed to simplify desk booking and meeting room booking tools for
-  flexible workplace management
+  NeOffice is the workplace OS: employee transport, seat and meeting room booking, visitor management, parking and
+  cafeteria on one super app, with NEO AI.
 url: /
 sections:
   - type: section
@@ -34,7 +34,7 @@ sections:
         items:
           - type: heading
             tag: h1
-            text: Work Better, Every day,<br> with our Workspace Management Solution
+            text: The Workplace OS,<br> from the commute to the desk
             id: 3875b58
             css:
               ' > .wc':
@@ -46,7 +46,9 @@ sections:
                 t: font-size:27px;line-height:30px
                 m: font-size:20px;line-height:30px
           - type: text
-            html: "<p>Manage your hybrid workspace with ease and complete control. Empower your employees to \_book the facilities they need - seats, car park, meeting room, employee transport on one single app</p>"
+            html: >-
+              <p>NeOffice runs your workplace on one platform. Plan employee transport, book seats and meeting rooms,
+              welcome visitors, manage parking and run the cafeteria, all from one super app with NEO AI.</p>
             id: 43f2b77
             css:
               self:
@@ -130,7 +132,7 @@ sections:
         items:
           - type: heading
             tag: h2
-            text: We provide you with Hybrid Workspace Solutions that help create employee delight
+            text: One super app for every part of the working day
             id: caf750b
             css:
               self:
@@ -146,9 +148,8 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p><span style="white-space: pre-wrap;">Empower your employees to choose what they need at office. Book
-              office desks, meeting rooms for collaborative work or inviting a client, all on a single interface. Book
-              anytime from anywhere.</span></p>
+              <p>From the cab that brings employees in, to the seat, meeting room and meal waiting for them, NeOffice
+              connects it all. One size does not fit all, so every module is fully customizable to your needs.</p>
             id: 203119e
             css:
               self:
@@ -184,15 +185,15 @@ sections:
                     m: padding:0 0 0 0;margin:0 0 25px 0
                 items:
                   - type: image
-                    src: /wp-content/uploads/2022/06/desk-booking.gif
-                    alt: desk-booking
+                    src: /wp-content/uploads/2023/01/Employee_Transport.webp
+                    alt: Employee transport management
                     id: c02d645
                     css:
                       ' > .wc':
                         d: margin:0 0 0 0;padding:0 0 0 0
                   - type: heading
                     tag: h4
-                    text: Desk Booking
+                    text: Employee Transport
                     id: 34f051f
                     css:
                       ' > .wc':
@@ -203,8 +204,8 @@ sections:
                         t: font-size:16px
                   - type: text
                     html: >-
-                      <p>Book desks or cubicles with the help of real-time floor plans on any preferred date, time or
-                      location.</p>
+                      <p>Shift transport, airport transfers and on-call booking, with intelligent routing, live tracking
+                      and SOS safety features.</p>
                     id: ce279ea
                     css:
                       self:
@@ -214,7 +215,7 @@ sections:
                         t: margin:0 0 0 0;padding:0 1px 0 10px
                   - type: button
                     text: Read More
-                    link: /workspace/desk-booking-software/
+                    link: /employee-transport-management-system/
                     size: sm
                     icon: fas fa-arrow-right
                     iconAlign: right
@@ -247,7 +248,7 @@ sections:
                         d: margin:0 -2px 0 -2px;padding:0 -3px 0 -3px
                   - type: heading
                     tag: h4
-                    text: Meeting Room Booking
+                    text: Seat & Meeting Room Booking
                     id: 456cf47
                     css:
                       ' > .wc':
@@ -258,8 +259,8 @@ sections:
                         t: font-size:16px
                   - type: text
                     html: >-
-                      Book a meeting space of your choice, invite your colleagues via calendar, mobile or web in a
-                      jiffy.
+                      Hybrid rostering, hot desking and meeting rooms on a digital floor plan, with Outlook and Teams
+                      calendar integration.
                     id: 2faae6e
                     css:
                       self:
@@ -269,7 +270,7 @@ sections:
                         t: margin:0 0 0 0;padding:0 25px 0 10px
                   - type: button
                     text: Read More
-                    link: /workspace/meeting-room-booking-software/
+                    link: /workspace/desk-booking-software/
                     size: sm
                     icon: fas fa-arrow-right
                     iconAlign: right
@@ -312,7 +313,9 @@ sections:
                         d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:700
                         t: font-size:16px
                   - type: text
-                    html: Create delightful experiences for your guests with our simple, contactless solutions.
+                    html: >-
+                      Custom sign-in, visitor screening, photo capture, badge printing and instant host notifications,
+                      with QR code self check-in.
                     id: '0705060'
                     css:
                       self:
@@ -356,7 +359,7 @@ sections:
         items:
           - type: heading
             tag: h2
-            text: Clients who have trusted us for their Workplace Automation
+            text: Trusted by leading companies across industries
             id: e7c6c75
             css:
               self:
@@ -372,7 +375,10 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: image
             src: /wp-content/uploads/clients/clients-grid.webp
-            alt: 'Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN, Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines, TravelsWorld, Tredence, Servion'
+            alt: >-
+              Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN,
+              Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines,
+              TravelsWorld, Tredence, Servion
             id: '5257e74'
   - type: section
     id: '2528612'
@@ -396,7 +402,7 @@ sections:
         items:
           - type: heading
             tag: h5
-            text: Freedom to choose where &amp; when to work
+            text: Built for scale
             id: '7867670'
             css:
               self:
@@ -410,8 +416,8 @@ sections:
                 m: font-size:20px;line-height:1.3em
           - type: text
             html: >-
-              <p><span style="white-space: pre-wrap;">Intuitive Features which help employees plan their work schedules
-              to maximize productivity.</span></p>
+              <p>More than 250,000 users served across cities in India, 15+ years of expertise, and a presence in India
+              and Malaysia.</p>
             id: 9c53d24
             css:
               self:
@@ -461,7 +467,7 @@ sections:
                     t: padding:0 0 0 0;margin:0 0 0 0;align-content:center
                 items:
                   - type: image
-                    src: /wp-content/uploads/2022/01/Group-5947.png
+                    src: /wp-content/uploads/2022/01/Group-5413.png
                     alt: Seat-scheduling-rostering-in-hybrid-workplace-solution
                     id: e19e6a8
                     css:
@@ -476,7 +482,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: span
-                    text: Desk Booking
+                    text: Employee Transport
                     id: dc7c114
                     css:
                       self:
@@ -507,7 +513,7 @@ sections:
                     t: padding:0 0 0 0;margin:0 0 0 0;align-content:center
                 items:
                   - type: image
-                    src: /wp-content/uploads/2022/01/Frame-5410.png
+                    src: /wp-content/uploads/2022/01/Group-5947.png
                     alt: Seat-Hot-desking-hoteling​
                     id: e72f913
                     css:
@@ -522,7 +528,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: span
-                    text: Seat Scheduling
+                    text: On-Call & Airport Transfers
                     id: 067c93e
                     css:
                       self:
@@ -553,7 +559,7 @@ sections:
                     t: padding:0 0 0 0;margin:0 0 0 0;align-content:center
                 items:
                   - type: image
-                    src: /wp-content/uploads/2022/01/Group-5411-1.png
+                    src: /wp-content/uploads/2022/01/Frame-5410.png
                     alt: Parking-slot-booking-in-hybrid-workplace-solution
                     id: 3d1fa74
                     css:
@@ -568,7 +574,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: p
-                    text: Car Park Booking
+                    text: Seat Booking & Rostering
                     id: bd10ee7
                     css:
                       self:
@@ -614,7 +620,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: p
-                    text: Meeting Room
+                    text: Meeting Rooms
                     id: a05f806
                     css:
                       self:
@@ -660,7 +666,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: p
-                    text: Visitor Management System
+                    text: Visitor Management
                     id: 6b21833
                     css:
                       self:
@@ -691,7 +697,7 @@ sections:
                     t: padding:0 0 0 0;margin:0 0 0 0
                 items:
                   - type: image
-                    src: /wp-content/uploads/2022/01/Group-5413.png
+                    src: /wp-content/uploads/2022/01/Group-5411-1.png
                     alt: Team-planner​
                     id: 8728ea1
                     css:
@@ -706,7 +712,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: p
-                    text: Employee Transport Automation
+                    text: Parking Management
                     id: 12fd99b
                     css:
                       self:
@@ -752,7 +758,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: p
-                    text: On-Demand Travel
+                    text: Cafeteria Meal Booking
                     id: d52a161
                     css:
                       self:
@@ -809,7 +815,7 @@ sections:
         items:
           - type: heading
             tag: h6
-            text: 3 Simple ways  to Book your Workspace with a single click anytime, anywhere
+            text: 3 simple ways to book, anytime, anywhere
             id: 55f88fa
             css:
               self:
@@ -882,7 +888,7 @@ sections:
                 items:
                   - type: heading
                     tag: h6
-                    text: Complete your booking in a few clicks on our webapp.
+                    text: Complete your booking in a few clicks on our web app.
                     id: 0376dbc
                     css:
                       self:
@@ -976,7 +982,7 @@ sections:
                 items:
                   - type: heading
                     tag: h6
-                    text: Book via Slack, Microsoft Teams, integration with Outlook & Google Calendar available.
+                    text: Book straight from your Outlook and Teams calendar.
                     id: '1650475'
                     css:
                       self:
@@ -1079,7 +1085,7 @@ sections:
         items:
           - type: heading
             tag: h3
-            text: Essential features of NeOffice to help manage your Hybrid workplace solution
+            text: Essential features of the NeOffice platform
             id: fc3cc2a
             css:
               self:
@@ -1121,8 +1127,8 @@ sections:
                 d: width:20%
                 m: width:18%
           - type: icon-box
-            title: Office space scheduling​
-            html: Manage an organization's real estate assets and physical space inventory.
+            title: One Dashboard, Planning to Execution
+            html: Run transport from policy and demand through routing, allocation and billing on a single dashboard.
             tag: h5
             position: top
             id: '8207455'
@@ -1157,8 +1163,8 @@ sections:
                 d: width:20%
                 m: width:18%
           - type: icon-box
-            title: Set Business Rules​
-            html: Make policies about meeting durations and how far ahead of time spaces can be reserved.
+            title: Policy-Driven Rules
+            html: 'Build your policies into the platform: working days, booking cut-offs, transport boundaries and approvals.'
             tag: h5
             position: top
             id: 10bde00
@@ -1191,8 +1197,8 @@ sections:
                 d: width:20%
                 m: width:18%
           - type: icon-box
-            title: Instant Notifications​
-            html: Notify stakeholders of changes, rescheduled meetings, and ad-hoc visitors via app or email.
+            title: Instant Notifications
+            html: SMS, email and in-app alerts, including geo-fence based notifications and visitor arrival alerts.
             tag: h5
             position: top
             id: e48faac
@@ -1233,8 +1239,8 @@ sections:
                 d: width:20%
                 m: width:18%
           - type: icon-box
-            title: Workspace Data &amp; Insights
-            html: View daily space usage, meetings, visitors, and more on one dashboard.
+            title: Real-Time Analytics
+            html: Live occupancy, month-on-month comparisons and more than 25 transport reports covering all operations.
             tag: p
             position: top
             id: 2644be8
@@ -1267,8 +1273,8 @@ sections:
                 d: width:20%
                 m: width:18%
           - type: icon-box
-            title: Booking on the Go
-            html: Using interactive kiosks and room displays, individuals may book available spaces on the go.
+            title: Safety & SOS
+            html: SOS, safe drop, geo-fencing, auto escort allocation and night shift protection for every trip.
             tag: p
             position: top
             id: 3f60789
@@ -1301,8 +1307,8 @@ sections:
                 d: width:20%
                 m: width:18%
           - type: icon-box
-            title: Accessible floorplans​
-            html: Employees book desks via visual maps; Admins/Project Leads schedule team seats.
+            title: Compliance Dashboard
+            html: Track driver and vehicle compliance in one place. Non-compliant vehicles cannot be allocated.
             tag: p
             position: top
             id: 410a245
@@ -1354,7 +1360,7 @@ sections:
         items:
           - type: heading
             tag: h4
-            text: the future of Work made easy
+            text: See NeOffice in action
             id: 368b629
             css:
               ' > .wc':
@@ -1368,8 +1374,8 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p>Learn how you can improve your <a href="https://en.wikipedia.org/wiki/Remote_work">hybrid workplace</a>
-              experience with the help of our solution.</p>
+              <p>With <a href="/neo-ai/">NEO AI</a> built in, you can ask the platform anything about your operations
+              and get instant answers, plus intelligent decision support and recommendations.</p>
             id: abf87c8
             css:
               self:
@@ -1381,7 +1387,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 15px 0 15px
                 m: margin:0 0 0 0;padding:0 0 0 0
           - type: button
-            text: Make Your Work Easy
+            text: Book a Demo
             link: /schedule-demo/
             size: sm
             icon: fas fa-arrow-right
@@ -1419,7 +1425,7 @@ sections:
         items:
           - type: heading
             tag: h2
-            text: We Keep Your Data Secure
+            text: Enterprise-grade security and compliance
             id: '2866977'
             css:
               self:

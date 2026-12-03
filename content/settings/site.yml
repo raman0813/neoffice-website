@@ -1,25 +1,24 @@
 # Menus and footer columns. Contact details live in contact.yml.
 nav:
-  - label: Workspace
-    href: /workspace/desk-booking-software/
-    children:
-      - { label: Visitor Management, href: /workspace/visitor-management-system/ }
-      - { label: Desk Booking System, href: /workspace/desk-booking-software/ }
-      - { label: Meeting Room Booking, href: /workspace/meeting-room-booking-software/ }
-      - { label: Parking Management, href: /workspace/parking-management-system/ }
-  - label: Commute
+  - label: Transport
     href: /employee-transport-management-system/
     children:
       - { label: Employee Transport System, href: /employee-transport-management-system/ }
-      - { label: On Demand Travel, href: /on-demand-travel/ }
-  - label: Solutions
-    href: /solutions/workspace-management/
+      - { label: On-Call & Airport Transfers, href: /on-demand-travel/ }
+  - label: Workplace
+    href: /workspace/desk-booking-software/
     children:
-      - { label: Office Pass, href: /workspace/office-pass/ }
-      - { label: Back to Work Toolkit, href: /solutions/back-to-work/ }
-      - { label: Workplace management, href: /solutions/workspace-management/ }
-      - { label: Workplace Analytics, href: /solutions/workplace-analytics/ }
+      - { label: Seat & Desk Booking, href: /workspace/desk-booking-software/ }
+      - { label: Meeting Room Booking, href: /workspace/meeting-room-booking-software/ }
+      - { label: Visitor Management, href: /workspace/visitor-management-system/ }
+      - { label: Parking Management, href: /workspace/parking-management-system/ }
+      - { label: Cafeteria Management, href: /workspace/cafeteria-management-system/ }
+  - label: Platform
+    href: /neo-ai/
+    children:
+      - { label: NEO AI, href: /neo-ai/ }
       - { label: Security & Compliance, href: /solutions/compliance-management/ }
+      - { label: Workplace Analytics, href: /solutions/workplace-analytics/ }
       - { label: Integrations, href: /solutions/integrations/ }
   - label: Resources
     href: /blogs/
@@ -35,23 +34,22 @@ nav:
   - { label: Pricing, href: /pricing-plans/ }
   - { label: Contact Us, href: /contact-us/ }
 footer:
-  - title: Workspace
-    links:
-      - { label: Visitor Management, href: /workspace/visitor-management-system/ }
-      - { label: Desk Booking, href: /workspace/desk-booking-software/ }
-      - { label: Meeting Room Booking, href: /workspace/meeting-room-booking-software/ }
-      - { label: Parking Management, href: /workspace/parking-management-system/ }
-  - title: Commute
+  - title: Transport
     links:
       - { label: Employee Transport System, href: /employee-transport-management-system/ }
-      - { label: On Demand Travel, href: /on-demand-travel/ }
-  - title: Solutions
+      - { label: On-Call & Airport Transfers, href: /on-demand-travel/ }
+  - title: Workplace
     links:
-      - { label: Office Pass, href: /workspace/office-pass/ }
-      - { label: Back To Work Toolkit, href: /solutions/back-to-work/ }
-      - { label: WorkSpace Management, href: /solutions/workspace-management/ }
-      - { label: Workplace Analytics, href: /solutions/workplace-analytics/ }
+      - { label: Seat & Desk Booking, href: /workspace/desk-booking-software/ }
+      - { label: Meeting Room Booking, href: /workspace/meeting-room-booking-software/ }
+      - { label: Visitor Management, href: /workspace/visitor-management-system/ }
+      - { label: Parking Management, href: /workspace/parking-management-system/ }
+      - { label: Cafeteria Management, href: /workspace/cafeteria-management-system/ }
+  - title: Platform
+    links:
+      - { label: NEO AI, href: /neo-ai/ }
       - { label: Security & Compliance, href: /solutions/compliance-management/ }
+      - { label: Workplace Analytics, href: /solutions/workplace-analytics/ }
       - { label: Integrations, href: /solutions/integrations/ }
   - title: Resources
     links:
