@@ -88,11 +88,11 @@ In a hybrid setup, where teams work both remotely and in a physical office, the 
 
 Additionally, such software allows for real-time visibility into team members' availability and schedules, facilitating better planning and coordination of tasks. It also streamlines resource allocation and reservation of physical spaces, ensuring optimal utilization of office facilities. Ultimately, workspace management software empowers hybrid teams to overcome the challenges of distance and disparate work environments, promoting effective collaboration, enhanced productivity, and cohesive work culture.
 
-Neoffice provides one of the best workspace management systems for hybrid workplaces. Our hybrid workspace solutions can help to make a smooth working environment in your organisation.
+NeOffice provides one of the best workspace management systems for hybrid workplaces. Our hybrid workspace solutions can help to make a smooth working environment in your organisation.
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

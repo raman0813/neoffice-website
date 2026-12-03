@@ -63,7 +63,7 @@ Visitors are a business' greatest asset. They can be your best customers, employ
 
 So why would you want to keep track of them?
 
-Because it's easier than ever before! With Visitor Management Systems (VMS) like Neoffice you'll know exactly who is coming into your office at any given time--and why they're there. At Neoffice, we believe in your ability to make the world a better place. That's why we've made it easy for you to get started with our check-in workflows for pre-registered visitors and walk-in visitors alike.
+Because it's easier than ever before! With Visitor Management Systems (VMS) like NeOffice you'll know exactly who is coming into your office at any given time--and why they're there. At NeOffice, we believe in your ability to make the world a better place. That's why we've made it easy for you to get started with our check-in workflows for pre-registered visitors and walk-in visitors alike.
 
 Pre-registered Visitors: Pre-registering allows your guests to fill out their information and upload their identity proof via SMS/email links sent by your hosts. They'll have everything they need in advance so that when they arrive, they can just walk in and be on their way.
 
@@ -79,9 +79,9 @@ A visitor management system will save you time and money.
 
 A visitor management system is a great investment. It can save you time and money, as well as make your office more efficient. The best part is that these systems are easy to use and don't require any special training or equipment.
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

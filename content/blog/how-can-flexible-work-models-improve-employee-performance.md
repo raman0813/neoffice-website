@@ -3,7 +3,7 @@ title: How to adapt to flex work models that improve employee performance
 date: '2022-12-20'
 image: /wp-content/uploads/2022/12/Dec-22_02_01-flex-work.jpg
 description: How to ensure that the flexible work models are created to help improve employee performance is a challenge faced by all HR Managers
-seoTitle: How can flexible work models improve employee performance ?
+seoTitle: How can flexible work models improve employee performance?
 categories:
   - Employee Engagement
   - Future of Work
@@ -104,13 +104,13 @@ Employers should keep in mind the following recommendations when testing out fle
 
 Overall, flexible work arrangements should be viewed as a chance to increase staff output all day long. all the while retaining excellent outcomes. By raising employee happiness, these models can even aid in increasing retention rates. They should give employees freedom to choose their own schedules and methods for completing assignments. Employers who wish to remain competitive must take into account how flexible work options might help both them and their employees.
 
-An important aspect to make your flexible work culture successful is by implementing technology like seat booking systems, visitor management systems and meeting room booking app. Neoffice offers the top notch solution for all these needs.
+An important aspect to make your flexible work culture successful is by implementing technology like seat booking systems, visitor management systems and meeting room booking app. NeOffice offers the top notch solution for all these needs.
 
-Neoffice provides users with an easy-to-use interface so they can manage their office space with ease. It also has a feature that allows users to view their team members' availability in real-time. Users can also customize their meeting rooms according to their needs. This ensures that each meeting room will be used most efficiently by its occupants – whether it's for a quick brainstorming session or for an in-depth discussion about a project's progress!
+NeOffice provides users with an easy-to-use interface so they can manage their office space with ease. It also has a feature that allows users to view their team members' availability in real-time. Users can also customize their meeting rooms according to their needs. This ensures that each meeting room will be used most efficiently by its occupants – whether it's for a quick brainstorming session or for an in-depth discussion about a project's progress!
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

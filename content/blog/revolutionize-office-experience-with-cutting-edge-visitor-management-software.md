@@ -66,19 +66,19 @@ Visitor management software helps you manage, track, and control all visitors wh
 
 Visitor management software provides security & ease of access: With this software installed on a networked computer or tablet device that's connected to a door lock system (such as an electronic door lock), it will allow authorized staff members access into designated areas without having to worry about keeping track of keys/cards or punching in codes manually every time they enter or exit the building. This makes visitor management much more convenient for everyone involved!
 
-## Neoffice visitor management
+## NeOffice visitor management
 
-[Neoffice Visitor Management Software](/workspace/visitor-management-system/) is an intuitive, feature-rich system that streamlines operations, increases accountability, and improves efficiency. With multiple check-in workflows available, our visitor management software ensures that your team can quickly and easily verify the identity of new arrivals.
+[NeOffice Visitor Management Software](/workspace/visitor-management-system/) is an intuitive, feature-rich system that streamlines operations, increases accountability, and improves efficiency. With multiple check-in workflows available, our visitor management software ensures that your team can quickly and easily verify the identity of new arrivals.
 
-Neoffice lets you strengthen security by automatically alerting hosts on the entry of repeat visitors or guests. You can also use our visitor management software to receive automatic alerts when a new visitor registers for access. This helps you to keep track of who's entering your building at any given time.
+NeOffice lets you strengthen security by automatically alerting hosts on the entry of repeat visitors or guests. You can also use our visitor management software to receive automatic alerts when a new visitor registers for access. This helps you to keep track of who's entering your building at any given time.
 
-Lastly, Neoffice makes it easy for repeat visitors to check-in by allowing them to register their unique badge number once and for all!
+Lastly, NeOffice makes it easy for repeat visitors to check-in by allowing them to register their unique badge number once and for all!
 
-Neoffice visitor management software is an essential tool that can help you revolutionize your office experience. It will simplify operations and workflow, bring peace of mind by providing security and ease of access, as well as save time and money by simplifying operations & workflow. If you're looking for a better experience in your workplace, consider using visitor management software!
+NeOffice visitor management software is an essential tool that can help you revolutionize your office experience. It will simplify operations and workflow, bring peace of mind by providing security and ease of access, as well as save time and money by simplifying operations & workflow. If you're looking for a better experience in your workplace, consider using visitor management software!
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

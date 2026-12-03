@@ -95,9 +95,9 @@ The primary cause of current programming deprivation is comfort exploitation. On
 
 Other trends include the installation of touch panels and other screens. These tools raise the quality of and maximise teamwork. Content can be uploaded from any device. Collaboration for geographically dispersed teams (important in a pandemic) is one of the key benefits of such solutions; all you need is a touch screen or even a laptop screen.
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

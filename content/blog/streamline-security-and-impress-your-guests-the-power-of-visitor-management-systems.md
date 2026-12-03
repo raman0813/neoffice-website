@@ -76,11 +76,11 @@ Visitor management systems allow you to track who's coming into your building, w
 
 By knowing which areas get more foot traffic than others--you can also make sure these areas are well lit & secure too; preventing accidents from happening due to darkness while also deterring criminal activity such as theft because if someone knows there are cameras everywhere watching their every move--they're less likely commit crimes knowing that any wrongdoings will eventually come back around...and perhaps cause legal trouble down the road.
 
-Neoffice's visitor management systems are powerful tools that can help you improve visitor services, increase security and impress your guests. The best part is that they're affordable and easy to install. If you're looking for a way to streamline your visitor management process or enhance your security measures, then consider investing in one of these systems today!
+NeOffice's visitor management systems are powerful tools that can help you improve visitor services, increase security and impress your guests. The best part is that they're affordable and easy to install. If you're looking for a way to streamline your visitor management process or enhance your security measures, then consider investing in one of these systems today!
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

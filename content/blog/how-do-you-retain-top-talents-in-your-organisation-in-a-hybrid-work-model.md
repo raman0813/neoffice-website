@@ -79,11 +79,11 @@ When workers are dispersed, it's far too simple to neglect individuals who don't
 
 One of the important factors that lead to the success of the hybrid working model is using the right tools for meeting room booking and visitor management software. In a hybrid working environment, when a person is at work they are expected to be able to make use of their own laptop or desktop computer, as well as use a shared device. In addition to this, they may need access to some type of shared amenities like meeting rooms.
 
-The challenge with this type of environment is that you need to be able to manage all these devices in one central location. This is where a solution like Neoffice comes into play. With Neoffice, you can create an inventory of all your devices, which will include all the information about them. You can then assign them to specific users so that they know whether or not they should be using the device in question at any given time. This makes it easy for you because you don't have to worry about whether or not someone has taken their laptop home with them without asking first - it's all automated!
+The challenge with this type of environment is that you need to be able to manage all these devices in one central location. This is where a solution like NeOffice comes into play. With NeOffice, you can create an inventory of all your devices, which will include all the information about them. You can then assign them to specific users so that they know whether or not they should be using the device in question at any given time. This makes it easy for you because you don't have to worry about whether or not someone has taken their laptop home with them without asking first - it's all automated!
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

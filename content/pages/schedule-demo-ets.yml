@@ -1,5 +1,5 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
-title: BooK Demo | NeOffice Hybrid Workplace Solutions
+title: Book Demo | NeOffice Hybrid Workplace Solutions
 description: >-
   Schedule a Demo with us and Explore our hybrid office solutions. Leave us a note and we will get back to you at the
   earliest.
@@ -322,7 +322,7 @@ sections:
         items:
           - type: heading
             tag: h2
-            text: Clients who have chosen Neoffice as their Preferred Automation Partner
+            text: Clients who have chosen NeOffice as their Preferred Automation Partner
             id: a823775
             css:
               self:

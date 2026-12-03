@@ -1,5 +1,5 @@
 ---
-title: Digital Cafeteria – Neoffice Book My Meal Mobile App
+title: Digital Cafeteria – NeOffice Book My Meal Mobile App
 date: '2022-05-13'
 image: /wp-content/uploads/2022/05/cafeteria-colleagues-having-lunch-together-discussing-something-scaled.jpg
 description: Many organisations have opted facility management software to meet the new requirements through digitisation of the cafeteria.
@@ -23,7 +23,7 @@ The last two years have been eventful to the history of mankind to say the least
 
  Work from home transitioned from just being a perk to some sectors to a new normal for all in organisations – big or small. What many expected  that is disruption to work to be a temporary situation turned into a long period away from the workplace.
 
- However, with widespread vaccinations and the easing of COVID restrictions across most countries, there has been a shift to move [back to working from the office](/solutions/back-to-work/) in a phrased manner, with hybrid work which gives the employee the choice to choose days they work from home or office being the new normal .
+ However, with widespread vaccinations and the easing of COVID restrictions across most countries, there has been a shift to move [back to working from the office](/solutions/back-to-work/) in a phrased manner, with hybrid work which gives the employee the choice to choose days they work from home or office being the new normal.
 
  Companies on their part have had to realign many of their employee related  policies and procedures to ensure the safe return of employees to the workplace. Social distancing, sanitization protocol, [adherence to safety guidelines](/solutions/compliance-management/) etc are becoming second nature for most employees.
 
@@ -51,7 +51,7 @@ Employees get the power of [ordering from an app](/products/facilities-booking/)
 
 No return to work or cafeteria digitisation solution can work without the buy-in and cooperation of the those who work to make the food happen – the vendors. A digitisation solution can help them improve their service in many ways. Additions and variations to the menu can be easily modified and broadcast on the app, giving employees more choice. Precise ordering and process tracking adds to efficiency and less wastage. Every aspect of the food process can be tracked and audited – from supplies to final delivery to every financial transaction A comprehensive cafeteria digitisation solution can help make the return-to-work process seamless, efficient, and much more convenient to all the stakeholders – corporates, vendors and employees.
 
-[Agiledge Neoffice](/) is suite of features to manage a hybrid office work model. It incorporates seat management , meeting room booking , car park slot booking , cafeteria seat booking , Book my meal , Visitor management system , Team planner all in one app,
+[Agiledge NeOffice](/) is suite of features to manage a hybrid office work model. It incorporates seat management, meeting room booking, car park slot booking, cafeteria seat booking, Book my meal, Visitor management system, Team planner all in one app,
 
 Our book my meal is a feature which helps employee pre book their meal from the different cafeteria in your canteen. Once the booking is done the vendor get the information of the quantity of different meals ordered and can do his planning accordingly. Once the employee picks up the meal from the counter they can scan the QR code confirming receipt of the meal.
 

@@ -10,7 +10,7 @@ tags: []
 author: NeOffice Team
 ---
 
-Today’s hybrid workplace is evolutional. We are still at an experimental space world over by testing out different strategies & policies to find out which works best. Transitioning from work-from-home to a hybrid office is much more complicated than simply returning employees to the office; it requires a rapid shift in organizational culture, processes, human resource policies, and other areas. Let’s discuss some pointers that will help roadmap such a change.
+Today’s hybrid workplace is evolving. We are still at an experimental space world over by testing out different strategies & policies to find out which works best. Transitioning from work-from-home to a hybrid office is much more complicated than simply returning employees to the office; it requires a rapid shift in organizational culture, processes, human resource policies, and other areas. Let’s discuss some pointers that will help roadmap such a change.
 
 **1. Seek input from all stakeholders:**
 

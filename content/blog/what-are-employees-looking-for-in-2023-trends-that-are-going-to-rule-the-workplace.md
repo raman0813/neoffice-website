@@ -113,11 +113,11 @@ Organisations may suffer as a result of this lack of experience and readiness, p
 
 ## Boom in use of hybrid workplace management tools
 
-In the next five years, the workplace is going to be more flexible with a boom in the use of hybrid workplace management tools. This will help in easing the hybrid working models. Technology is changing and the way we work is also changing. The need for new technology that can cater to all types of workplaces is on the rise. Neoffice offers the best tools for hybrid working set up including a visitor management systems, meeting room booking system, desk booking systems, hot desking, hoteling and more. This will help in easing the hybrid working models.
+In the next five years, the workplace is going to be more flexible with a boom in the use of hybrid workplace management tools. This will help in easing the hybrid working models. Technology is changing and the way we work is also changing. The need for new technology that can cater to all types of workplaces is on the rise. NeOffice offers the best tools for hybrid working set up including a visitor management systems, meeting room booking system, desk booking systems, hot desking, hoteling and more. This will help in easing the hybrid working models.
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

@@ -2,7 +2,7 @@
 title: Hot Desking vs Hoteling – What exactly does your office need?
 date: '2022-01-11'
 image: /wp-content/uploads/2022/02/hot-desking-vs-hoteling.jpg
-description: Agiledge NeOffice offers seating solutions like hot desk, hoteling , employee rostering for companies that are migrating to a hybrid office.
+description: Agiledge NeOffice offers seating solutions like hot desk, hoteling, employee rostering for companies that are migrating to a hybrid office.
 seoTitle: Hot Desking vs Hoteling - What exactly does your office need?
 categories:
   - Desk Booking

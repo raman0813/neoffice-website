@@ -102,11 +102,11 @@ A complete scheduling solution must be compatible with the IoT sensors, software
 
 Furthermore, a lot of workplaces and buildings are converting to more IoT technology, including sensors and triggered workflows. For instance, you should be able to integrate your room reservation system with HVAC room sensors so that the HVAC systems only operate when there are meetings. This lowers expenses for your company, conserves energy, benefits the environment, and enables a more individualised booking experience.
 
-Neoffice meeting room and conference room booking system can be an efficient addition to your organisation fulfilling all these criteria and more!
+NeOffice meeting room and conference room booking system can be an efficient addition to your organisation fulfilling all these criteria and more!
 
-## Neoffice Hybrid Workplace Management Solution
+## NeOffice Hybrid Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

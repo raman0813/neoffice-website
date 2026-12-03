@@ -31,9 +31,9 @@ The first impression a guest has of your space is usually in the reception area,
 
 Reception areas require a method for efficiently tracking who is in their facility in order to ensure a secure experience throughout. Businesses may accomplish this while personalizing their sign-in procedure and interacting with customers for a seamless experience by utilizing a top-notch visitor management system.
 
-Neoffice's [visitor management system](/workspace/visitor-management-system/), for instance, may be completely customized to fit any sector. Businesses can enhance their guests' check-in experiences in a number of ways with visitor management systems, including:
+NeOffice's [visitor management system](/workspace/visitor-management-system/), for instance, may be completely customized to fit any sector. Businesses can enhance their guests' check-in experiences in a number of ways with visitor management systems, including:
 
-Businesses may increase speed and effectiveness in their reception area with a cutting-edge guest management system. The typical tolerance for guest wait periods is ten minutes, according to a 2017 research. The length of time visitors spend in reception rooms can be drastically decreased while simultaneously lowering their risk of contracting COVID-19 thanks to digital technologies like Neoffice.
+Businesses may increase speed and effectiveness in their reception area with a cutting-edge guest management system. The typical tolerance for guest wait periods is ten minutes, according to a 2017 research. The length of time visitors spend in reception rooms can be drastically decreased while simultaneously lowering their risk of contracting COVID-19 thanks to digital technologies like NeOffice.
 
 If you're looking to improve your visitor management experience, one of the best things you can do is invest in a cutting-edge visitor management system. By using such a system, you'll be able to streamline the process of managing visitors, from check-in to check-out. Not only will this make things more efficient for you and your staff, but it will also make for a more pleasant experience for your visitors. If you're not sure which [visitor management system](/workspace/visitor-management-system/) to choose, be sure to read reviews and compare features before making your final decision.
 
@@ -85,12 +85,12 @@ Remember that your staff members are contributing to the improvement of the rece
 
 Businesses that lead their industries must prioritize providing satisfying customer experiences. The best method for businesses to guarantee a great and seamless visitor experience is to carefully consider how visitors and staff sign in, the layout of your lobby, and the implementation of a digital [visitor management solution](/workspace/visitor-management-system/) to tie everything together.
 
-You can be confident that Neoffice will provide you with a smart visitor management system that enables you to manage your staff, guests, and assets from any location at any time.
+You can be confident that NeOffice will provide you with a smart visitor management system that enables you to manage your staff, guests, and assets from any location at any time.
 
-Numerous check-in procedures, improved security, visitor health screening, auto-alerts at visitor admission, streamlined check-in for frequent visitors, personalized badges, and digital records for analysis are just a few of the features offered by Neoffice.
+Numerous check-in procedures, improved security, visitor health screening, auto-alerts at visitor admission, streamlined check-in for frequent visitors, personalized badges, and digital records for analysis are just a few of the features offered by NeOffice.
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work, while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work, while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
-The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team , [Seat Scheduling](/workspace/desk-booking-software/) , Meeting room Booking , [Hot Desking](/workspace/desk-booking-software/) , [Car park Slot Booking](/products/facilities-booking/) , [Digital cafeteria](/products/facilities-booking/) to pre order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
+The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/) , Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/) , [Car park Slot Booking](/products/facilities-booking/) , [Digital cafeteria](/products/facilities-booking/) to pre order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 
 To know more about the solution, do drop a mail to [**_sales@neoffice.ai_**](mailto:sales@neoffice.ai?subject=Interest%20in%20a%20demo%20of%20Neoffice%20Visitor%20Management%20Solution)

@@ -30,11 +30,11 @@ The challenge then lies on implementing a hybrid system and making it work. Here
 
 ·      Can I see my office floor layout when I do my booking?
 
-·      Can I book a seat close to where my colleagues are sitting ?
+·      Can I book a seat close to where my colleagues are sitting?
 
  Hence, a good office layout design leads to proper utilization of office space and promotes productivity & communication among employees.
 
-[Neoffice **– a Hybrid Office Automation Solution**](/) is designed keeping in mind the types of tasks that your employees perform, their need for interaction with each other and clients, as well as the accessibility of support functions to achieve optimum workplace efficacy.
+[NeOffice **– a Hybrid Office Automation Solution**](/) is designed keeping in mind the types of tasks that your employees perform, their need for interaction with each other and clients, as well as the accessibility of support functions to achieve optimum workplace efficacy.
 
 The following suite of features provides a balanced solution by offering a plethora of customizable options to create and manage shared desk spaces and various other amenities.
 
@@ -54,7 +54,7 @@ You can also opt of the self-service model where employees can book their seat v
 
 ![Meeting Room Booking Solution](/wp-content/uploads/2022/04/reimagine-meeting-room-2.jpg)
 
- As the hybrid model comprises of having days of working from home, the workplace is now more of doing collaboration space to exchange shared ideas or conduct meetings. Neoffice comes with a conference room booking feature, which helps the team leads to complete the booking through a visual floor plan on the mobile. They can invite the participants, set up reminders, order refreshments etc. The solution integrates with Microsoft Outlook and Google Calendar. This expediates the time-consuming process by effortlessly automating your unique scheduling scenario whatever it happens to look like.
+ As the hybrid model comprises of having days of working from home, the workplace is now more of doing collaboration space to exchange shared ideas or conduct meetings. NeOffice comes with a conference room booking feature, which helps the team leads to complete the booking through a visual floor plan on the mobile. They can invite the participants, set up reminders, order refreshments etc. The solution integrates with Microsoft Outlook and Google Calendar. This expedites the time-consuming process by effortlessly automating your unique scheduling scenario whatever it happens to look like.
 
 [**Parking Slot Booking:**](/products/facilities-booking/)
 
@@ -70,6 +70,6 @@ One outcome of the pandemic is increased use of self-transport for office commut
 
 The hybrid office setup has transformed the way we have imagined our workplaces and lead to a more distributed form of working that will continue to shape organizations in the future. Our solution is sure to set your organization up for success in the new WFH and hybrid work economy. 
 
-To know more about the solution, do drop a mail to **sales@neoffice.ai** .
+To know more about the solution, do drop a mail to **sales@neoffice.ai**.
 
 [_Agiledge NeOffice_](/) is complete hybrid workplace automation solutions that enables organization to manage their Seat or Desk inventory. Employees can be rostered to seat or allowed to hot desk or hotel their seats. They could also book their parking slots, cafeteria seats and meeting room booking. The solution is cloud hosted and available as a mobile app and web app.

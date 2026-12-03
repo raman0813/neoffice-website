@@ -43,7 +43,7 @@ Visitor management systems can also ensure that visitors are only granted tempor
 
 ### Multiple check-in workflows available
 
-At Neoffice, we're committed to providing the best possible experience for all of our visitors. That's why we've built a visitor management system that includes multiple check-in workflows, so that you can choose the one that works best for your organization.
+At NeOffice, we're committed to providing the best possible experience for all of our visitors. That's why we've built a visitor management system that includes multiple check-in workflows, so that you can choose the one that works best for your organization.
 
 Our pre-registered visitors can fill in their details and upload Identity proof via SMS/Email links sent to them by their hosts. Walk-in visitors can submit their documents at front desk. When they arrive, they'll be greeted by friendly staff who will help them get registered quickly and easily.
 
@@ -88,9 +88,9 @@ Visitor management systems can help solve this problem by ensuring everyone is w
 
 We hope this article has shown you how visitor management systems can help your company become more efficient and productive. The best part is that these systems are incredibly easy to use, so there's no reason not to try them out today!
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

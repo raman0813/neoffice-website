@@ -111,11 +111,11 @@ A reduction in space involves more than just the amount of space you are leasing
 
 ## Conclusions
 
-Desk hoteling has addressed the ambiguity issue that more adaptable workspaces posed. Yes, when it comes to where, when, and how they work, employees generally want to have more options. However, they don't want to question their ability to work when it's necessary, or more particularly, whether they can function easily in a specific setting. To ease all the operational difficulties and more Neoffice tools could be your best solution. Neoffice offers several hybrid workspace management tools, including office hoteling, visitor management system and more.
+Desk hoteling has addressed the ambiguity issue that more adaptable workspaces posed. Yes, when it comes to where, when, and how they work, employees generally want to have more options. However, they don't want to question their ability to work when it's necessary, or more particularly, whether they can function easily in a specific setting. To ease all the operational difficulties and more NeOffice tools could be your best solution. NeOffice offers several hybrid workspace management tools, including office hoteling, visitor management system and more.
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

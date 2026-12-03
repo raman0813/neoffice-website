@@ -10,7 +10,7 @@ tags: []
 author: NeOffice Team
 ---
 
-**What is Employee Scheduling or Rostering ?**
+**What is Employee Scheduling or Rostering?**
 
 _According to Wikipedia, “A_ **_schedule_**_, often called as_ **_roster_**_, is a list of employees, and associated information e.g., location, working times, responsibilities for a given time period.”_ There are different types of schedules for different kinds of organization and the type of work that is involved.
 

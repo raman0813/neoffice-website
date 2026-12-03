@@ -18,9 +18,9 @@ Organizations' generally use a google forms, or send an email seeking a return m
 
 With increased adoption of remote or hybrid working or a blended workplace. It is an imperative for organizations to communicate, receive feedback and create an effective channel to connect with employees.  Also, there is a pressing need to conduct Quick Polls or a Daily /Weekly questionnaires to get quick and timely responses for effective decision-making.
 
-We have solved this problem by automating this entire process in our Neoffice software solution.
+We have solved this problem by automating this entire process in our NeOffice software solution.
 
-_[Agiledge Neoffice - Hybrid Workplace Management Solution](/)_ has an intelligent and adaptive form builder, a form publisher and reports/ dashboards to view and manage the inputs received from the employees. The solution can be engaged through a mobile App very easily by the larger employee base.
+_[Agiledge NeOffice - Hybrid Workplace Management Solution](/)_ has an intelligent and adaptive form builder, a form publisher and reports/ dashboards to view and manage the inputs received from the employees. The solution can be engaged through a mobile App very easily by the larger employee base.
 
 Now how does this work?
 
@@ -32,7 +32,7 @@ Multiple question groups can be administered at the same time. What this allows 
 
 If actions or approvals are required as a result of the answers given, then that can easily be configured allowing for independent actions which can be pre-set within the [NEOFFICE](/) Solution.
 
-Once the user has created the questionnaire on our form builder, it can be published by pushing the same to the employee on our _Neoffice mobile_ app. This app is available both on the google play store and apple I-store .The responses are recorded in the system and the results are visualized in a graphical dashboard which allows deep drill down and permits for advanced analytics.
+Once the user has created the questionnaire on our form builder, it can be published by pushing the same to the employee on our _NeOffice mobile_ app. This app is available both on the Google Play Store and Apple App Store. The responses are recorded in the system and the results are visualized in a graphical dashboard which allows deep drill down and permits for advanced analytics.
 
 This becomes very handy for business entities to responses from a large set of employees, as the turnaround time is extremely fast.
 
@@ -40,7 +40,7 @@ This becomes very handy for business entities to responses from a large set of e
 
 **Employee health & well-being:**
 
-_Daily health declaration_ is a use case that most organization are now using . Workplace EHS team requires employee coming to work to be compliant in terms of declaring their health status to maintain workplace safety . This can be done by asking a set of questions to determine their health status and based on their response a decision can be taken to allow an employee to the workplace.
+_Daily health declaration_ is a use case that most organization are now using. Workplace EHS team requires employee coming to work to be compliant in terms of declaring their health status to maintain workplace safety. This can be done by asking a set of questions to determine their health status and based on their response a decision can be taken to allow an employee to the workplace.
 
 Based on the of the compliance team requirements, questions can be inputted into the form builder.  Questions such as “How are you feeling today?”, "Do you have a fever?" and "Have you been in contact with any COVID+ people?" can be asked in order to understand the health status of the employee.
 
@@ -50,13 +50,13 @@ If the employee inputs the answers based on the preferred answer, the entry pass
 
 **Record employee feedback:**
 
-Through this multipurpose tool, questionnaires can be customized and posed to the employees. For ex: If the organisation has created a new employee policy and wants a quick feedback from the employees , an ad hoc form can be created and sent to the employees to fill out any comments & suggestions they might have.
+Through this multipurpose tool, questionnaires can be customized and posed to the employees. For ex: If the organisation has created a new employee policy and wants a quick feedback from the employees, an ad hoc form can be created and sent to the employees to fill out any comments & suggestions they might have.
 
 Based on this feedback received from the employee viewable on our dashboard, the organization can take much more informed & efficient decisions.
 
 **Customization according to requirements:**
 
-Our Neoffice Form can be used for multiple use cases by the organization. The simple to use web interface helps the user create the questions and frame the type of responses to be entered. Follow up questions to the response can also be created.
+Our NeOffice Form can be used for multiple use cases by the organization. The simple to use web interface helps the user create the questions and frame the type of responses to be entered. Follow up questions to the response can also be created.
 
 All reports & dashboards are easily accessible through our web-app for administrative purposes.
 

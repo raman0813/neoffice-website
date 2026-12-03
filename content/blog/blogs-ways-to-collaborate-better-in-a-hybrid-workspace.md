@@ -20,7 +20,7 @@ When it comes to hybrid workspaces, the challenge is facilitating seamless commu
 
 There has never been a better time to invest in the digital workplace than now. In the long run, implementing up-to-date systems and modern applications that promote productivity and collaboration will undoubtedly improve business performance. Digital technologies have repeatedly demonstrated their value to businesses, and their ability to accelerate innovation is now widely recognized.
 
-In this regard, some key takeaways from the pandemic include the demand for communicative and collaborative tools, and video conferencing software, all of which have been critical in maintaining employee engagement, satisfaction, and collaboration. [Agiledge Neoffice hybrid workspace](/) has an array of solutions like meeting room booking, visitor management booking software, team planner etc. that let you collaborate with your teams easily.
+In this regard, some key takeaways from the pandemic include the demand for communicative and collaborative tools, and video conferencing software, all of which have been critical in maintaining employee engagement, satisfaction, and collaboration. [Agiledge NeOffice hybrid workspace](/) has an array of solutions like meeting room booking, visitor management booking software, team planner etc. that let you collaborate with your teams easily.
 
 **Encourage workers to share information proactively:**
 
@@ -32,7 +32,7 @@ It would be beneficial if you made it a habit to encourage people to share impor
 
 For businesses looking to create a positive digital working environment, it's critical that employees feel supported and valued. Maintaining a high level of job satisfaction and employee engagement is critical for productivity and innovation to thrive. In order to achieve this, urge them to constantly share their feedback and review about how can their work be bettered through you’re your support.
 
-Similarly, not having an open communication with your clients limits what you can achieve, and also limits their involvement. When communicating with your clients and partners, try  consulting them on questions like - Are you addressing the issues that they care about? Are they satisfied with the information provided? You won't know unless you ask— and feedback on these things will improve your communication with them and the productive output of the discussions will undoubtedly increase. In order to achieve this, Neoffice also has a form builder to create customized queries that initiate discussions and feedback.
+Similarly, not having an open communication with your clients limits what you can achieve, and also limits their involvement. When communicating with your clients and partners, try  consulting them on questions like - Are you addressing the issues that they care about? Are they satisfied with the information provided? You won't know unless you ask— and feedback on these things will improve your communication with them and the productive output of the discussions will undoubtedly increase. In order to achieve this, NeOffice also has a form builder to create customized queries that initiate discussions and feedback.
 
 Close collaboration is more pertinent to businesses today than ever before. If you allow co-workers and clients to drift apart, chaos and confusion will ensue. There may be some swings back to more site-based work, but it's clear that employees will be using digital tools to work and collaborate for the foreseeable future. 
 

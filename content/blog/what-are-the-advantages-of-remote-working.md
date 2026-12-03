@@ -2,7 +2,7 @@
 title: What are the advantages of remote working?
 date: '2022-11-21'
 image: /wp-content/uploads/2022/11/Nov-22_-02_-Advantages-of-Remote-work.jpg
-description: Companies are increasingly moving roles as remote. what is in it from an employee perspective , let's explore in this article
+description: Companies are increasingly moving roles as remote. what is in it from an employee perspective, let's explore in this article
 categories:
   - Desk Booking system
   - Future of Work
@@ -81,9 +81,9 @@ The best part about remote working is that it's becoming more accepted by employ
 
 Remote working is a great way to help your employees be more productive and have a better work-life balance. It also helps reduce absenteeism, improve punctuality, and reduce turnover. If you think this type of arrangement might be beneficial for you or your organization, we hope that this article has given you some food for thought!
 
-## Neoffice Hybrid Workplace Management Solution
+## NeOffice Hybrid Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

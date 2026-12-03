@@ -258,7 +258,7 @@ sections:
                         t: font-size:16px
                   - type: text
                     html: >-
-                      Book a space to meet of your choice, invite your colleagues via calendar, mobile or web in a
+                      Book a meeting space of your choice, invite your colleagues via calendar, mobile or web in a
                       jiffy.
                     id: 2faae6e
                     css:
@@ -1191,7 +1191,7 @@ sections:
                 d: width:20%
                 m: width:18%
           - type: icon-box
-            title: Accessible floorplans​
+            title: Instant Notifications​
             html: Notify stakeholders of changes, rescheduled meetings, and ad-hoc visitors via app or email.
             tag: h5
             position: top

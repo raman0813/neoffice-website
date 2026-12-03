@@ -65,8 +65,7 @@ sections:
           - type: text
             html: >-
               <span style="font-weight: 400;">Schedule and book your seat reservations on the go on our Desk booking
-              software. Search for desks that suit your requirement on the office floor plan inbuilt in the
-              app</span><b>.</b>
+              software. Search for desks that suit your requirement on the office floor plan built into the app</span><b>.</b>
             id: 205d720
             css:
               self:
@@ -459,7 +458,7 @@ sections:
                         t: font-size:16px
                         m: font-size:16px
                   - type: text
-                    html: <p>Pool of desks that can be reserved by anyone who have access to the area.</p>
+                    html: <p>Pool of desks that can be reserved by anyone who has access to the area.</p>
                     id: 3d86750
                     css:
                       self:
@@ -593,7 +592,7 @@ sections:
                         t: font-size:16px
                         m: font-size:16px
                   - type: text
-                    html: <p>Schedule employees to specific desks based on their rosters - daywise or different shifts.</p>
+                    html: <p>Schedule employees to specific desks based on their rosters - day-wise or different shifts.</p>
                     id: '5955859'
                     css:
                       self:
@@ -603,7 +602,7 @@ sections:
                         d: margin:-10px 0 0 0
                         m: margin:0 0 0 0
                   - type: button
-                    text: manage Your Desk
+                    text: Manage Your Desk
                     link: /schedule-demo/
                     size: sm
                     icon: fas fa-arrow-right
@@ -1054,7 +1053,7 @@ sections:
           - type: text
             html: >-
               <p>Create your upcoming schedule for the days you choose to work in-office or remote. View your team’s
-              schedule to plan to collaborative work. Managers can approve team requests here.</p>
+              schedule to plan collaborative work. Managers can approve team requests here.</p>
             id: 78795ec
             css:
               self:
@@ -1125,7 +1124,7 @@ sections:
           - type: text
             html: >-
               Our Desk Booking Software provides important controls for the allocation and reservation of office seats,
-              enabling for the safe return of employees to the <a
+              enabling the safe return of employees to the <a
               href="https://en.wikipedia.org/wiki/Office_management">office</a>. Organizations may responsibly provide
               workstations that are safe and ready to use by using visible interactive scheduling and customizable
               business rules.
@@ -1382,7 +1381,7 @@ sections:
           - type: icon-box
             title: Mobile & Desktop Functionality
             html: >-
-              While employees can use the mobile app to  book desks , facilities managers can use the web app to monitor
+              While employees can use the mobile app to  book desks, facilities managers can use the web app to monitor
               and manage space.
             tag: h6
             position: top
@@ -1459,8 +1458,7 @@ sections:
           - type: icon-box
             title: Data Management
             html: >-
-              Utilizing workplace metrics, download your company's desk utilisation, contact tracing, and other
-              information .
+              Utilizing workplace metrics, download your company's desk utilisation, contact tracing, and other information.
             tag: h6
             position: top
             id: 48eae2d
@@ -1495,8 +1493,7 @@ sections:
           - type: icon-box
             title: Visualize Workspace Usage
             html: >-
-              Analyse usage trends on our dashboards to optimise the workspace. Reconfigure workstations manage 
-              capacity.
+              Analyse usage trends on our dashboards to optimise the workspace. Reconfigure workstations and manage capacity.
             tag: h6
             position: top
             id: 6450aba

@@ -92,13 +92,13 @@ Despite the dominance of wireless technology, several businesses still keep cabl
 
 ## Learning the Basics of Desk Sharing
 
-The shared workspace best practises listed above are meant to get you in the office organisation frame of mind as you start your hybrid work adventure. You might also want to seek professional assistance with managing your desks, making reservations for rooms, and managing your hybrid office as you get started. By encouraging staff to adopt the new way of working while relieving you of several onerous administrative responsibilities, Neoffice can assist you in overcoming the problems of hybrid work.
+The shared workspace best practises listed above are meant to get you in the office organisation frame of mind as you start your hybrid work adventure. You might also want to seek professional assistance with managing your desks, making reservations for rooms, and managing your hybrid office as you get started. By encouraging staff to adopt the new way of working while relieving you of several onerous administrative responsibilities, NeOffice can assist you in overcoming the problems of hybrid work.
 
-To find out how Neoffice can help you facilitate hybrid work and improve workplace collaboration, you can book a live demo right away.
+To find out how NeOffice can help you facilitate hybrid work and improve workplace collaboration, you can book a live demo right away.
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

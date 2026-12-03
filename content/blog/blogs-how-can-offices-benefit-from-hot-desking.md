@@ -2,7 +2,7 @@
 title: How can offices benefit from hot desking/desk sharing?
 date: '2022-02-06'
 image: /wp-content/uploads/2022/02/hot-desking.jpg
-description: In Hot desking , there is no permanent assignment of employee seats -instead, people can take up a desk of their choice from what’s available.
+description: In Hot desking, there is no permanent assignment of employee seats -instead, people can take up a desk of their choice from what’s available.
 seoTitle: How can offices benefit from hot desking/desk sharing? | NeOffice Blog
 categories:
   - Desk Booking
@@ -16,7 +16,7 @@ tags:
 author: NeOffice Team
 ---
 
-In Hot desking , there is no permanent assignment of employee seats -instead, people can take up a desk of their choice from what’s available. The aim is to provide flexibility in workspaces, allowing employees to move around the office to adapt to different daily activities, to work directly with a team or to collaborate with several colleagues and to work in the most suitable area for current projects or objectives.
+In Hot desking, there is no permanent assignment of employee seats -instead, people can take up a desk of their choice from what’s available. The aim is to provide flexibility in workspaces, allowing employees to move around the office to adapt to different daily activities, to work directly with a team or to collaborate with several colleagues and to work in the most suitable area for current projects or objectives.
 
 For companies, this is a great way to improve employee morale by giving them autonomy over their workplace. There are no fixed desks or floor plans, and so when remote workers visit the office or colleagues drop in from elsewhere, they can book their own workspace and socialise with their colleagues. This can make them feel more like a part of the team while also making the best use of available office space.
 

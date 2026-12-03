@@ -25,7 +25,7 @@ author: NeOffice Team
 
 As the world changes, so do the ways we work. Technological advances and the rise of remote work mean that more people can choose where they want to live, rather than being tied down by their office location. This has led to growing popularity in hybrid workspaces—environments that blend elements of both physical and virtual workplaces.
 
-## What is hybrid workplace ?
+## What is hybrid workplace?
 
 A hybrid workplace is a mix of traditional office space and remote work. It can also be defined as a mix of people working in the office and remote workers, or people working from home and people working from the office.
 
@@ -99,9 +99,9 @@ We designed this system with a focus on efficiency and security—so you can spe
 
 Now that you see how having a hybrid workplace can benefit your organisation and its employees, you might be wondering how to go about it. The most important thing is to make sure everyone understands their role in the creation of this new kind of working environment. If you’re looking for help with this process our fantastic hybrid workplace solutions could be the one you are looking for!
 
-## Neoffice Hybrid Workplace Management Solution
+## NeOffice Hybrid Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

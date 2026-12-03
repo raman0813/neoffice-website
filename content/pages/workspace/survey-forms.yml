@@ -1,7 +1,7 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
 title: Survey Forms | Workplace Health & Safety| NeOffice
 description: >-
-  Enhance employee experience by ensuring workplace health & safety with Survey Forms . Contact tracing via Bluetooth is
+  Enhance employee experience by ensuring workplace health & safety with Survey Forms. Contact tracing via Bluetooth is
   also available.
 url: /workspace/survey-forms/
 sections:
@@ -403,7 +403,7 @@ sections:
                         t: font-size:16px
                         m: font-size:16px
                   - type: text
-                    html: <p>the employee can display their Office Pass and get a contactless entry to work.</p>
+                    html: <p>The employee can display their Office Pass and get a contactless entry to work.</p>
                     id: 75edad7
                     css:
                       self:
@@ -719,7 +719,7 @@ sections:
         items:
           - type: heading
             tag: h3
-            text: Get quick employees feedback
+            text: Get quick employee feedback
             id: fa5e96c
             css:
               ' > .wc':
@@ -732,7 +732,7 @@ sections:
                 m: font-size:18px
           - type: text
             html: >-
-              <p>Our Forms can be used as polls on getting quick feedback on new employee policies or schemes. Take
+              <p>Our Forms can be used as polls for getting quick feedback on new employee policies or schemes. Take
               corrective actions based on feedback.</p>
             id: 607e375
             css:

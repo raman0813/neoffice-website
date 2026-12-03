@@ -83,14 +83,14 @@ If your company has a strict "on-site only" policy, the hot desking app can supp
 
 With the implementation of new technologies, alongside the growing trend towards flexible workspaces, the hot desking app is set to become more common in more companies in the future – and with good reason. Employees can have a better experience at work, with less time wasted commuting to and from work, as well as less time shuffling around for a desk when they get there. No matter your field or industry, there are some good reasons to consider a transition to a hot desking app. This article has discussed a few of them. Hopefully, we've inspired you to consider this model, and maybe even try it out in your workplace. No matter what decision you make, remember to think outside the cubicle and get creative with your workspaces.
 
-### **Neoffice** **desk  booking software**
+### **NeOffice** **desk  booking software**
 
-With the Neoffice **desk booking system with the hot desking feature** you can find and book your preferred desk on our interactive floor plan which replicates your actual design in the office. Neoffice is the only hybrid workplace software solution which offers solutions to every use case for seat planning. You can schedule employees to seat, create seating rosters, and do hot desking or hoteling. 
+With the NeOffice **desk booking system with the hot desking feature** you can find and book your preferred desk on our interactive floor plan which replicates your actual design in the office. NeOffice is the only hybrid workplace software solution which offers solutions to every use case for seat planning. You can schedule employees to seat, create seating rosters, and do hot desking or hoteling. 
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 
 To know more about the solution, do drop a mail to **_sales@neoffice.ai_**
 
-Neoffice is the only hybrid software solution which offers all facilities which an employee needs to pre-book before coming to the office all on one single interface. Available as a mobile app and web app.
+NeOffice is the only hybrid software solution which offers all facilities which an employee needs to pre-book before coming to the office all on one single interface. Available as a mobile app and web app.

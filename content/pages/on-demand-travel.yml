@@ -1,7 +1,7 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
 title: On-Demand Corporate Travel Booking | NeOffice
 description: >-
-  Neoffice corporate on-demand booking is a sophisticated and efficient travel management service tailored specifically
+  NeOffice corporate on-demand booking is a sophisticated and efficient travel management service tailored specifically
   for businesses
 url: /on-demand-travel/
 sections:
@@ -61,7 +61,7 @@ sections:
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
-            html: <p>Simple Solution for a effortless On-Call Corporate Travel</p>
+            html: <p>Simple Solution for an Effortless On-Call Corporate Travel</p>
             id: c15c9ff
             css:
               self:
@@ -146,7 +146,7 @@ sections:
         items:
           - type: heading
             tag: h2
-            text: What is corporate On-call travel ?
+            text: What is corporate On-call travel?
             id: 43a4c50
             css:
               self:
@@ -289,7 +289,7 @@ sections:
                 d: color:#38DF8F;font-family:'Poppins',sans-serif;font-size:20px;font-weight:700;line-height:30px
                 m: font-size:18px
           - type: text
-            html: <p>Availability of timely Cabs services for optimized transport operations.</p>
+            html: <p>Availability of timely cab services for optimized transport operations.</p>
             id: ab083c5
             css:
               self:
@@ -412,7 +412,7 @@ sections:
                 d: color:#38DF8F;font-family:'Poppins',sans-serif;font-size:20px;font-weight:700;line-height:30px
                 m: font-size:18px
           - type: text
-            html: Integrating transport with legacy  systems poses  tech challenge.
+            html: Integrating transport with legacy  systems poses tech challenges.
             id: 865b12c
             css:
               self:
@@ -450,7 +450,7 @@ sections:
                 d: color:#2EBCF0;font-family:'Poppins',sans-serif;font-size:20px;font-weight:700;line-height:30px
                 m: font-size:18px
           - type: text
-            html: User-friendly experience with dedicated support enhances Csat.
+            html: User-friendly experience with dedicated support enhances CSAT.
             id: 2f804a5
             css:
               self:
@@ -604,7 +604,7 @@ sections:
     items:
       - type: heading
         tag: h2
-        text: 'Neoffice: Your choice for on-demand travel'
+        text: 'NeOffice: Your choice for on-demand travel'
         id: c1400de
         css:
           self:
@@ -618,7 +618,7 @@ sections:
             t: font-size:30px
             m: font-size:20px;line-height:1.5em
       - type: text
-        html: <p>At Neoffice, we pride ourselves on delivering cutting-edge solutions for your corporate travel needs</p>
+        html: <p>At NeOffice, we pride ourselves on delivering cutting-edge solutions for your corporate travel needs</p>
         id: 9f5ad31
         css:
           self:
@@ -723,7 +723,7 @@ sections:
                 m: font-size:20px;line-height:1.5em
           - type: text
             html: >-
-              <p>Automation helps minimize errors, ensures strict process adherence ensuring employee confidence,
+              <p>Automation helps minimize errors, and ensures strict process adherence, building employee confidence,
               particularly among women, for a safe and secure travel experience.</p>
             id: f8b5af3
             css:
@@ -881,7 +881,7 @@ sections:
         items:
           - type: heading
             tag: h3
-            text: Clients who have chosen Neoffice
+            text: Clients who have chosen NeOffice
             id: c9c78d6
             css:
               self:
@@ -927,7 +927,7 @@ sections:
     items:
       - type: heading
         tag: h2
-        text: Features of Neoffice’s On Demand Travel
+        text: Features of NeOffice’s On Demand Travel
         id: 20433f1
         css:
           self:
@@ -986,7 +986,7 @@ sections:
                 m: font-size:20px;line-height:1.5em
           - type: text
             html: >-
-              simplifies on call cab booking  with a user-friendly ride booking and tracking interface for swift and
+              Simplifies on-call cab booking  with a user-friendly ride booking and tracking interface for swift and
               efficient operations.
             id: 26d5a0d
             css:
@@ -1141,7 +1141,7 @@ sections:
                 m: font-size:20px;line-height:1.5em
           - type: text
             html: >-
-              <p>Gain real-time insights with Neoffice's automated dashboards, empowering data-driven decisions and
+              <p>Gain real-time insights with NeOffice's automated dashboards, empowering data-driven decisions and
               progress tracking.</p>
             id: 5b358f7
             css:
@@ -1247,7 +1247,7 @@ sections:
                 m: font-size:20px;line-height:1.5em
           - type: text
             html: >-
-              Manage all oncall operations effortlessly with centralized console, providing a comprehensive view for
+              Manage all on-call operations effortlessly with a centralized console, providing a comprehensive view for
               efficient scheduling and issue resolution.
             id: 4f27f2c
             css:
@@ -1354,7 +1354,7 @@ sections:
                 m: font-size:20px;line-height:1.5em
           - type: text
             html: >-
-              <p>Ensure 24/7 safety with Neoffice: instant booking, tracking, SOS alerts, and secure drops for
+              <p>Ensure 24/7 safety with NeOffice: instant booking, tracking, SOS alerts, and secure drops for
               employees.</p>
             id: e7153e0
             css:
@@ -1432,7 +1432,7 @@ sections:
                 m: font-size:20px;line-height:1.5em
           - type: text
             html: >-
-              Neoffice provides unrivaled transparency in commute operations, enabling informed decisions for superior
+              NeOffice provides unrivaled transparency in commute operations, enabling informed decisions for superior
               efficiency. Embrace the future of hassle-free corporate travel management, achieving cost-effective and
               secure travel with our data-driven solution
             id: d976af1
@@ -1459,7 +1459,7 @@ sections:
                 m: font-size:20px;line-height:1.5em
           - type: text
             html: >-
-              Simplify transport operations with Neoffice, enhancing visibility and control while automating compliance
+              Simplify transport operations with NeOffice, enhancing visibility and control while automating compliance
               for cost-efficient, effortless employee commuting.
             id: 1ed090d
             css:
@@ -1501,7 +1501,7 @@ sections:
                 m: font-size:20px;line-height:1.5em
           - type: text
             html: >-
-              Neoffice ensures employee safety through geofencing, panic alarms, safe drop-offs, and escorts, providing
+              NeOffice ensures employee safety through geofencing, panic alarms, safe drop-offs, and escorts, providing
               a secure commute. Our user-friendly app offers real-time ride tracking, and we continually improve based
               on employee feedback for an enhanced travel experience
             id: 5eca465
@@ -1529,7 +1529,7 @@ sections:
           - type: text
             html: >-
               Our cloud-hosted app, powered by AWS, guarantees the protection of sensitive information, backed by GDPR
-              and ISO 27001 certifications Regular VAPT assessments provides proactive defense against threats.
+              and ISO 27001 certifications. Regular VAPT assessments provide proactive defense against threats.
             id: d4449c8
             css:
               self:

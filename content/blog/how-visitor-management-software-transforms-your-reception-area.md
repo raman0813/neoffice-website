@@ -68,19 +68,19 @@ The benefits of a Visitor Management System (VMS) include:
 
 Visitor management software is a great investment for receptionists. It will help them manage their workloads, keep track of visitors and maintain safety in the building.
 
-### Why choose Neoffice visitor management system?
+### Why choose NeOffice visitor management system?
 
 It's all about the guest experience.
 
-At Neoffice, we believe that your visitors are the heart of your business, so we've built our platform to make it easy for you to manage every aspect of their visit from one place. Our visitors are a [key part of your business](/major-benefits-of-a-visitor-management-system-that-makes-it-must-have-for-your-company/). They are what gives you an edge over your competitors and help you grow your brand. That's why we designed our visitor management system to meet the needs of businesses big and small—whether you want to track visitors' attendance at an event, use them as a source of leads, or just make sure they have a great time when they visit your facility.
+At NeOffice, we believe that your visitors are the heart of your business, so we've built our platform to make it easy for you to manage every aspect of their visit from one place. Our visitors are a [key part of your business](/major-benefits-of-a-visitor-management-system-that-makes-it-must-have-for-your-company/). They are what gives you an edge over your competitors and help you grow your brand. That's why we designed our visitor management system to meet the needs of businesses big and small—whether you want to track visitors' attendance at an event, use them as a source of leads, or just make sure they have a great time when they visit your facility.
 
 From booking and pricing to check-in and check-out, you'll be able to keep track of your guests' needs and preferences while also providing a smooth transition between departments, making sure they feel like they're being taken care of by the entire team at once.
 
 Our visitor management system combines all aspects of the guest experience on one platform for easy maintenance, control, and data analysis.
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

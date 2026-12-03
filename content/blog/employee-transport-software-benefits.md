@@ -45,7 +45,7 @@ Pen and paper-based manual transportation methods increased operating costs on m
 
 However, if the cost-per-km was recalculated, for example, if employees lived close to the business, this frequently led to firms paying a significantly larger rate.
 
-First off, businesses can use customised models of **employee transport management software** based on distances documented thanks to the agility of an automated transport system integrated with a GPS tracking system/mobile devices . Mileage travelled by each vehicle may be tracked using modern GPS monitoring. As a result, businesses may determine their expenses precisely based on variables such as distance, duration, fuel economy relative to traffic, etc., and reach an agreement with the vendor on reasonable prices of service. This generates considerable savings. Companies can save up to 20% by balancing cost and distance. 
+First off, businesses can use customised models of **employee transport management software** based on distances documented thanks to the agility of an automated transport system integrated with a GPS tracking system/mobile devices. Mileage travelled by each vehicle may be tracked using modern GPS monitoring. As a result, businesses may determine their expenses precisely based on variables such as distance, duration, fuel economy relative to traffic, etc., and reach an agreement with the vendor on reasonable prices of service. This generates considerable savings. Companies can save up to 20% by balancing cost and distance. 
 
 Second, automation makes it possible to organize a fleet effectively by creating new routes each day depending on pick-up and drop-off requests, vehicle grades, scheduling, etc. This lowers the cost by an additional 5–10% and allows for optimal vehicle occupancy.
 
@@ -61,7 +61,7 @@ A rapid overview of all trips and issues that need to be resolved is provided th
 
 ### 4. Comprehensive Coverage
 
-The journey function can be completely covered and mapped using a GPS tracking device/MobileDevices . The Master Interface is used by the travel control desk to monitor bookings, assign employees to groups according to the regulations that apply, and follow vehicles until all employees have arrived at their destinations safely and on schedule.
+The journey function can be completely covered and mapped using a GPS tracking device/MobileDevices. The Master Interface is used by the travel control desk to monitor bookings, assign employees to groups according to the regulations that apply, and follow vehicles until all employees have arrived at their destinations safely and on schedule.
 
 Emergency pauses and unexpected delays are specifically reported and documented when routes deviate from those planned in advance. Tracking of female-only passenger vehicles is more thorough. So that no places are unmapped or unmonitored, the best GPS tracking systems may adapt their services based on specific customer needs.
 
@@ -119,13 +119,13 @@ As a result, your GPS tracking system's essential components must be:
 
 Companies are under intense pressure to maintain Revenues & Costs in today's highly competitive global marketplace. To control costs and maximise employee workdays, they can automate staff transportation utilising a GPS tracking device/ Mobile Phone. It is becoming a crucial necessity rather than a luxury.
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-Neoffice Employee Transport Management Solutions is a complete solution which covers the entire lifecycle of transport from demand to fulfilment to payment to the vendors , all on one platform. It incorporates many safety features like Live trackking , Safe drop confirmation , panic alarm on both employee and driver mobile and the solution can help the client optimise their costs with automatic allocation of vechicles , intelligent routing etc.
+NeOffice Employee Transport Management Solutions is a complete solution which covers the entire lifecycle of transport from demand to fulfilment to payment to the vendors, all on one platform. It incorporates many safety features like Live tracking, Safe drop confirmation, panic alarm on both employee and driver mobile and the solution can help the client optimise their costs with automatic allocation of vehicles, intelligent routing etc.
 
-To know more about how Neoffice can help you in automating your employee transport operations please do write to us at **sales@neoffice.ai**
+To know more about how NeOffice can help you in automating your employee transport operations please do write to us at **sales@neoffice.ai**
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

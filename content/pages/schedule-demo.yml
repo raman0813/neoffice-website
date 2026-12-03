@@ -318,7 +318,7 @@ sections:
         items:
           - type: heading
             tag: h2
-            text: Clients who have chosen Neoffice as their Preferred Automation Partner
+            text: Clients who have chosen NeOffice as their Preferred Automation Partner
             id: a823775
             css:
               self:

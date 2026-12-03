@@ -84,13 +84,13 @@ The worry about contracting the coronavirus is still very strong. You must there
 
 For proper hot desking, technology is a necessity. As a result, furnish your office space with high-speed internet and functional office equipment. Ensure that every employee has access to the collaboration and project management tools they require in order to communicate with one another and stay informed about team activities.
 
-Neoffice offers a hot desking solution that is easy to use, flexible and cost-effective. The system allows you to place your desk anywhere in the office, at any time. You can also book meeting rooms, conference rooms or even the entire office with just a few clicks.
+NeOffice offers a hot desking solution that is easy to use, flexible and cost-effective. The system allows you to place your desk anywhere in the office, at any time. You can also book meeting rooms, conference rooms or even the entire office with just a few clicks.
 
 In addition to saving money and making better use of space, **hot desking app** promotes collaboration among employees by encouraging them to work together in an open plan office environment. This can help boost productivity by removing barriers between departments and providing opportunities for new ideas and processes to emerge from spontaneous conversations between coworkers who may not normally interact on a daily basis.
 
-## Neoffice Hybrid Workplace Management Solution
+## NeOffice Hybrid Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

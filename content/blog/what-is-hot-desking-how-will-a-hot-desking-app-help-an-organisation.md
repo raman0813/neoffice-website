@@ -1,9 +1,9 @@
 ---
-title: What is Hot Desking ? How will a Hot Desking App help an organisation
+title: What is Hot Desking? How will a Hot Desking App help an organisation
 date: '2022-05-11'
 image: /wp-content/uploads/2022/05/hotdesk.jpg
 description: The ‘hot desking’ model is a method of managing office desks in which the seat are not allocated to specific members of staff.
-seoTitle: What is Hot Desking ? How will a Hot Desking App help an organisation?
+seoTitle: What is Hot Desking? How will a Hot Desking App help an organisation?
 categories:
   - Hybrid Workplace
   - Meeting Room Booking
@@ -27,7 +27,7 @@ Hot desking refers to utilising any of the available set of desks in a marked-ou
 
 The idea is to bring flexibility to your workspace – allowing employees to move around the office floor to accommodate different daily activities, to work directly with their team or collaborate with different colleagues, and to work in the area that is most appropriate for your current projects or goal
 
-####  **How It Works :**
+####  **How It Works:**
 
  By simply using non-allocated desks or workstations within your workspace, hot desking gives your team the freedom to sit where they want, when they want. This can seem overwhelming to manage, but with [desk booking technology](/workspace/desk-booking-software/), desks can be easily booked in advance via a web app or a [hot desk booking mobile app](/workspace/desk-booking-software/). A good desk booking system will have easy ways for employees to ‘[check in’](/products/office-pass/) to their booked desks – using a QR code functionality.
 
@@ -51,6 +51,6 @@ In the modern workspace, desk sharing and hot desking has seen a surge in popula
 
 ## **How to Hot Desk Effectively?**
 
- The key to an excellent [hot desking app](/workspace/desk-booking-software/) is to ensure the technology used is simple, easy-to-use and built to last. Seat management tools  provide everything needed to most efficiently manage shared desks via Web app or mobile app . Mobile first use is getting a traction in a modern workforce due to use of booking a desk even during your commute to office.
+ The key to an excellent [hot desking app](/workspace/desk-booking-software/) is to ensure the technology used is simple, easy-to-use and built to last. Seat management tools  provide everything needed to most efficiently manage shared desks via Web app or mobile app. Mobile first use is getting a traction in a modern workforce due to use of booking a desk even during your commute to office.
 
-[Neoffice](/) offers single app for all workspace booking – right from hot desking, Scheduling, Meeting room booking, Car park slot booking, Cafeteria seat and book my meal to a contactless visitor management system. Read more about us on [neoffice.ai](/)
+[NeOffice](/) offers single app for all workspace booking – right from hot desking, Scheduling, Meeting room booking, Car park slot booking, Cafeteria seat and book my meal to a contactless visitor management system. Read more about us on [neoffice.ai](/)

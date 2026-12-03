@@ -27,11 +27,11 @@ With interactive meeting room management software, many of this friction can be 
 
  ·      In case of postponement of the meeting, they can modify the date and time according to future availability. A workflow disinfection can also be started to ensure a clean room that others can use.
 
-Along with the afore-mentioned pointers, here are a list of factors that needs to be taken into account while setting up your your meeting room booking system:
+Along with the afore-mentioned pointers, here is a list of factors that need to be taken into account while setting up your meeting room booking system:
 
  **Touchless sign-ins:**
 
-Contactless systems are quickly becoming essential to maintaining a hybrid workplace. With the right meeting room management software, you can select a meeting room from your laptop or mobile device. In addition, QR codes can also be used to check-in to the designated meeting room. You can also affix QR codes to any available resource in the meeting room for employees to access . It will also help you stay informed if someone has or has not checked in to their reserved conference room.
+Contactless systems are quickly becoming essential to maintaining a hybrid workplace. With the right meeting room management software, you can select a meeting room from your laptop or mobile device. In addition, QR codes can also be used to check-in to the designated meeting room. You can also affix QR codes to any available resource in the meeting room for employees to access. It will also help you stay informed if someone has or has not checked in to their reserved conference room.
 
 **Data-first Solution:**
 

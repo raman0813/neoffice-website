@@ -27,7 +27,7 @@ Hybrid office requirements vary across different verticals in an organization an
 
 We have a robust team that cater to your customized needs and overcome your business challenges. Every business is unique and due diligence from a problem-solution perspective is required to make a hybrid setup work.  We have multiple options that can be customised based on your business size and requirements to manage multiple teams & projects, and safeguard your business continuity with ease.
 
-**Enabling Data-Driven decision making :**
+**Enabling Data-Driven decision making:**
 
 Data plays a major role in the post-pandemic era where for companies to take a call on who has to work in-office and who doesn’t. The use of modern analytics and a digitised workplace offer ways to make previously unmeasurable performance more apparent. With the help of our [health declarations surveys](/products/survey-forms/), employee feedback forms and contact tracing metrics companies can now identify vulnerable employee groups and also monitor potential disengagement of remote workers.
 

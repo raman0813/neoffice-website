@@ -62,13 +62,13 @@ If the necessity arises, you can utilize [visitor management software](/workspac
 
 Visitor management software offers a seamless, contemporary experience for both your team and visitors. Both your team and your visitors will enjoy the lobby experience more smoothly with the use of visitor management software. You can give visitors a wonderful first impression and an effective experience from the time they register to the time they leave—and beyond—by employing a tool to track visits.
 
-## Get the Neoffice Visitor Management Software Advantage
+## Get the NeOffice Visitor Management Software Advantage
 
-Neoffice offers an excellent visitor management system that will suit your needs. The system allows you to manage your visitors, schedule visits and even track the progress of the visit. It is easy to use, and you can do everything online or via your mobile phone. Our visitor management system lets you know who visited whom, when and from where so that you can easily keep track of all the visitors. You can even customize the reports based on your requirements. Also, it allows you to integrate it with any existing database or CRM software for better integration and usability.
+NeOffice offers an excellent visitor management system that will suit your needs. The system allows you to manage your visitors, schedule visits and even track the progress of the visit. It is easy to use, and you can do everything online or via your mobile phone. Our visitor management system lets you know who visited whom, when and from where so that you can easily keep track of all the visitors. You can even customize the reports based on your requirements. Also, it allows you to integrate it with any existing database or CRM software for better integration and usability.
 
-## Neoffice Hybrid Workplace Management Solution
+## NeOffice Hybrid Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

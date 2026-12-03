@@ -35,7 +35,7 @@ In other cases, a small meeting space setup results in overcrowding of people. T
 
 There might also be times when a team or individuals soliciting a ‘quiet space’ end up taking up the space without prior booking, thus hampering the possibility of properly using the space for departments with a necessity.
 
-In order to solve all these problems, our [**Neoffice : Conference Room Booking feature**](/workspace/meeting-room-booking-software/) from will be of mighty help. This will aid in streamlining the process of scheduling and maintaining your conference rooms without any mismanagement. Booking software are a good investment option to consider for companies who are switching to a hybrid working environment.
+In order to solve all these problems, our [**NeOffice: Conference Room Booking feature**](/workspace/meeting-room-booking-software/) from will be of mighty help. This will aid in streamlining the process of scheduling and maintaining your conference rooms without any mismanagement. Booking software are a good investment option to consider for companies who are switching to a hybrid working environment.
 
 **Here are some of the reasons why:**
 

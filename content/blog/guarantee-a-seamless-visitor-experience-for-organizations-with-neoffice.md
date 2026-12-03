@@ -34,7 +34,7 @@ An ideal visitor management system is one that has a perfect mix of human intera
 
 **Minimize waiting time:**
 
-As a result of visitor management systems, guests have no longer to spell out their names at the reception desk. Employees can send a link to the clients to key in the details prior to their arrival, that can be utilized for gain entry to the office. In certain VMS softwares like [**NeOffice**](/), this function can be incorporated into room booking software, which will immediately communicate any guest requests to reception, allowing them to prepare visitor passes beforehand. This also mitigates the waiting time usually spent by the visitors, while waiting for the reception to identify & inform their hosts about their arrival. When a guest arrives, an instant message can be sent to the meeting organiser to notify them that they are waiting, minimize hassles and freeing up reception.
+As a result of visitor management systems, guests have no longer to spell out their names at the reception desk. Employees can send a link to the clients to key in the details prior to their arrival, that can be utilized for gain entry to the office. In certain VMS software like [**NeOffice**](/), this function can be incorporated into room booking software, which will immediately communicate any guest requests to reception, allowing them to prepare visitor passes beforehand. This also mitigates the waiting time usually spent by the visitors, while waiting for the reception to identify & inform their hosts about their arrival. When a guest arrives, an instant message can be sent to the meeting organiser to notify them that they are waiting, minimize hassles and freeing up reception.
 
 **Conclusion:**
 

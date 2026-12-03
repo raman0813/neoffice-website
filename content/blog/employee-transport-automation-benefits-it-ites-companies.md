@@ -3,7 +3,7 @@ title: How Employee Transport Automation Can Benefit IT/ITES Companies.
 date: '2023-04-28'
 image: /wp-content/uploads/2023/04/employee-working-taxi.jpg
 description: Explore how employee transport automation is revolutionizing IT companies. Discover benefits & challenges.
-seoTitle: 'Employee Transport Automation in IT Companies : The Benefits'
+seoTitle: 'Employee Transport Automation in IT Companies: The Benefits'
 categories:
   - Employee Engagement
   - Employee Transport
@@ -85,13 +85,13 @@ Implementing employee transport automation can be a complex and challenging proc
 
 Implementing employee transport automation involves many stakeholders, including employees, transport providers, and IT teams.
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice Employee Transport](/employee-transport/) Management Solutions is a complete solution which covers the entire lifecycle of transport from demand to fulfilment to payment to the vendors , all on one platform. It incorporates many safety features like Live trackking , Safe drop confirmation , panic alarm on both employee and driver mobile and the solution can help the client optimise their costs with automatic allocation of vechicles , intelligent routing etc.
+[NeOffice Employee Transport](/employee-transport/) Management Solutions is a complete solution which covers the entire lifecycle of transport from demand to fulfilment to payment to the vendors, all on one platform. It incorporates many safety features like Live tracking, Safe drop confirmation, panic alarm on both employee and driver mobile and the solution can help the client optimise their costs with automatic allocation of vehicles, intelligent routing etc.
 
-To know more about how Neoffice can help you in automating your employee transport operations please do write to us at **sales@neoffice.ai**
+To know more about how NeOffice can help you in automating your employee transport operations please do write to us at **sales@neoffice.ai**
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

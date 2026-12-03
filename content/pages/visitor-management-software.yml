@@ -1,7 +1,7 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
 title: Best Visitor Management Software | NeOffice
 description: >-
-  Elevate guest experiences with Neoffice's Visitor Management System, offering real-time insights into visitor data and
+  Elevate guest experiences with NeOffice's Visitor Management System, offering real-time insights into visitor data and
   user analytics.
 url: /visitor-management-software/
 sections:
@@ -63,8 +63,7 @@ sections:
           - type: heading
             tag: h1
             text: >-
-              <span style="color:#2EBCF0; font-size:60px; font-weight:700;">Welcome a visitor, </span> Send back a
-              friend.
+              <span style="color:#2EBCF0; font-size:60px; font-weight:700;">Welcome a visitor, </span> send back a friend.
             id: 0a006ef
             css:
               self:
@@ -81,8 +80,7 @@ sections:
           - type: heading
             tag: h1
             text: >-
-              <span style="color:#2EBCF0; font-size:30px; font-weight:700;">Welcome a visitor, </span> Send back a
-              friend.
+              <span style="color:#2EBCF0; font-size:30px; font-weight:700;">Welcome a visitor, </span> send back a friend.
             id: 3a45ca4
             css:
               self:
@@ -97,8 +95,7 @@ sections:
                 m: font-size:22px;line-height:38px
           - type: text
             html: |-
-              Our Visitor management system ensures that your guests have a seamless
-              delightful experience from check-in to checkout.
+              Our Visitor management system ensures that your guests have a seamless, delightful experience from check-in to checkout.
             id: c15c9ff
             css:
               self:
@@ -333,8 +330,7 @@ sections:
                 m: font-size:20px;line-height:1.5em
           - type: text
             html: >-
-              <p>Make a lasting impression on your guests by incorporating your company’s branding to the check-in
-              experience. Create a professional and personalized touch for every visitor.</p>
+              <p>Make a lasting impression on your guests by incorporating your company’s branding into the check-in experience. Create a professional and personalized touch for every visitor.</p>
             id: 9746aba
             css:
               self:
@@ -502,7 +498,7 @@ sections:
           - type: text
             html: >-
               <p>Option to collect feedback on their experience at your office. Frame questions and response options for
-              visitors to respond during checkout . Use this feedback for improving experience.</p>
+              visitors to respond during checkout. Use this feedback for improving experience.</p>
             id: 4fe9cff
             css:
               self:
@@ -552,7 +548,7 @@ sections:
             m: font-size:20px;line-height:1.5em
       - type: text
         html: >-
-          <p>Our Visitor management system ensures that your guests have a seamless delightful experience. Here’s why
+          <p>Our Visitor management system ensures that your guests have a seamless, delightful experience. Here’s why
           you could choose us!</p>
         id: 9f5ad31
         css:
@@ -607,7 +603,7 @@ sections:
                 m: font-size:20px;line-height:1.5em
           - type: text
             html: >-
-              <p>NeOffice mobile app streamlines visitor check-in. Employees can send invite link via SMS/email,
+              <p>NeOffice mobile app streamlines visitor check-in. Employees can send an invite link via SMS/email,
               visitors complete details online. Walk-in, use lobby tablet, and notify contact of arrival.</p>
             id: 6bd20f1
             css:
@@ -700,7 +696,7 @@ sections:
           - type: text
             html: >-
               <p>Visitors can check in with the lobby receptionist, give the information and documentation. Upon
-              submission, the host receives an alert. checkout can also be handled at lobby.</p>
+              submission, the host receives an alert. Checkout can also be handled at the lobby.</p>
             id: f8b5af3
             css:
               self:
@@ -771,7 +767,7 @@ sections:
         items:
           - type: heading
             tag: h3
-            text: Customers who chose Neoffice as their workplace partner.
+            text: Customers who chose NeOffice as their workplace partner.
             id: f4ed1f2
             css:
               self:
@@ -912,7 +908,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: span
-                    text: Manage all your visitor-related activity on our solution .
+                    text: Manage all your visitor-related activity on our solution.
                     id: 0c2178f
                     css:
                       self:
@@ -1100,7 +1096,7 @@ sections:
                 m: margin:0 0 20px 0
           - type: text
             html: >-
-              <p>Sign up now for a 15 days free trial and discover how effortless visitor management can be. Welcome
+              <p>Sign up now for a 15-day free trial and discover how effortless visitor management can be. Welcome
               your guests with confidence, and watch as they leave as friends!</p>
             id: 76db9cd
             css:

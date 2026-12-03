@@ -42,7 +42,7 @@ sections:
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
-            html: <p>Schedule a demo and find out now !</p>
+            html: <p>Schedule a demo and find out now!</p>
             id: cb8e066
             css:
               self:
@@ -416,7 +416,7 @@ sections:
         items:
           - type: heading
             tag: h3
-            text: Neoffice Helps You with Technology to Manage Your Desk Inventory Management
+            text: NeOffice Helps You Manage Your Desk Inventory with Technology
             id: f1218ed
             css:
               self:
@@ -432,7 +432,7 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p>Book a demo, and discover how Neoffice can elevate your employee experience for your workspace
+              <p>Book a demo, and discover how NeOffice can elevate your employee experience for your workspace
               bookings.</p>
             id: 5516dd8
             css:
@@ -475,9 +475,9 @@ sections:
                 d: width:13%
                 m: width:18%
           - type: icon-box
-            title: Visually Interactive floorplan
+            title: Visually Interactive Floor Plan
             html: >-
-              Search for a desk availability at the Office Location of your choice on our interactive floor plan in the
+              Check desk availability at the office location of your choice on our interactive floor plan in the
               Mobile / Web App.
             tag: h5
             position: top
@@ -518,7 +518,7 @@ sections:
           - type: icon-box
             title: Find a  Colleague
             html: >-
-              Need to collaborate with a colleague? Just search where they have have booked their seat and block your
+              Need to collaborate with a colleague? Just search where they have booked their seat and block your
               seat close to them.
             tag: h5
             position: top
@@ -625,8 +625,7 @@ sections:
           - type: icon-box
             title: Avoid Ghost Booking
             html: >-
-              Login to your desk with our QR code scanner. In case of a no show, the seat gets auto cancelled and seat
-              goes back for bookings by other users.
+              Log in to your desk with our QR code scanner. In case of a no-show, the booking is auto-cancelled and the seat goes back for bookings by other users.
             tag: h5
             position: top
             id: 3e4068e
@@ -679,8 +678,7 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p><span style="white-space: pre-wrap;">Neoffice offers you 3 ways you can manage your seat inventory
-              planning and booking</span></p>
+              <p><span style="white-space: pre-wrap;">NeOffice offers you 3 ways to manage your seat inventory planning and booking</span></p>
             id: 517fcc6
             css:
               self:
@@ -756,8 +754,7 @@ sections:
                         t: font-size:16px
                   - type: text
                     html: >-
-                      <p>Your employee can in a jiffy book a hot desk of their choice from our mobile or webapp. 3
-                      clicks and the booking gets done. Checkin from the QR code scanner and you are all set for a
+                      <p>Your employees can book a hot desk of their choice in a jiffy from our mobile or web app. Three clicks and the booking is done. Check in from the QR code scanner and you are all set for a
                       productive day.</p>
                     id: 988141c
                     css:
@@ -817,8 +814,8 @@ sections:
                         t: font-size:16px
                   - type: text
                     html: >-
-                      <p>Employee can request a desk for a specific time interval .Workplace team can check availability
-                      and reserve the same. Booking info pops up on the Digital pass of the employee app</p>
+                      <p>Employees can request a desk for a specific time interval. The workplace team can check availability
+                      and reserve the same. Booking info pops up on the digital pass in the employee app.</p>
                     id: 073ee56
                     css:
                       self:
@@ -878,7 +875,7 @@ sections:
                   - type: text
                     html: >-
                       <p>Automate your entire workforce seat allocation by scheduling employees to specific desks based
-                      on their rosters – daywise or different shifts. Saves you time and effort.</p>
+                      on their rosters – day-wise or different shifts. Saves you time and effort.</p>
                     id: 76e7d41
                     css:
                       self:
@@ -973,8 +970,8 @@ sections:
           - type: text
             html: >-
               <p>Block high-impact work spaces for members of a team. This feature allows you to create a space where
-              your team members can come , wokr together and collaborate on projects and share resources. These spaces
-              can only be booked by team managers , so you can have many dedicated areas for specific teams. </p>
+              your team members can come, work together and collaborate on projects and share resources. These spaces
+              can only be booked by team managers, so you can have many dedicated areas for specific teams. </p>
             id: f055f81
             css:
               self:
@@ -1086,7 +1083,7 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>Employee can check-in and check-out from their desk using the QR Code scanner on app.Avoid ghost
+              <p>Employees can check in and check out of their desk using the QR code scanner in the app. Avoid ghost
               bookings and manage seat availability in our interactive dashboards and heat maps</p>
             id: 8683a71
             css:
@@ -1158,9 +1155,8 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>When a employee books a desk, a digital pass gets generated on the app which has all information
-              pertaining to the booking . Employee can reschedule the time or cancel the booking from the office pass
-              section .</p>
+              <p>When an employee books a desk, a digital pass gets generated on the app which has all information
+              pertaining to the booking. The employee can reschedule the time or cancel the booking from the office pass section.</p>
             id: 1ec4b4d
             css:
               self:
@@ -1272,10 +1268,7 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>Hybird work is all about collaboration. Employee can plan their month schedule and mark days they are
-              WFH ,WFO , on travel etc on the team planner . The team can view each other schedule and can plan in
-              person collaboration meeting at office or virtual based on this. Managers can access this tool to review
-              and also smart schedule for allocating seats for his team members.</p>
+              <p>Hybrid work is all about collaboration. Employees can plan their monthly schedule and mark the days they are WFH, WFO, on travel, etc. on the team planner. The team can view each other's schedules and plan in-person or virtual collaboration meetings based on this. Managers can use this tool to review schedules and smart-schedule seats for their team members.</p>
             id: '2582e08'
             css:
               self:
@@ -1323,8 +1316,7 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p>Our Solution helps powering your workplace with multiple integrations . We can integrate with any cloud
-              based Solution with a API.</p>
+              <p>Our solution powers your workplace with multiple integrations. We can integrate with any cloud-based solution that has an API.</p>
             id: 2e5bc4d
             css:
               self:
@@ -1437,7 +1429,7 @@ sections:
                 d: width:80%
           - type: heading
             tag: h2
-            text: Oracle People Soft
+            text: Oracle PeopleSoft
             id: 08ff18e
             css:
               self:
@@ -1665,7 +1657,7 @@ sections:
                 items:
                   - type: heading
                     tag: h3
-                    text: Want to Optimize Your Desk Utilization ?
+                    text: Want to Optimize Your Desk Utilization?
                     id: 347ad28
                     css:
                       self:

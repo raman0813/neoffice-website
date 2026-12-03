@@ -36,7 +36,7 @@ Many company strategies include office hoteling, which provides flexible service
 
 ![hoteling app to book seats](/wp-content/uploads/2022/05/hoteling-app-2-e1652183835527.jpg)
 
-Ø **_Empowers employees & improves workplace culture_ :** By proving improved flexibility in workplaces, employees feel more seen and empowered. It demonstrates that supervisors and corporations trust people to do well in their jobs, resulting in a greater sense of autonomy and happiness. At the same time, in a hoteling setting, interactions between colleagues become more diversified, resulting in stronger and more diverse connections.
+Ø **_Empowers employees & improves workplace culture_:** By proving improved flexibility in workplaces, employees feel more seen and empowered. It demonstrates that supervisors and corporations trust people to do well in their jobs, resulting in a greater sense of autonomy and happiness. At the same time, in a hoteling setting, interactions between colleagues become more diversified, resulting in stronger and more diverse connections.
 
 **Ø _Heightened efficiency & productivity_:** The availability of hoteling office space for open office environments, activity-based offices, and flexible working environments is not only beneficial, but also essential for smooth daily operations and enhancing employee experience. Fixed seating or hot desking no longer work in offices with a large number of employees, resulting in all desks being occupied when employees arrive at work. By taking advantage of office hoteling, employees can efficiently plan their workdays.
 
@@ -44,7 +44,7 @@ Many company strategies include office hoteling, which provides flexible service
 
 **Ø _Increased Choices to work across locations:_** For major enterprises with several corporate campuses and worldwide satellite offices, office hoteling allows workers to work from anywhere in the globe while still having access to the resources they require. Having a unified experience across locations may assist enhance comfort, attention, and productivity when working in a new environment, especially for employees who need to travel to various sites every year.
 
-**So, what are the essential things to remember when implementing office hoteling ?**
+**So, what are the essential things to remember when implementing office hoteling?**
 
 [Hoteling app](/workspace/desk-booking-software/) in offices are highly successful when your company has the right technology to support them. It is also important to consider implementing technology for each individual workspace or establishing spaces within the office where employees can use these resources.
 

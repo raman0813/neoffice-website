@@ -74,26 +74,25 @@ sections:
               - title: How to manage hybrid work/flexible working with NeOffice?
                 html: >-
                   <p>With NeOffice, employees can book the type of space that they want depending on their workday. Be
-                  it a office desk , a parking slot or a cafeteria seat , NeOffice provides the employees with the
-                  flexibility on how, where &amp; when the want to work</p>
+                  it an office desk, a parking slot or a cafeteria seat, NeOffice gives employees the flexibility to choose how, where &amp; when they want to work.</p>
               - title: What are all the features available in NeOffice?
                 html: >-
-                  <p>At NeOffice we offer a comprehensive set of features that will you get most out of your office
+                  <p>At NeOffice we offer a comprehensive set of features that will help you get the most out of your office
                   space. Our three-in-one solution includes Desk Booking, Meeting Room Booking &amp; Visitor Management
-                  that is easy to implement and has everything you need create a perfect hybrid work environment</p>
+                  that is easy to implement and has everything you need to create a perfect hybrid work environment</p>
               - title: Is NeOffice onsite or cloud-based?
                 html: >-
                   <p>NeOffice is an easy to access cloud-based solution which makes deployment across any office
-                  location very simple. We are hosted on AWS .</p>
+                  location very simple. We are hosted on AWS.</p>
               - title: Can I integrate NeOffice with my existing software?
-                html: <p>Accordion Content</p>
+                html: <p>Yes. NeOffice works with Microsoft Outlook, Google Calendar, Microsoft Teams and Slack, supports Active Directory, SSO, SAML and LDAP for login, and connects to HR systems such as Darwinbox and Oracle PeopleSoft. Our APIs let you connect other cloud-based tools too. See <a href="/solutions/integrations/">Integrations</a>.</p>
               - title: What are the pre-requisites of NeOffice software?
                 html: >-
                   <p>Being a cloud-based application, there are no additional requirements and our software can be
                   easily installed on desktop or mobile. Our team will work with you to understand your unique
                   requirements so you can get started without any difficulty.</p>
               - title: How do I get in touch with the team?
-                html: <p>Accordion Content</p>
+                html: <p>Email us at <a href="mailto:sales@neoffice.ai">sales@neoffice.ai</a>, call +91 93 5377 6558, or <a href="/schedule-demo/">book a demo</a> and we will get back to you at the earliest.</p>
             id: 735b170
   - type: section
     id: ce483c3
@@ -130,42 +129,36 @@ sections:
                 html: >-
                   <p>Workspace scheduling software allows you to schedule whatever workspace you require using a single
                   tool. You can quickly view on the floor plan and book the places you require either on our mobile app
-                  or on our webapp . Once booked the pass get generated and the seat is blocked for you. It's a flexible
+                  or on our web app. Once booked, the pass is generated and the seat is blocked for you. It's a flexible
                   way to work without the fuss.</p>
               - title: How do you book a space in office?
                 html: >-
                   <p>Using NeOffice, you can book any type of space you require in office. Spaces like desks, meeting
                   rooms, parking, cafeteria seats can be easily booked under one single interface using an interactive
-                  floorplan. Choose your time, date &amp; location – tap and its done. Learn more about managing office
-                  space here. (will be linked to “book your work space” solution page)</p>
+                  floorplan. Choose your time, date &amp; location – tap and it's done. Learn more about managing office
+                  space here.</p>
               - title: How will I know which spaces are available?
                 html: >-
                   <p>You can search for available spaces by defining the type of space, reservation time, and amenities.
-                  Baes on your criteria, NeOffice will display available desk or conference room or office spaces which
+                  Based on your criteria, NeOffice will display available desk or conference room or office spaces which
                   will get highlighted in green once booked.</p>
               - title: What are the different ways using which you can book your desks?
                 html: >-
-                  <p>You can manage your desks using three types of booking- hot desking, hoteling or on behalf
-                  scheduling.</p><p>Hot desking, where employees share a common pool of desks instead of each employee
-                  being assigned a permanent desk. You can block certain part of the office to a particular team and
-                  only those team member can book there</p><p>Hoteling is a where you can inform the admin team to block
-                  a seat for you for a specific duration of time and this seat is reserved only for you . <br />where
-                  employees share a common pool of desks instead of each employee being assigned a permanent desk. You
-                  can block certain part of the office to a particular team and only those team member can book
-                  there</p><p>Scheduling is when employees are rostered to a set of desks depending on their shifts,
+                  <p>You can manage your desks using three types of booking: hot desking, hoteling or on behalf
+                  scheduling.</p><p>Hot desking is where employees share a common pool of desks instead of each employee
+                  being assigned a permanent desk. You can block a certain part of the office for a particular team so only those team members can book there.</p><p>Hoteling is where you ask the admin team to block a seat for you for a specific duration of time, and this seat is reserved only for you.</p><p>Scheduling is when employees are rostered to a set of desks depending on their shifts,
                   work or location. You can use different rules like scheduling one set of employees to come in on a
-                  Mon- Wen – Fri and another set to come in on Tue- Thru- Fri.</p>
+                  Mon–Wed–Fri and another set to come in on Tue–Thu–Fri.</p>
               - title: What is the use of meeting room booking software?
                 html: >-
-                  <p>Booking meeting rooms in advance will help the space being fully utilized thereby minimizing the
+                  <p>Booking meeting rooms in advance helps ensure the space is fully utilized, minimizing the
                   threat of no shows. You can also reschedule or cancel, invite &amp; notify visitors, opt for technical
                   support, all within minutes using NeOffice.</p>
               - title: What is a meeting room display & how can it be used?
                 html: >-
                   <p>A meeting or conference room display is a touchscreen that is cloud-enabled and used by businesses
                   to organise meetings and meeting venues. It notifies employees when rooms are available, allows them
-                  to check in for scheduled meetings, and allows them to secure meeting space on the spot if
-                  available</p><p>NeOffice's simple room scheduling software works with iPads, and other tabs &amp;
+                  to check in for scheduled meetings, and allows them to secure meeting space on the spot if available.</p><p>NeOffice's simple room scheduling software works with iPads, and other tabs &amp;
                   Android devices. Many businesses install digital room displays outside of meeting rooms so that
                   employees can quickly see current and upcoming events, as well as capacity, equipment, and other
                   important room information.</p>
@@ -205,11 +198,11 @@ sections:
                 html: >-
                   <p>Workspace scheduling software allows you to schedule whatever workspace you require using a single
                   tool. You can quickly view on the floor plan and book the places you require either on our mobile app
-                  or on our webapp . Once booked the pass get generated and the seat is blocked for you. It's a flexible
+                  or on our web app. Once booked, the pass is generated and the seat is blocked for you. It's a flexible
                   way to work without the fuss.</p>
               - title: How will I know when I have a visitor?
                 html: >-
-                  <p>Employees will receive alerts or notifications once the visitor sign-ins using the invite sent to
+                  <p>Employees will receive alerts or notifications once the visitor signs in using the invite sent to
                   them through SMS or E-mail.</p>
               - title: Are visitor walk-ins possible?
                 html: >-
@@ -219,8 +212,7 @@ sections:
                 html: >-
                   <p>NeoVMS (i.e.) NeOffice Visitor Management System is a companion app built to manage the visitor
                   flow at your office lobby in a contactless manner. The visitor on entering the premises can key in all
-                  the necessary details on the tab that is available at the front desk. During the process, the visitor
-                  photographs and ID proof is captured and an alert is automatically sent through SMS or Email to the
+                  the necessary details on the tab that is available at the front desk. During the process, the visitor's photograph and ID proof are captured and an alert is automatically sent through SMS or Email to the
                   person he is visiting. A customized print pass or badge is provided to the visitor for entry.</p>
             id: ec78337
   - type: section
@@ -268,8 +260,8 @@ sections:
                 html: >-
                   <p>NeOffice makes it easier than ever to analyze all of your collected data and stats. The Insights
                   function in your admin dashboard automatically generates and interprets the metrics you require into
-                  reports that give actionable analysis. You can figure out response to inquiries such as "How many
+                  reports that give actionable analysis. You can find answers to questions such as "How many
                   desks are being booked?" and "How many visitors have we had?" You can also customize your reports to
-                  look at data of a particular t or entire office to gain a better understanding of how your space is
+                  look at data of a particular team or the entire office to gain a better understanding of how your space is
                   being used.</p>
             id: 74675c8

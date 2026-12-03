@@ -67,17 +67,17 @@ First impressions count, and they're essential to making the workplace enjoyable
 
 Let's return to that crucial first impression at this point. A reliable guest management system that streamlines the check-in process, makes it simple to complete forms and connect to the internet and empowers front desk staff to be hospitable and engaging. This makes for a fantastic first impression. Visitors can tell right away that your business values their visit prioritises security, and is committed to improving workplace experiences through the use of cutting-edge technology.
 
-## What makes Neoffice Visitor Management System special?
+## What makes NeOffice Visitor Management System special?
 
-At Neoffice, we believe that a [visitor management system](/workspace/visitor-management-system/) should be more than just a way to keep track of who's coming and going. It should enhance the experience of everyone who walks through your door by welcoming visitors, capturing identification and credentials, tracking appointments and scanning badges with our single entry point solution.
+At NeOffice, we believe that a [visitor management system](/workspace/visitor-management-system/) should be more than just a way to keep track of who's coming and going. It should enhance the experience of everyone who walks through your door by welcoming visitors, capturing identification and credentials, tracking appointments and scanning badges with our single entry point solution.
 
 We know that you want to make sure your facility is safe while still being able to provide an exceptional experience—and that's why our visitor management system uses the latest technology to improve efficiency and security.
 
 With our visitor management system, there's no reason not to create delightful experiences for all your visitors!
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

@@ -2,7 +2,7 @@
 title: The do's and dont's of hot desking etiquette
 date: '2023-04-20'
 image: /wp-content/uploads/2023/04/hot-desking-etique.jpg
-description: Discover the dos and don'ts of hot desking etiquette with our comprehensive guide. Learn how to navigate shared workspaces effectively .
+description: Discover the dos and don'ts of hot desking etiquette with our comprehensive guide. Learn how to navigate shared workspaces effectively.
 seoTitle: The dos and dont's of hot desking etiquette
 categories:
   - Desk Booking
@@ -79,11 +79,11 @@ Everyone should adhere to the common sense principle of staying at home if they 
 
 ## The Takeaway
 
-When working with coworkers or other individuals in a shared space, there are unwritten conventions. Users are responsible for maintaining the security of the shared space in an open-plan office and coworking facility. Standard office etiquette demands frequent desk cleanings, a decrease in contamination, and a sense of responsibility for activities in the workplace due to the pandemic. Hot desks, coworking spaces, and open-plan offices are excellent places to work together with others on a team and meet new people. It enables you to forge bonds amongst team members from various corporations. In order to make these more efficient and simpler to achieve, the Neoffice hybrid workspace tools, including hot desking, does a wonderful job of making the process smooth.
+When working with coworkers or other individuals in a shared space, there are unwritten conventions. Users are responsible for maintaining the security of the shared space in an open-plan office and coworking facility. Standard office etiquette demands frequent desk cleanings, a decrease in contamination, and a sense of responsibility for activities in the workplace due to the pandemic. Hot desks, coworking spaces, and open-plan offices are excellent places to work together with others on a team and meet new people. It enables you to forge bonds amongst team members from various corporations. In order to make these more efficient and simpler to achieve, the NeOffice hybrid workspace tools, including hot desking, does a wonderful job of making the process smooth.
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

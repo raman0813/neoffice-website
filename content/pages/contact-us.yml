@@ -49,7 +49,7 @@ sections:
                 t: font-size:30px
                 m: font-size:20px
           - type: text
-            html: <p>Simply fill the contact form with your details and our team will get in touch with you soon</p>
+            html: <p>Simply fill in the contact form with your details and our team will get in touch with you soon</p>
             id: 022401c
             css:
               self:
@@ -212,7 +212,7 @@ sections:
         items:
           - type: heading
             tag: h2
-            text: Clients who have chosen Neoffice as their Workplace Automation Partner
+            text: Clients who have chosen NeOffice as their Workplace Automation Partner
             id: a823775
             css:
               self:

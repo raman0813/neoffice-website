@@ -3,7 +3,7 @@ title: How to Communicate Effectively in a Hybrid Workplace?
 date: '2022-12-22'
 image: /wp-content/uploads/2022/12/Dec-22_Effective-Employee-communcations.png
 description: We look at the way communication has changed as a result of hybrid and remote-first working and to help ensure these changes are positive.
-seoTitle: How to Communicate Effectively in a Hybrid Workplace ?
+seoTitle: How to Communicate Effectively in a Hybrid Workplace?
 categories:
   - Employee Engagement
   - Future of Work
@@ -81,9 +81,9 @@ What each of these tips illustrates is something fundamental to the new working 
 
 More than anything, however, what has become clear since 2020 is the need for reliable means of feedback. Communication isn’t just about how teams communicate with one another—it’s about how employees have a say in process and policy. If nothing else, the most important step forward is to make sure your workers have a way of speaking up
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

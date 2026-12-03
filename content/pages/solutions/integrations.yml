@@ -47,7 +47,7 @@ sections:
                   10px 10px 10px
           - type: heading
             tag: h1
-            text: Make Most of your system with easy integrations
+            text: Make the Most of Your System with easy integrations
             id: 81b53fe
             css:
               ' > .wc':
@@ -239,9 +239,8 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>You can book your space using MS Outlook or Google through Smart Calendar. Search for a space, check
-              its details and book, then relax as Smart Calendar automatically keeps meeting information up-to-date ,
-              even when changes are made.</p>
+              <p>You can book your space using MS Outlook or Google Calendar through Smart Calendar. Search for a space, check
+              its details and book, then relax as Smart Calendar automatically keeps meeting information up-to-date, even when changes are made.</p>
             id: 7830ffc
             css:
               self:
@@ -313,7 +312,7 @@ sections:
           - type: text
             html: >-
               <p>NeOffice <a href="https://en.wikipedia.org/wiki/Digital_integration">integrates</a> with Active
-              Directory/ SSO to make user login and account management even easier Sync with Active Directory to keep
+              Directory/ SSO to make user login and account management even easier. Sync with Active Directory to keep
               employee details up-to-date. Automatically update your employee directory when you update Active
               Directory.</p>
             id: de3de9e
@@ -426,8 +425,8 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>Automatically send real-time notifications to employee in case of any updates on communication channels
-              like Mail , SMS , Inapp Notifications .</p>
+              <p>Automatically send real-time notifications to employees in case of any updates on communication channels
+              like email, SMS and in-app notifications.</p>
             id: 71efbc3
             css:
               self:
@@ -499,8 +498,7 @@ sections:
           - type: text
             html: >-
               <p>Our API (Application Program Interface) can be used to integrate our cloud-based services in a way that
-              will deliver a better workplace experience. Using our software, Companies can create their own workflows
-              that suits their specific needs.</p>
+              will deliver a better workplace experience. Using our software, companies can create their own workflows that suit their specific needs.</p>
             id: cb6cfb9
             css:
               self:
@@ -637,8 +635,8 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>Our workplace scheduling platform provide data that track workspace use and utilization across your
-              business. this enables you to take more informed decisions about your workspace.</p>
+              <p>Our workplace scheduling platform provides data that tracks workspace use and utilization across your
+              business. This enables you to take more informed decisions about your workspace.</p>
             id: 7f6fa74
             css:
               self:
@@ -685,8 +683,7 @@ sections:
                 m: font-size:20px
           - type: text
             html: >-
-              <p>Our Solution helps powering your workplace with multiple integrations . We can integrate with any cloud
-              based Solution with a API .</p>
+              <p>Our solution powers your workplace with multiple integrations. We can integrate with any cloud-based solution that has an API.</p>
             id: d5ab1ad
             css:
               self:

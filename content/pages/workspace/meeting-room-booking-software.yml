@@ -1,5 +1,5 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
-title: Meeting Room Booking Software for workspaces| Neoffice
+title: Meeting Room Booking Software for workspaces| NeOffice
 description: >-
   Meet our smart meeting room booking software that helps employees find & book the room of their choice within minutes
   using our mobile app.
@@ -61,7 +61,7 @@ sections:
           - type: text
             html: >-
               <p><span style="font-weight: 400;">Our smart meeting room booking software simplifies the process of
-              finding and booking the right room for your needs. Now Reserve , Meet and Collaborate with your teams with
+              finding and booking the right room for your needs. Now reserve, meet and collaborate with your teams with
               ease.</span></p>
             id: 6335a60
             css:
@@ -832,7 +832,7 @@ sections:
           - type: text
             html: >-
               <p>Create new bookings, reschedule or cancel existing reservations, swap and invite new attendees as
-              necessary. To avoid any confusion, any changes will automatically notified to all attendees.</p>
+              necessary. To avoid any confusion, any changes will automatically be notified to all attendees.</p>
             id: 9dd1b22
             css:
               self:
@@ -881,7 +881,7 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p>Interactive display features who has booked the room and for what duration. You can also block your
+              <p>The interactive display shows who has booked the room and for what duration. You can also block your
               meeting from the room display.</p>
             id: c902489
             css:
@@ -1154,7 +1154,7 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              With meeting room bookings on high demand, now is the time to up the ante of the management &amp; ensure
+              With meeting room bookings in high demand, now is the time to up the ante of the management &amp; ensure
               employees have access to the space they need to work productively as more people return to office.
             id: 49dc5a1
             css:
@@ -1284,7 +1284,7 @@ sections:
                         m: font-size:16px
                   - type: text
                     html: >-
-                      <p>Data analytics on meeting room space utilisation e.g meeting duration, average meetings per
+                      <p>Data analytics on meeting room space utilisation e.g. meeting duration, average meetings per
                       day, time saved by adding participant check-ins etc are available on our meeting room booking
                       software.</p>
                     id: e26f6e2

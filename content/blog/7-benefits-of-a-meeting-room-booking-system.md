@@ -59,7 +59,7 @@ Finding and booking a room can be made even simpler by selecting a system that o
 
 It is essential to have a system that substitutes older, more manual methods of room reservation in a modern workplace. Offices that have a good system in place can experience considerable increases in productivity, morale, and efficient use of space. Business regulations and procedures can aid in making rooms accessible to those in need.
 
-Neoffice is the **[best meeting room booking app](/workspace/meeting-room-booking-software/)** that provides a simple and easy solution to manage your meeting rooms. It is a cloud-based software that allows you to search for a suitable meeting room at your location, check availability of the attendees, and make a reservation instantly with Neoffice.
+NeOffice is the **[best meeting room booking app](/workspace/meeting-room-booking-software/)** that provides a simple and easy solution to manage your meeting rooms. It is a cloud-based software that allows you to search for a suitable meeting room at your location, check availability of the attendees, and make a reservation instantly with NeOffice.
 
 The software offers you a highly customizable platform to create an online booking system for your organization. The application helps you build an efficient office management system that improves productivity and reduces the time spent on managing meetings.
 
@@ -71,11 +71,11 @@ When choosing a **[meeting room booking system](/workspace/meeting-room-booking-
 
 Go over the various features that meeting room booking software has to offer. Every system has its own unique set of features. Take into account the software's platform compatibility as the booking systems can succeed or fail based on their ability to provide customer service.
 
-Neoffice offers **[best meeting room booking app](/workspace/meeting-room-booking-software/)** that simplifies the process of finding and booking the right room for your needs. Neoffice simplifies the process of finding and booking the right room for your needs. Neoffice is designed to help you find and book space with ease. With a few clicks, you can reserve a conference or training room at any time of day or night – whether you need it for an hour or several days. Our web-based reservation system makes it easy to book space online using a secure, self-service portal. Our online booking system is perfect for businesses of all sizes that need to reserve space quickly and easily without having to pick up the phone or wait on hold with an operator.
+NeOffice offers **[best meeting room booking app](/workspace/meeting-room-booking-software/)** that simplifies the process of finding and booking the right room for your needs. NeOffice simplifies the process of finding and booking the right room for your needs. NeOffice is designed to help you find and book space with ease. With a few clicks, you can reserve a conference or training room at any time of day or night – whether you need it for an hour or several days. Our web-based reservation system makes it easy to book space online using a secure, self-service portal. Our online booking system is perfect for businesses of all sizes that need to reserve space quickly and easily without having to pick up the phone or wait on hold with an operator.
 
-### [**Neoffice**](/) **Hybrid Workplace Management Solution**
+### [**NeOffice**](/) **Hybrid Workplace Management Solution**
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

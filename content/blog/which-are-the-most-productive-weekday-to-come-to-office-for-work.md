@@ -1,9 +1,9 @@
 ---
-title: Which are the most productive weekdays to come to office in a hybrid work setup ?
+title: Which are the most productive weekdays to come to office in a hybrid work setup?
 date: '2022-10-20'
 image: /wp-content/uploads/2022/10/Most-productive-weekday-in-a-hybrid-office-setup1-1.webp
 description: In this article, we’ll show you how to based on employee feedback which days of the week which are most productive to plan to visit office.
-seoTitle: The most productive day to come to office for hybridwork ?
+seoTitle: The most productive day to come to office for hybrid work?
 categories:
   - Back To Work
   - Employee Engagement
@@ -25,7 +25,7 @@ author: NeOffice Team
 
 In theory, a hybrid work schedule should provide you with the best of remote working while still striving to focus on the benefits of collaboration and execution, therefore it has undoubtedly emerged as the new norm for many teams and businesses. However, to properly integrate remote work with in-office work settings, you must design and oversee a system that respects the adaptability and independence of remote work schedules while upholding the systematic and highly communicative nature of conventional workflows
 
-## What is a Hybrid Work Schedule ?
+## What is a Hybrid Work Schedule?
 
 What does hybrid working mean, exactly?
 
@@ -120,9 +120,9 @@ According to the study by Travel Perk
 
 It is obvious that a hybrid office set-up is the future of co-working, if only for its efficiency in space management and the ability to offer employees the best possible working environment. We hope to see more companies embrace this idea, as it will greatly improve productivity and create an enjoyable work environment
 
-## Neoffice Hybrid Workplace Management Solution
+## NeOffice Hybrid Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

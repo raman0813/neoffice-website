@@ -1,5 +1,5 @@
 ---
-title: 'The ultimate guide to getting back to work post pandemic : Tips & Tricks'
+title: 'The ultimate guide to getting back to work post pandemic: Tips & Tricks'
 date: '2022-01-22'
 image: /wp-content/uploads/2022/01/young-business-woman-work-office-scaled.jpg
 description: Each workplace has its own set of perks & challenges. Let’s walk you through some tips & tricks that will make getting back to work easier.
@@ -32,4 +32,4 @@ Give yourself a pep-talk and mentally prep-up about getting back to your workpla
 
 Lack of human interaction and the constantly looming uncertainties is sure to bring anyone down. Seek help immediately if you are feeling emotionally challenged and are unable to manage your daily schedule. Venting out your thoughts & emotions onto a journal every single day will definitely make you feel better. Finally, keep in mind that we are all in this together and will come out stronger than before.
 
-Our product **NeOffice Workp****lace Management Solution”** makes return-to-work a simple and hassle-free process.
+Our product **NeOffice Workplace Management Solution** makes return-to-work a simple and hassle-free process.

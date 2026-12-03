@@ -122,11 +122,11 @@ Once you are aware of your goals, you may consider how to achieve them and weave
 
 The mass adoption of hybrid working may have been sparked by the COVID pandemic and any lockdowns, but technology is the enabler that makes it possible for us to do so successfully. Hybrid working will advance and develop alongside technology as it does so. It will get simpler, and maybe more crucially, we'll get better and more adept at it.
 
-This has become much easier with hybrid workspace tools like meeting room booking systems, hotdesking, visitor management systems and more!
+This has become much easier with hybrid workspace tools like meeting room booking systems, hot desking, visitor management systems and more!
 
-## Neoffice Hybrid Workplace Management Solution
+## NeOffice Hybrid Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

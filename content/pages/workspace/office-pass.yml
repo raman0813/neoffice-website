@@ -61,7 +61,7 @@ sections:
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
-            html: "<p data-pm-slice=\"1 1 []\">Office Pass 's touchless QR code check-in system ensures a safe and secure sign-in process for employees &amp; visiting guests.\_</p>"
+            html: "<p data-pm-slice=\"1 1 []\">Office Pass’s touchless QR code check-in system ensures a safe and secure sign-in process for employees &amp; visiting guests.\_</p>"
             id: dbb80a0
             css:
               self:

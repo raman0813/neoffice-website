@@ -3,7 +3,7 @@ title: Why are in-person meetings better?
 date: '2022-08-17'
 image: /wp-content/uploads/2022/08/Aug-22-_01-_-Blog-image-redd-PTRzqc_h1r4-unsplash.jpg
 description: We believe that face-to-face meetings are invaluable as they provide significant benefits to both the employees and clients
-seoTitle: Why are in person meetings better ?
+seoTitle: Why are in person meetings better?
 categories:
   - Hybrid Workplace
   - Meeting Room Booking
@@ -65,17 +65,17 @@ We believe that face-to-face meetings are invaluable, and even though they may a
 
 Thus the benefits of in-person meetings are far too great to be ignored. They are more efficient than their online counterparts, and they can build trust between businesses and organizations that might otherwise have struggled to work together. If you're looking for a way to improve your business, then a good old-fashioned in-person meeting might be the exact solution you need.
 
-Neoffice offers an excellent meeting room booking system. It is an online meeting room booking application that helps you to manage all the meetings in your office with ease. The booking system allows you to book meeting rooms and set up schedules for meetings.
+NeOffice offers an excellent meeting room booking system. It is an online meeting room booking application that helps you to manage all the meetings in your office with ease. The booking system allows you to book meeting rooms and set up schedules for meetings.
 
-Neoffice has one of the **[best meeting room booking app](/workspace/meeting-room-booking-software/),** and it includes a complete solution which will help you to manage all your meetings in one place. This means that you can have control over who is attending and when they are available. You can also see their availability at any given time, so you know exactly when they will be free for a meeting.
+NeOffice has one of the **[best meeting room booking app](/workspace/meeting-room-booking-software/),** and it includes a complete solution which will help you to manage all your meetings in one place. This means that you can have control over who is attending and when they are available. You can also see their availability at any given time, so you know exactly when they will be free for a meeting.
 
 The best part about this platform is that it can be used by multiple people at the same time. This means that there will be no issues with people not being able to find out when their colleagues are free for a meeting, as they will be able to see each other’s availability at any given moment on their screen!
 
-### [**Neoffice**](/) [**meeting room booking software**](/workspace/meeting-room-booking-software/)
+### [**NeOffice**](/) [**meeting room booking software**](/workspace/meeting-room-booking-software/)
 
-With Neoffice **meeting room booking software**, you can find a suitable meeting room, block the room, notify the attendees and cancel or reserve the room with a single click. The solution is available on our webapp, mobile app and users can also book via calendar using our outlook addon. The solution also has a companion tablet app ( android and iOS)  which can be used for displays outside the meeting room.
+With NeOffice **meeting room booking software**, you can find a suitable meeting room, block the room, notify the attendees and cancel or reserve the room with a single click. The solution is available on our webapp, mobile app and users can also book via calendar using our outlook addon. The solution also has a companion tablet app ( android and iOS)  which can be used for displays outside the meeting room.
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

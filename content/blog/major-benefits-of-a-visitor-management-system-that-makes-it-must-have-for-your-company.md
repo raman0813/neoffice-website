@@ -73,15 +73,15 @@ Visitor management systems are also useful in [keeping track](/say-goodbye-to-pa
 
 A visitor management system is the best way to ensure that only authorized people enter your building and stay in touch with your company. It's important to keep track of who visits you because it helps you comply with regulatory requirements, improves security and provides better customer service.
 
-To this end, Neoffice visitor management software is the best investment you can make for your company.
+To this end, NeOffice visitor management software is the best investment you can make for your company.
 
-It makes it easy to track who is coming into the office, when they're coming in, and what they are doing in the office. Neoffice visitor management software also allows you to set up rules so that when certain people enter the building at certain times, an alarm goes off and security contacts them immediately. This helps ensure that your employees are following protocol and staying safe while they work.
+It makes it easy to track who is coming into the office, when they're coming in, and what they are doing in the office. NeOffice visitor management software also allows you to set up rules so that when certain people enter the building at certain times, an alarm goes off and security contacts them immediately. This helps ensure that your employees are following protocol and staying safe while they work.
 
-If you're looking for a way to keep your employees safe while they work and make sure that visitors are at ease when they visit your building, then Neoffice visitor management software is exactly what you need!
+If you're looking for a way to keep your employees safe while they work and make sure that visitors are at ease when they visit your building, then NeOffice visitor management software is exactly what you need!
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

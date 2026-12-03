@@ -26,13 +26,13 @@ The ideal flexible workplace configuration is one in which the employee experien
 
 ## What exactly is hoteling?
 
-Employees are required to reserve a desk at their place of employment in advance and check in when they arrive, much like when they rent a hotel room. The desks that employees use are not fixed. Instead, they reserve a hoteling desk for when they arrive at work. Less desks are required, and the reservation and check-in system guarantee that workers have a seamless workday. [Desk hoteling software,](/workspace/desk-booking-software/) like Neoffice, is used for both making and managing reservations. It is different from hot desking when desks are assigned based on first-come, first-served. Many employees prefer hoteling over hot desking since they never know with whom or where they'll be sitting when they arrive. This is eliminated with a hoteling workspace.
+Employees are required to reserve a desk at their place of employment in advance and check in when they arrive, much like when they rent a hotel room. The desks that employees use are not fixed. Instead, they reserve a hoteling desk for when they arrive at work. Less desks are required, and the reservation and check-in system guarantee that workers have a seamless workday. [Desk hoteling software,](/workspace/desk-booking-software/) like NeOffice, is used for both making and managing reservations. It is different from hot desking when desks are assigned based on first-come, first-served. Many employees prefer hoteling over hot desking since they never know with whom or where they'll be sitting when they arrive. This is eliminated with a hoteling workspace.
 
 ## What are the main advantages of office lodging from the viewpoint of the employee?
 
 ## Flexibility in terms of where and how people choose to work
 
-When a person has to come into the workplace, they reserve a space so they know a [desk](/workspace/desk-booking-software/) will be waiting for them at the location of their choice. People can work remotely whenever they choose. People can reserve office space, whether it's in the middle of the action with coworkers or hidden away in a quiet corner, using office hoteling software like Neoffice
+When a person has to come into the workplace, they reserve a space so they know a [desk](/workspace/desk-booking-software/) will be waiting for them at the location of their choice. People can work remotely whenever they choose. People can reserve office space, whether it's in the middle of the action with coworkers or hidden away in a quiet corner, using office hoteling software like NeOffice
 
 ## More readily available space
 
@@ -78,9 +78,9 @@ We have all had to adjust to working remotely because of the pandemic. The next 
 
 People can choose where they work and can benefit from a flexible workplace culture's enhanced morale, more engagement, better collaboration, and more networking opportunities thanks to office space hoteling managed by the workspace booking software
 
-## Neoffice Hybrid Workplace Management Solution
+## NeOffice Hybrid Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

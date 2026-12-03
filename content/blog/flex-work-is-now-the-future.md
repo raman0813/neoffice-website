@@ -101,11 +101,11 @@ Employers and employees must be committed to adopting a flexible work model succ
 
 When you think about flexible working, the first thing that comes to mind is a work environment where employees have the freedom to choose where they want to work. You might imagine a scenario where there are no fixed desks and everyone's got their own laptop. While that may be one way of implementing a flexible culture, it's not the only option. There are several other ways you can implement a flexible work culture if you're looking for something different from what's already out there.
 
-One great option is to use tools like Neoffice's meeting room booking system, desk booking systems and hot desking features to create a hybrid working set-up where staff can choose whether they'd prefer to work in an office or remotely
+One great option is to use tools like NeOffice's meeting room booking system, desk booking systems and hot desking features to create a hybrid working set-up where staff can choose whether they'd prefer to work in an office or remotely
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 

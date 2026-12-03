@@ -15,7 +15,7 @@ Pandemic has completely changed the way we interact with people. As offices acro
  Along with planning a staggered approach to enter office, there are many key areas that needs to be focused on to safely return back to work:
 
 1.  Determine the number of employees versus the amount of desk space available. Create an appropriate desk seating chart for physical separation.
-2.   Communicate physical distancing guidelines to employees through signages in common areas and entry/exit points.
+2.   Communicate physical distancing guidelines to employees through signage in common areas and entry/exit points.
 3.   Implement a contact-tracing mechanism to identify any social interaction and also to track back in case of any medical emergencies.
 
 Hence, there is an impending need for workplaces to adopt a flexible approach towards working, by opting for an integrated workspace management tool is ideal to manage these issues.

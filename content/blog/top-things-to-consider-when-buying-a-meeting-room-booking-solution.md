@@ -25,9 +25,9 @@ author: NeOffice Team
 -   Why should you consider a meeting room booking solution
 -   What are the features you should consider while choosing a meeting room booking solution
 -   Is integration possible with a meeting room booking solution
--   Consider Neoffice Meeting Room as your preferred software solution partner
+-   Consider NeOffice Meeting Room as your preferred software solution partner
 
-## What is a meeting room booking solution ?
+## What is a meeting room booking solution?
 
 Traditionally, when one would wanted to book a meeting room, a mail is sent to the facilities team to reserve a room for a particular date, time and location. This person looks for availability in his booking sheet or an excel sheet and confirms the same. In case a room is available it’s a single transaction however if the room availability is a challenge then there would be a series of up-and-down mails for the same. This transaction is between the employee requesting a room and the facilities team member. Other employees who would also want to book a meeting room would be unaware of which rooms are available and which are not.
 
@@ -95,15 +95,15 @@ When it comes to options for scheduling meeting rooms, one size does not fit all
 
 Meeting room booking solution is ideal for businesses that need to schedule meetings at multiple locations across different time zones. The software has many features that make it easy to manage large numbers of clients on different schedules. You'll be able to keep track of who has signed up for what meeting and what date/time they want, so there will be no confusion when it comes time for them to show up! Implementing meeting room booking software will assist your firm as a whole because meeting room management procedures have a direct impact on your entire performance and financial situation. So go ahead.
 
-## Neoffice Meeting Room Booking System has several benefits
+## NeOffice Meeting Room Booking System has several benefits
 
 It helps to enhance the productivity of your business by making sure that you have enough meeting space. The software is easy to use and allows you to book a room in minutes. It also offers the option of booking a room on a calendar basis and allows you to check availability at any time. You can also make changes or cancel bookings in case of emergency or a last-minute change of plans.
 
-Neoffice is different from other meeting room booking systems because we know that the technology behind your meetings needs to be as seamless as possible. We've designed our booking system to connect seamlessly with popular calendar software like Google Calendar and Microsoft Outlook so that you can manage your schedule with ease. And because we're cloud-based, there's never any lag between what you see on your screen and what happens in real life—which means no more confusion and lost productivity!
+NeOffice is different from other meeting room booking systems because we know that the technology behind your meetings needs to be as seamless as possible. We've designed our booking system to connect seamlessly with popular calendar software like Google Calendar and Microsoft Outlook so that you can manage your schedule with ease. And because we're cloud-based, there's never any lag between what you see on your screen and what happens in real life—which means no more confusion and lost productivity!
 
-## Neoffice Hybrid Workplace Management Solution
+## NeOffice Hybrid Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
 The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
 
