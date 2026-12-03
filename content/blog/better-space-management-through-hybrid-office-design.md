@@ -72,7 +72,7 @@ A well-planned seat schedule can contribute to increased productivity. By provid
 
 ### Assess Space Requirements:
 
-Before implementing a **seating schedule in hybrid environment**, evaluate your workspace to determine the number of seats available and the capacity of each area. Consider factors such as social distancing requirements and any specific needs of different departments or teams.
+Before implementing a **seating schedule in a hybrid environment**, evaluate your workspace to determine the number of seats available and the capacity of each area. Consider factors such as social distancing requirements and any specific needs of different departments or teams.
 
 ### Flexibility and Employee Choice:
 
@@ -100,6 +100,6 @@ Designing a hybrid workplace that effectively manages space is crucial for organ
 
 [NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
-The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
+The solution comes with 9 features on one single app – Team Planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All features are modular, and clients can choose to subscribe to the ones they need.
 
-To know more about the solution, do drop a mail to **_sales@neoffice.ai or a call us on our Helpline +91 93 5377 6558_**
+To know more about the solution, drop us an email at **_sales@neoffice.ai or call us on our helpline +91 93 5377 6558_**

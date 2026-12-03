@@ -24,7 +24,7 @@ author: NeOffice Team
 
 ## Introduction
 
-Companies are increasingly placing their employees in roles where they work remotely. This is also known as a distributed workforce. Many people now work from home, at home-office hybrid locations, or anywhere outside of the office every day. Its a huge advantage for all parties involved—employers can hire talent based on where the talent lives, workers can live outside of the hustle and bustle of the city and still have an income to support their lifestyle and other opportunities and businesses don't have to pay the high costs that come with having an office.
+Companies are increasingly placing their employees in roles where they work remotely. This is also known as a distributed workforce. Many people now work from home, at home-office hybrid locations, or anywhere outside of the office every day. It's a huge advantage for all parties involved—employers can hire talent based on where the talent lives, workers can live outside of the hustle and bustle of the city and still have an income to support their lifestyle and other opportunities and businesses don't have to pay the high costs that come with having an office.
 
 ## Better work-life balance
 
@@ -32,7 +32,7 @@ Remote working is all about better work-life balance. No longer do you have to f
 
 One of the biggest benefits of being able to work from home is that you have more control over your schedule. You can set your own hours and take care of errands when you need to rather than having to make time for them during office hours. This means that you don’t have to rush out of work early or stay late just because someone needs something done right away — which is especially beneficial if you have kids or elderly parents who need tending to during the day.
 
-Remote working also means less stress, which will benefit both your body and mind. You'll be able to sleep better at night knowing that if something comes up in the middle of the day then you can log into your computer from home rather than stressing over whether or not there will be enough time left in the day after an extended commute home before bedtime rolls around again.
+Remote working also means less stress, which will benefit both your body and mind. You'll be able to sleep better, too, without a long commute eating into your evening.
 
 ## Higher productivity
 
@@ -44,14 +44,14 @@ The reason for this is simple: productivity increases when you're able to work o
 
 Compared to the average office worker, you're more likely to be punctual. You have less of a chance of leaving work early and are less likely to take long lunch breaks or go out for drinks after work. This is because remote workers don't have the same daily commute as their co-workers who work in an office. If you're working remotely, you can get up and start working earlier than them because there's no rush hour traffic or train delays holding you back!
 
-You also won't miss meetings because they were scheduled during your lunch break at an inconvenient time or find yourself running late because someone locked their keys in the car before they left for lunch—and then were hit by a bus while crossing the road trying to hail a cab back into town when it rains outside
+You also won't be held up by traffic, delayed trains or bad weather on the way in.
 
 ## Reduced absenteeism and decreased turnover
 
-You’re probably wondering how the remote work environment can improve productivity. It comes down to two reasons:
+Remote working can reduce absenteeism and turnover for two reasons:
 
--   Remote workers are more likely to be productive because they have fewer distractions at home and in their community. And there are fewer temptations for them to skip a workout or eat unhealthy food as well!
--   Because something like 80 percent of companies report that they experience absenteeism due to bad weather conditions, telecommuters are less likely than their office-bound colleagues (or clients) to miss work due to inclement weather.
+-   Remote workers who have the flexibility they want are more likely to stay with their employer.
+-   Telecommuters are less likely than their office-bound colleagues to miss work because of bad weather or transport problems.
 
 ## Remote workers are happier
 
@@ -67,7 +67,7 @@ There are many ways that remote workers can save you money. The first and most o
 
 The second way is through reduced travel expenses. If you have employees working remotely all over the world, they're going to need to travel less often than if they were all in one location. In fact, some companies have entire teams working from home offices around the world with no need for them to meet in person at all!
 
-The third way is through reduced overhead expenses such as insurance premiums, utilities and maintenance fees (for example, cleaning or landscaping). A company may choose to rent out office space instead of owning it outright because it's cheaper.
+The third way is through reduced overhead expenses such as insurance premiums, utilities and maintenance fees (for example, cleaning or landscaping). 
 
 ## Flexibility to work anywhere
 
@@ -75,9 +75,9 @@ You can set your own schedule and work from wherever you want. You don't have to
 
 Remote work allows you to be more productive, too. Studies have shown that employees who are allowed to work from home get an average of 25% more done than those who have to commute every day.
 
-The best part about remote working is that it's becoming more accepted by employers and employees alike. According to Gallup's 2017 State of the American Workplace report, 43% of workers say they want to telecommute at least part-time — a 9% increase since 2012.
+The best part about remote working is that it's becoming more accepted by employers and employees alike. According to Gallup's 2017 State of the American Workplace report, 43% of US employees spent at least some time working remotely, up from 39% in 2012.
 
-## On an ending note
+## Final thoughts
 
 Remote working is a great way to help your employees be more productive and have a better work-life balance. It also helps reduce absenteeism, improve punctuality, and reduce turnover. If you think this type of arrangement might be beneficial for you or your organization, we hope that this article has given you some food for thought!
 
@@ -85,6 +85,6 @@ Remote working is a great way to help your employees be more productive and have
 
 [NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
-The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
+The solution comes with 9 features on one single app – Team Planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All features are modular, and clients can choose to subscribe to the ones they need.
 
-To know more about the solution, do drop a mail to **_sales@neoffice.ai or a call us on our Helpline +91 93 5377 6558_**
+To know more about the solution, drop us an email at **_sales@neoffice.ai or call us on our helpline +91 93 5377 6558_**

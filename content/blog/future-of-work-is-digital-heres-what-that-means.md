@@ -18,7 +18,7 @@ tags:
 author: NeOffice Team
 ---
 
-You might have been hearing a lot of talk about the future of work recently, and well, it's not without good reason. Today's workforce is digitizing quickly - yes, even if your company does not have a single person in IT. Increases in video conferencing and remote working are paving the way for this evolution. With many companies still trapped in the 20th century mindset of sit at your desk from 9 to 5 (or man the cubicle if you're really unlucky), employees are feeling less valued than ever before - and as a result, employee turnover rates are at an all-time high. Update your workflow so you don't get left behind!
+You might have been hearing a lot of talk about the future of work recently, and well, it's not without good reason. Today's workforce is digitizing quickly - yes, even if your company does not have a single person in IT. Increases in video conferencing and remote working are paving the way for this evolution. With many companies still trapped in the 20th-century mindset of sitting at your desk from 9 to 5 (or man the cubicle if you're really unlucky), employees are feeling less valued than ever before - and as a result, employee turnover rates are at an all-time high. Update your workflow so you don't get left behind!
 
 **What is Digital Transformation?**
 
@@ -47,7 +47,7 @@ Digital transformation is inevitable. It's happening in every industry, and it's
 3.  **Be digitally savvy.** In order to succeed in the future workforce, you need to be comfortable with using digital tools and technologies.
 4.  **Sharpen your skills.** In addition to being comfortable with technology, you need to have the right skillset for the future workplace. This means being able to communicate effectively, collaborate efficiently, and think creatively.
 
-The process of digitizing business processes and data to enable more efficient, effective and innovative operations. In other words, it's using technology to make your business better. Flexible working tools are available aplenty, to make workdays smoother and productive in office.
+Digital transformation is the process of digitizing business processes and data to enable more efficient, effective and innovative operations. In other words, it's using technology to make your business better. Flexible working tools are available aplenty, to make workdays in the office smoother and more productive.
 
 There are many aspects to digital transformation, but a few key themes include:
 
@@ -57,9 +57,9 @@ There are many aspects to digital transformation, but a few key themes include:
 
 \-**Customer experience:** Creating a seamless and positive customer experience across all touchpoints, from initial contact to post-purchase follow up.
 
-Digital transformation can seem like a daunting task, but it doesn't have to be. Start small and focus on one or two areas that you think would make the biggest impact for your business. Then, build on your success and expand from there. Activity-based work has enabled new forms of [collaboration](/solutions/workspace-management/) in organizations. It has also given rise to a more flexible, networked structures which is what employees want today.
+Digital transformation can seem like a daunting task, but it doesn't have to be. Start small and focus on one or two areas that you think would make the biggest impact for your business. Then, build on your success and expand from there. Activity-based work has enabled new forms of [collaboration](/solutions/workspace-management/) in organizations. It has also given rise to more flexible, networked structures, which is what employees want today.
 
-Through [NEOFFICE](/) we are trying to bridge this gap, so that companies can advance towards a more employee friendly & productive workplace. Businesses that undergo digital transformation can often see a boost in employee morale and engagement. Though it needs some work at first, in terms of change in business operations, training & support. Once done, it is works like a well-oiled machinery proving to have a positive impact on organizational performance.
+Through [NeOffice](/) we are trying to bridge this gap, so that companies can advance towards a more employee friendly & productive workplace. Businesses that undergo digital transformation can often see a boost in employee morale and engagement. It needs some work at first, in terms of change in business operations, training & support. Once done, it works like a well-oiled machine, proving to have a positive impact on organizational performance.
 
 **Conclusion:**
 
@@ -67,4 +67,4 @@ Digital transformation is inevitable. The question isn't whether your business s
 
 For more information, write to us at [sales@neoffice.ai](mailto:hello@agiledgesolutions.com)  to organize a free demo.
 
-[**_Agiledge NeOffice_**](/) **is complete hybrid workplace automation solution that enables organization to manage their** [**Seat /Desk inventory**](/workspace/desk-booking-software/)**. Employees can be rostered to seat or allowed to hot desk or hotel their seats. They could also book their parking slots, cafeteria seats and** [**meeting room booking**](/workspace/meeting-room-booking-software/)**. The solution is cloud hosted and available as a mobile app and web app and integrates with Outlook, Slack etc..**
+[**_Agiledge NeOffice_**](/) **is a complete hybrid workplace automation solution that enables organizations to manage their** [**Seat /Desk inventory**](/workspace/desk-booking-software/)**. Employees can be rostered to seats or allowed to hot desk or hotel their seats. They could also book their parking slots, cafeteria seats and** [**meeting room booking**](/workspace/meeting-room-booking-software/)**. The solution is cloud hosted and available as a mobile app and web app and integrates with Outlook, Slack etc..**

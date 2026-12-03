@@ -41,31 +41,31 @@ Etiquette guidelines are actually necessary to prevent disputes over territory, 
 
 For this reason, team members at work or independent contractors must follow and put into practise good coworking etiquette in order to promote peace and camaraderie among coworkers. Furthermore, in light of the current pandemic, it's crucial to follow a few guidelines for a successful, secure, healthy, and welcoming workplace.
 
-Observe the void. Be mindful of those who are attempting to concentrate on their work. Consider your volume when using a shared workstation as the first general rule. In an open office, sound travels more quickly, and some areas are built with noise transmission in mind. The hot desk policy varies from workplace to workplace for private communal and private work locations.
+Keep the noise down. Be mindful of those who are attempting to concentrate on their work. Consider your volume when using a shared workstation as the first general rule. In an open office, sound travels more quickly, and some areas are built with noise transmission in mind. The hot desk policy varies from workplace to workplace for communal and private work locations.
 
 ## How do hot desk policies work?
 
 The term "hot desk policy" refers to a set of implicit or explicit common sense guidelines to follow when utilising shared desks, workstations, or conference rooms. In some coworking spaces, you are free to speak on the phone in public in a designated area, but in others, you must be careful when arranging your equipment so as not to annoy other people with the clicking and connecting noises of your items. Additionally, some workplaces are generally noisy, particularly in areas where networking and other activities take place.
 
-Establishing a noise policy, a conference schedule, and spaces, where you are permitted to sing aloud, are essential.
+Establishing a noise policy, a conference schedule, and spaces where you are permitted to talk aloud are essential.
 
 ### Be mess free
 
-The desk should be organised as though it had never been used. For the safety of your coworkers and the maintenance team, leave no trace behind when finishing your workday or assignment. Leave no wrappers, snacks, or beverages behind. Do not rely on someone to clean the workstation after you leave; instead, wipe the surface and disinfect it with alcohol.
+The desk should be organised as though it had never been used. For the safety of your coworkers and the maintenance team, leave no trace behind when finishing your workday or assignment. Leave no wrappers, snacks, or beverages behind. Do not rely on someone to clean the workstation after you leave; instead, wipe the surface and disinfect it.
 
 ### Be considerate
 
-As a courtesy to your employees, be aware of how your coworkers are acting in public spaces. When speaking with coworkers, tone down your voice. Some workers use the kitchen as a workspace for their laptops, and some companies even offer gyms, meditation spaces, bars, or yoga studios. Make sure your behaviour in the designated workplace zones doesn't distract them.
+As a courtesy to others, be aware of how your coworkers are acting in public spaces. When speaking with coworkers, tone down your voice. Some workers use the kitchen as a workspace for their laptops, and some companies even offer gyms, meditation spaces, bars, or yoga studios. Make sure your behaviour in the designated workplace zones doesn't distract them.
 
 ### Utilize services and luxuries sparingly.
 
-Use the designated area or conference when you have made a reservation for it, and remain inside the area you have reserved or rented.
+Use the designated area or conference room when you have made a reservation for it, and remain inside the area you have reserved or rented.
 
-If your workspace is insufficient, look for a different place that is open where you may operate without interruptions and within reasonable constraints.
+If your workspace is insufficient, look for a different place that is open where you can work without interruptions and within reasonable constraints.
 
 ### Make the most of the resources you have.
 
-Workspaces are not all made equal. Depending on the culture and character of the space, some coworking spaces might not be able to give you the tools and accessories you need for your career, although they are getting better at serving particular niches. Being independent is essential whether working flexibly or as a freelancer. If other members need to borrow some of your resources and services, you can share with them and vice versa. Additionally, remember to maintain track of your tools, such as pens, headphones, notepads, and tumblers, and refrain from sharing more than is necessary. Keep your personal items close to you and refrain from sharing them.
+Workspaces are not all made equal. Depending on the culture and character of the space, some coworking spaces might not be able to give you the tools and accessories you need for your career, although they are getting better at serving particular niches. Being independent is essential whether working flexibly or as a freelancer. If other members need to borrow some of your resources and services, you can share with them and vice versa. Additionally, remember to keep track of your tools, such as pens, headphones, notepads, and tumblers, and refrain from sharing more than is necessary. Keep your personal items close to you and refrain from sharing them.
 
 ### Confidentiality
 
@@ -79,12 +79,12 @@ Everyone should adhere to the common sense principle of staying at home if they 
 
 ## The Takeaway
 
-When working with coworkers or other individuals in a shared space, there are unwritten conventions. Users are responsible for maintaining the security of the shared space in an open-plan office and coworking facility. Standard office etiquette demands frequent desk cleanings, a decrease in contamination, and a sense of responsibility for activities in the workplace due to the pandemic. Hot desks, coworking spaces, and open-plan offices are excellent places to work together with others on a team and meet new people. It enables you to forge bonds amongst team members from various corporations. In order to make these more efficient and simpler to achieve, the NeOffice hybrid workspace tools, including hot desking, does a wonderful job of making the process smooth.
+When working with coworkers or other individuals in a shared space, there are unwritten conventions. Users are responsible for maintaining the security of the shared space in an open-plan office and coworking facility. Standard office etiquette demands frequent desk cleanings, a decrease in contamination, and a sense of responsibility for activities in the workplace due to the pandemic. Hot desks, coworking spaces, and open-plan offices are excellent places to work together with others on a team and meet new people. It enables you to forge bonds amongst team members from various corporations. In order to make these more efficient and simpler to achieve, the NeOffice hybrid workspace tools, including hot desking, do a wonderful job of making the process smooth.
 
 ## NeOffice Workplace Management Solution
 
 [NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
-The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
+The solution comes with 9 features on one single app – Team Planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All features are modular, and clients can choose to subscribe to the ones they need.
 
-To know more about the solution, do drop a mail to **_sales@neoffice.ai or a call us on our Helpline +91 93 5377 6558_**
+To know more about the solution, drop us an email at **_sales@neoffice.ai or call us on our helpline +91 93 5377 6558_**

@@ -23,19 +23,19 @@ author: NeOffice Team
 
 Desk sharing in your organisation must be set up in several steps. It's time to establish specific guidelines after you've laid the groundwork by polling your staff and taking your workplace culture into consideration.
 
-You might want to keep things casual and only implement a straightforward desk sharing/hot desking policy depending on your employer.
+You might want to keep things casual and only implement a straightforward desk sharing/hot desking policy depending on your organisation.
 
-Desk sharing should be implemented at larger businesses, therefore it's a good idea to give it more thought and develop more rules. We've gathered 10 essential desk-sharing best practices to get you going, which you may use as is or slightly modify to fit the demands of your business.
+Desk sharing should be implemented at larger businesses, so it's a good idea to give it more thought and develop more rules. We've gathered 10 essential desk-sharing best practices to get you going, which you may use as is or slightly modify to fit the demands of your business.
 
 ## Our Top 10 Best Practices for Desk Sharing
 
 ### Request that team members execute a complete reset each day.
 
-No matter how many or how few coworkers use a particular desk throughout the course of a workday, any traces of usage has to be eliminated before the end of business hours. This entails clearing the desk of all personal stuff, wiping it down (you'll need to supply sanitizers and antibacterial wipes for this), tossing out the trash, and readjusting the desks and chairs to their original positions. That way, anyone walks in after them can use the desk right away and arrange it whatever they like.
+No matter how many or how few coworkers use a particular desk throughout the course of a workday, any traces of usage have to be eliminated before the end of business hours. This entails clearing the desk of all personal stuff, wiping it down (you'll need to supply sanitizers and antibacterial wipes for this), tossing out the trash, and readjusting the desks and chairs to their original positions. That way, anyone who walks in after them can use the desk right away and arrange it however they like.
 
 ### Set aside areas for certain uses
 
-The primary advantages of in-person work are community and cooperation. You can designate several spaces for socialising or cooperating in order to improve the sense of community in the workplace while yet respecting people's privacy and desire for space. Of course, giving individuals the option to withdraw is also crucial. Here are a few instances of areas you might want to set aside in your area:
+The primary advantages of in-person work are community and cooperation. You can designate several spaces for socialising or cooperating in order to improve the sense of community in the workplace while still respecting people's privacy and desire for space. Of course, giving individuals the option to withdraw is also crucial. Here are a few instances of areas you might want to set aside in your office:
 
 -   Breakout zones act as gathering places where individuals can casually mingle and converse, take lunch breaks, or have meetings.
 -   Conference rooms or collaborative areas for meetings, brainstorming, presenting, or other similar activities.
@@ -44,7 +44,7 @@ The primary advantages of in-person work are community and cooperation. You can 
 
 ### Establish office neighbourhoods
 
-While we're talking about structuring your workspace, office neighbourhoods are another useful idea to take into account. An arrangement known as an office neighbourhood makes sure that coworkers who have common interests are situated together. Teams or departments, shared work on projects, shared needs or everyday activities (such isolation or collaboration space), and similar requirements for amenities and equipment can all be used to organise neighbourhoods. There are a tonne of options you might think of depending on the number of desks, the number of employees, and their demands.
+While we're talking about structuring your workspace, office neighbourhoods are another useful idea to take into account. An arrangement known as an office neighbourhood makes sure that coworkers who have common interests are situated together. Teams or departments, shared work on projects, shared needs or everyday activities (such as isolation or collaboration space), and similar requirements for amenities and equipment can all be used to organise neighbourhoods. There are a tonne of options you might think of depending on the number of desks, the number of employees, and their demands.
 
 When used properly, office neighbourhoods can aid in the development of a workplace that promotes productivity, cooperation, efficient space utilisation, and flexible work.
 
@@ -82,17 +82,17 @@ Centralizing shared documentation is another approach to lessen clutter, elimina
 
 ### Provide movable equipment
 
-Make sure that everyone's basic requirement for workplace comfort can be satisfied before implementing desk sharing. This can be done by offering ergonomic furniture that staff members can modify to their preferences in order to feel comfortable spending the day at their desks. Adjustable monitors, a range of chairs and sitting alternatives, and adjustable monitors are some examples of this type of furniture and equipment. And while it's preferable to use natural light, having a desk lamp that allows for individual illumination adjustment is also a good idea.
+Make sure that everyone's basic requirement for workplace comfort can be satisfied before implementing desk sharing. This can be done by offering ergonomic furniture that staff members can modify to their preferences in order to feel comfortable spending the day at their desks. Adjustable desks, a range of chairs and seating alternatives, and adjustable monitors are some examples of this type of furniture and equipment. And while it's preferable to use natural light, having a desk lamp that allows for individual illumination adjustment is also a good idea.
 
 ### Remove and conceal any unused cords.
 
-Despite the dominance of wireless technology, several businesses still keep cables on hand for ethernet connectivity and, in some circumstances, even landlines, just in case. As simple as it may seem, cutting as many wires as you can frees up space in the office and allows workers to shift desks around (if allowed by your desk sharing policy). Additionally, any cords you do require should be tucked away to prevent trips and falls. Speaking of cords, make sure every desk has enough of outlets for all those gadgets!
+Despite the dominance of wireless technology, several businesses still keep cables on hand for ethernet connectivity and, in some circumstances, even landlines, just in case. As simple as it may seem, cutting as many wires as you can frees up space in the office and allows workers to shift desks around (if allowed by your desk sharing policy). Additionally, any cords you do require should be tucked away to prevent trips and falls. Speaking of cords, make sure every desk has enough outlets for all those gadgets!
 
 ![benefits-desk-sharing](/wp-content/uploads/2023/04/benefits-desk-sharing.jpg)
 
 ## Learning the Basics of Desk Sharing
 
-The shared workspace best practises listed above are meant to get you in the office organisation frame of mind as you start your hybrid work adventure. You might also want to seek professional assistance with managing your desks, making reservations for rooms, and managing your hybrid office as you get started. By encouraging staff to adopt the new way of working while relieving you of several onerous administrative responsibilities, NeOffice can assist you in overcoming the problems of hybrid work.
+The shared workspace best practices listed above are meant to get you in the office organisation frame of mind as you start your hybrid work adventure. You might also want to seek professional assistance with managing your desks, making reservations for rooms, and managing your hybrid office as you get started. By encouraging staff to adopt the new way of working while relieving you of several onerous administrative responsibilities, NeOffice can assist you in overcoming the problems of hybrid work.
 
 To find out how NeOffice can help you facilitate hybrid work and improve workplace collaboration, you can book a live demo right away.
 
@@ -100,6 +100,6 @@ To find out how NeOffice can help you facilitate hybrid work and improve workpla
 
 [NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
-The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
+The solution comes with 9 features on one single app – Team Planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All features are modular, and clients can choose to subscribe to the ones they need.
 
-To know more about the solution, do drop a mail to **_sales@neoffice.ai or a call us on our Helpline +91 93 5377 6558_**
+To know more about the solution, drop us an email at **_sales@neoffice.ai or call us on our helpline +91 93 5377 6558_**

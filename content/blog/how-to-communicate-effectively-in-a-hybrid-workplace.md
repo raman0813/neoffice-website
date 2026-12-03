@@ -25,7 +25,7 @@ The last 2 years have taught us a lot about the way we communicate at work. As m
 
 Bridging these gaps might require smaller process changes, like remembering to write things down for absent team members, or more complex behavioural changes to help other team members feel more included. However, as we look towards the future of work, these are challenges that organisations will need to solve if they expect to navigate the transition to hybrid or remote-first cultures successfully.
 
-In this article, we take a look at the way communication has changed as a result of hybrid and remote-first workplaces start and offer suggestions to help ensure these changes are positive.
+In this article, we take a look at the way communication has changed as a result of hybrid and remote-first workplaces and offer suggestions to help ensure these changes are positive.
 
 ## 1. Communication is more asynchronous by default
 
@@ -35,7 +35,7 @@ While we have the technology to support the connectivity issue, conversations be
 
 Being more intentional with any communication will help mitigate this shift. Instead of reacting in real-time to debates or topics that are not time-sensitive, organisations should encourage employees to gather and refine their thoughts in writing, allowing those in other time zones to catch up and contribute when they’re next online. 
 
-This helps avoid floods of messages and confusing organisations. organisations may also want to invest in technology that facilitates this type of communication, such as shared inbox software.
+This helps avoid floods of confusing messages. Organisations may also want to invest in technology that facilitates this type of communication, such as shared inbox software.
 
 ## 2. Writing everything down needs to be the norm.
 
@@ -51,9 +51,9 @@ We’ve all had those moments where we’ve sent a text or an email and it gets 
 
 In a hybrid or remote-first context, clarity and empathy in written communication is critical, because written documents have become a vital source of knowledge-sharing and information.
 
-Clear, empathetic written communication will be a key component of an organisations success in the hybrid or remote-first working models. Organizations should turn their attention to providing a best-practice tone of voice guide that acts as a model for employees on how they can communicate effectively, empathetically and respectfully, both in one-to-one messages and in a public forum.
+Clear, empathetic written communication will be a key component of an organisation's success in the hybrid or remote-first working models. Organizations should turn their attention to providing a best-practice tone of voice guide that acts as a model for employees on how they can communicate effectively, empathetically and respectfully, both in one-to-one messages and in a public forum.
 
-By doing so, companies can take the lead in establishing a framework for the tone of voice that simultaneously stays true to their company values and drives a culture of transparency
+By doing so, companies can take the lead in establishing a framework for the tone of voice that simultaneously stays true to their company values and drives a culture of transparency.
 
 ## 4. Different messages require different formats
 
@@ -79,12 +79,12 @@ Fostering more equitable and inclusive communication involves removing as many o
 
 What each of these tips illustrates is something fundamental to the new working world—empathy. To ensure that your employees feel catered to no matter where they’re located geographically, it’s important to consider the full spectrum of employee experiences when creating company-wide policy.
 
-More than anything, however, what has become clear since 2020 is the need for reliable means of feedback. Communication isn’t just about how teams communicate with one another—it’s about how employees have a say in process and policy. If nothing else, the most important step forward is to make sure your workers have a way of speaking up
+More than anything, however, what has become clear since 2020 is the need for reliable means of feedback. Communication isn’t just about how teams communicate with one another—it’s about how employees have a say in process and policy. If nothing else, the most important step forward is to make sure your workers have a way of speaking up.
 
 ## NeOffice Workplace Management Solution
 
 [NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
-The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
+The solution comes with 9 features on one single app – Team Planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport/), [Survey forms](/products/survey-forms/). All features are modular, and clients can choose to subscribe to the ones they need.
 
-To know more about the solution, do drop a mail to **_sales@neoffice.ai or a call us on our Helpline +91 93 5377 6558_**
+To know more about the solution, drop us an email at **_sales@neoffice.ai or call us on our helpline +91 93 5377 6558_**
