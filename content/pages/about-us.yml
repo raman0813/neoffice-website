@@ -262,8 +262,9 @@ sections:
             items:
               - type: text
                 html: >-
-                  <p>Recognized with the <span style="color: #976ee8;">MSME Best Exporter award from the MSME organisation and The Economic Times,</span> our
-                  achievements are further highlighted by the accolades received from our esteemed partner Alcon.</p>
+                  <p>Recognized with the <span style="color: #976ee8;">MSME Best Exporter award from the MSME
+                  organisation and The Economic Times,</span> our achievements are further highlighted by the accolades
+                  received from our esteemed partner Alcon.</p>
                 id: 8e0b715
                 css:
                   self:
@@ -366,7 +367,7 @@ sections:
       self:
         t: padding:0 30px 0 30px;margin:0 0 0 0
       ' > .row':
-        d: max-width:1140px
+        d: max-width:1140px;justify-content:center
     columns:
       - type: column
         id: a6d2ab7
@@ -408,88 +409,6 @@ sections:
                 m: margin:0 0 0 0
               ' .w-el':
                 d: color:#FF455B;font-family:'Roboto',sans-serif;font-size:18px;font-weight:500
-                t: font-size:16px
-      - type: column
-        id: 066f422
-        css:
-          self:
-            d: width:33%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-            m: '--gap:5px'
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/06/Premraj-Menon.webp
-            alt: Premraj-Menon
-            link: https://www.linkedin.com/in/premraj/
-            id: 641aec9
-          - type: heading
-            tag: h2
-            text: Premraj Menon
-            id: 4069ae4
-            css:
-              self:
-                m: text-align:center
-              ' > .wc':
-                d: margin:0 0 0 018px
-                m: margin:0 0 0 0
-              ' .w-el':
-                d: color:#041D41;font-family:'Roboto',sans-serif;font-size:24px;font-weight:600
-                t: font-size:20px
-          - type: heading
-            tag: h2
-            text: Growth & Products
-            id: fe7445b
-            css:
-              self:
-                m: text-align:center
-              ' > .wc':
-                d: margin:-12px 0 0 18px
-                m: margin:0 0 0 0
-              ' .w-el':
-                d: color:#43DF94;font-family:'Roboto',sans-serif;font-size:18px;font-weight:500
-                t: font-size:16px
-      - type: column
-        id: 4b6f890
-        css:
-          self:
-            d: width:33%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-            m: '--gap:5px'
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/06/Sujesh-Seetharam.webp
-            alt: Sujesh-Seetharam
-            link: https://www.linkedin.com/in/sujeshseetharam/
-            id: e19904a
-          - type: heading
-            tag: h2
-            text: Sujesh Seetharam
-            id: 51d97df
-            css:
-              self:
-                m: text-align:center
-              ' > .wc':
-                d: margin:0 0 0 18px;padding:0 0 0 0
-                m: margin:0 0 0 0
-              ' .w-el':
-                d: color:#041D41;font-family:'Roboto',sans-serif;font-size:24px;font-weight:600
-                t: font-size:20px
-          - type: heading
-            tag: h2
-            text: Customer Success & Operations
-            id: 3fed391
-            css:
-              self:
-                m: text-align:center
-              ' > .wc':
-                d: margin:-12px 0 0 18px
-                m: margin:0 0 0 0;padding:0 0 0 0
-              ' .w-el':
-                d: color:#976EE8;font-family:'Roboto',sans-serif;font-size:18px;font-weight:500
                 t: font-size:16px
   - type: section
     id: 5cdb033
@@ -901,7 +820,9 @@ sections:
                 t: font-size:30px;line-height:40px
                 m: font-size:16px;line-height:30px
           - type: text
-            html: "<p>We are always on the lookout for talented folks, so feel free to email us at <span style=\"color: #ff455b;\"><strong>recruiter@agiledgesolutions.com</strong></span></p>"
+            html: >-
+              <p>We are always on the lookout for talented folks, so feel free to email us at <span style="color:
+              #ff455b;"><strong>recruiter@agiledgesolutions.com</strong></span></p>
             id: 86ff6c9
             css:
               self:
