@@ -541,20 +541,42 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: carousel
             images:
-              - src: /wp-content/uploads/2023/04/Group-5373.svg
-                alt: ''
-              - src: /wp-content/uploads/2023/04/Group-6235.svg
-                alt: ''
-              - src: /wp-content/uploads/2023/04/Group-5371.svg
-                alt: ''
-              - src: /wp-content/uploads/2023/04/Group-5374.svg
-                alt: ''
-              - src: /wp-content/uploads/2023/04/Group-5373-1.svg
-                alt: siemens
-              - src: /wp-content/uploads/2023/04/Group-5372-1.svg
-                alt: ''
-              - src: /wp-content/uploads/2023/04/Group-5371-1.svg
-                alt: ''
+              - src: /wp-content/uploads/clients/rockwell-automation.png
+                alt: Rockwell Automation
+              - src: /wp-content/uploads/clients/safran.png
+                alt: Safran
+              - src: /wp-content/uploads/clients/tata.png
+                alt: Tata
+              - src: /wp-content/uploads/clients/molex.png
+                alt: Molex
+              - src: /wp-content/uploads/clients/allianz.png
+                alt: Allianz
+              - src: /wp-content/uploads/clients/ge-healthcare.png
+                alt: GE HealthCare
+              - src: /wp-content/uploads/clients/scribe-emr.png
+                alt: ScribeEMR
+              - src: /wp-content/uploads/clients/siemens.png
+                alt: Siemens
+              - src: /wp-content/uploads/clients/acn.png
+                alt: ACN
+              - src: /wp-content/uploads/clients/alcon.png
+                alt: Alcon
+              - src: /wp-content/uploads/clients/aditya-birla-grasim.png
+                alt: Aditya Birla Grasim
+              - src: /wp-content/uploads/clients/geodis.png
+                alt: Geodis
+              - src: /wp-content/uploads/clients/mahindra-logistics.png
+                alt: Mahindra Logistics
+              - src: /wp-content/uploads/clients/smartship-logistics.png
+                alt: SmartShip Logistics
+              - src: /wp-content/uploads/clients/sarjak-container-lines.png
+                alt: Sarjak Container Lines
+              - src: /wp-content/uploads/clients/travelsworld.png
+                alt: TravelsWorld
+              - src: /wp-content/uploads/clients/tredence.png
+                alt: Tredence
+              - src: /wp-content/uploads/clients/servion.png
+                alt: Servion
             id: 16013ee
             css:
               self:

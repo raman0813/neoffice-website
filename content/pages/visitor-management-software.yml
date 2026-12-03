@@ -781,8 +781,8 @@ sections:
                 t: font-size:30px
                 m: font-size:20px;line-height:1.5em
           - type: image
-            src: /wp-content/uploads/2023/09/customers-2.png
-            alt: customers 2
+            src: /wp-content/uploads/clients/clients-grid.webp
+            alt: 'Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN, Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines, TravelsWorld, Tredence, Servion'
             id: 5b8f7fc
   - type: section
     id: 5c880c8

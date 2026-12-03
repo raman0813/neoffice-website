@@ -224,125 +224,17 @@ sections:
         d: max-width:1140px
     columns:
       - type: column
-        id: 35cb69f
+        id: c1a0001
         css:
           self:
-            d: width:25%
-            m: width:100%
+            d: width:100%
           ' > .wrap':
             d: padding:10px
         items:
           - type: image
-            src: /wp-content/uploads/2022/06/hybrid-worplace-solution-client-indusindbank.webp
-            alt: hybrid-workplace-solution-indusindbank
-            id: 7366b38
-            css:
-              ' .w-el':
-                d: width:100%;max-width:100%;height:81px
-                t: height:55px
-      - type: column
-        id: da122b5
-        css:
-          self:
-            d: width:25%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/03/Kotak_Mahindra_Bank_logo-new.jpg
-            alt: Kotak-Mahindra-Bank-logo-new
-            id: '3367431'
-      - type: column
-        id: 198840c
-        css:
-          self:
-            d: width:25%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/06/hybrid-worplace-solution-nayara.webp
-            alt: hybrid workplace solution nayara
-            id: 092ac4f
-      - type: column
-        id: 1e9f98f
-        css:
-          self:
-            d: width:25%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/07/India-First-1.webp
-            alt: ''
-            id: 0f68fcc
-  - type: section
-    id: 6f9f6fb
-    css:
-      self:
-        d: margin:30px 0 0 0
-        t: padding:0 15px 0 15px
-      ' > .row':
-        d: max-width:1140px
-    columns:
-      - type: column
-        id: a90ac93
-        css:
-          self:
-            d: width:25%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/09/BDO.webp
-            alt: ''
-            id: b19f23d
-            css:
-              ' .w-el':
-                d: width:85%
-      - type: column
-        id: 68d0ab8
-        css:
-          self:
-            d: width:25%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/06/hybrid-worplace-solution-alcon.webp
-            alt: hybrid-worplace-solution-alcon
-            id: 4486a61
-      - type: column
-        id: 03c87d8
-        css:
-          self:
-            d: width:25%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/09/Wunderman-Thompson.webp
-            alt: ''
-            id: 1c5ae26
-      - type: column
-        id: 1ada62e
-        css:
-          self:
-            d: width:25%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/06/hybrid-worplace-solution-tesco.webp
-            alt: hybrid-worplace-solution-tesco
-            id: b755a44
+            src: /wp-content/uploads/clients/clients-grid.webp
+            alt: 'Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN, Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines, TravelsWorld, Tredence, Servion'
+            id: c1a0002
   - type: section
     id: d0a4ff7
     css:
