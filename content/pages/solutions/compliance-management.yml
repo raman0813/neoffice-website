@@ -1,7 +1,7 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
 title: Compliance Management | Workplace Experience | NeOffice
 description: >-
-  NeOffice's compliance management offer enhanced security & privacy features for all industries and regional
+  NeOffice's compliance management offers enhanced security & privacy features for all industries and regional
   requirements of our clients.
 url: /solutions/compliance-management/
 sections:
@@ -233,7 +233,7 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              Our secure-at-source infrastructure, commitment to reliability, and third-party testing ensures that your
+              Our secure-at-source infrastructure, commitment to reliability, and third-party testing ensure that your
               data is completely protected.
             id: 5a5f032
             css:
@@ -564,7 +564,7 @@ sections:
           - type: text
             html: >-
               <p>Scheduled app updates, bug fixes, performance improvements are automatically deployed to ensure that
-              our customers always gets the best.</p>
+              our customers always get the best.</p>
             id: fcdf1d4
             css:
               self:
@@ -683,7 +683,7 @@ sections:
             html: >-
               <p>We are committed to helping our customers every step of the way. Our customer relationship team will
               oversee every aspect, right from technical deployment to product training for you. We offer full support
-              and assistance to promptly resolve any issues that you may have efficiently.</p>
+              and assistance to resolve any issues promptly and efficiently.</p>
             id: 5096dc1
             css:
               self:

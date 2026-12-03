@@ -24,7 +24,7 @@ sections:
             m: padding:0 0 0 0;margin:0 0 0 0
         items:
           - type: text
-            html: <p>Thank You !</p>
+            html: <p>Thank You!</p>
             id: 8b9f6ad
             css:
               self:
@@ -36,7 +36,7 @@ sections:
                 m: margin:0 0 0 0;padding:0 0 0 0
           - type: heading
             tag: h2
-            text: For Sharing Your Details and Our Team will be in touch with you shortly
+            text: Thanks for sharing your details. Our team will be in touch with you shortly.
             id: 360a338
             css:
               self:

@@ -1,8 +1,7 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
 title: Workplace Analytics & Trends | NeOffice Hybrid Solutions
 description: >-
-  Get insights on how your office space is being used with our workplace analytics & trends. Create better workplace
-  experience for employees.
+  Get insights on how your office space is being used with our workplace analytics & trends. Create a better workplace experience for employees.
 url: /solutions/workplace-analytics/
 sections:
   - type: section
@@ -304,8 +303,7 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>Get a detailed insights into how your desks, rooms &amp; visitor lobbies is being utilized and gather
-              report on KPIs to devise your own workplace strategy.</p>
+              <p>Get detailed insights into how your desks, rooms &amp; visitor lobbies are being utilized and gather reports on KPIs to devise your own workplace strategy.</p>
             id: 50ceba16
             css:
               self:
@@ -598,7 +596,7 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>As workplaces keeps constantly evolving, businesses can use comprehensive data and insights to identify
+              <p>As workplaces keep constantly evolving, businesses can use comprehensive data and insights to identify
               pain points, react to changes in workspace demand, and aid in cutting costs for the company.</p>
             id: 5ec3b940
             css:
@@ -662,7 +660,7 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>Neoffice helps you understand work patterns &amp; styles by providing precise data on workspace usage.
+              <p>NeOffice helps you understand work patterns &amp; styles by providing precise data on workspace usage.
               Workplace analytics can be incredibly useful in tailoring workspace layouts and hybrid work arrangements
               to suit the future of your organization.</p>
             id: 6bdaa716
@@ -726,8 +724,7 @@ sections:
           - type: text
             html: >-
               <p>Workplace analytics may help generate a clear image of how workplaces work, how people use them, and
-              which arrangements are more successful than others. These insights can thus be helpful to take long-term,
-              planning decisions for the company.</p>
+              which arrangements are more successful than others. These insights can thus be helpful to take long-term planning decisions for the company.</p>
             id: 1f535dc7
             css:
               self:
@@ -738,7 +735,7 @@ sections:
                 d: margin:0 0 2em 0
                 t: margin:0 0 0 0;padding:0 0 0 0
           - type: button
-            text: Make a Decisions with Data
+            text: Make Decisions with Data
             link: /schedule-demo/
             size: sm
             icon: fas fa-arrow-right

@@ -258,7 +258,7 @@ sections:
                         t: font-size:16px
                   - type: text
                     html: >-
-                      Book a space to meet of your choice, invite your colleagues via calendar, mobile or web in a
+                      Book a meeting space of your choice, invite your colleagues via calendar, mobile or web in a
                       jiffy.
                     id: 2faae6e
                     css:
@@ -371,8 +371,8 @@ sections:
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: image
-            src: /wp-content/uploads/2023/09/customers-1-1.png
-            alt: customers 1 (1)
+            src: /wp-content/uploads/clients/clients-grid.webp
+            alt: 'Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN, Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines, TravelsWorld, Tredence, Servion'
             id: '5257e74'
   - type: section
     id: '2528612'
@@ -1191,7 +1191,7 @@ sections:
                 d: width:20%
                 m: width:18%
           - type: icon-box
-            title: Accessible floorplans​
+            title: Instant Notifications​
             html: Notify stakeholders of changes, rescheduled meetings, and ad-hoc visitors via app or email.
             tag: h5
             position: top

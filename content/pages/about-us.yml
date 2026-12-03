@@ -31,7 +31,7 @@ sections:
         items:
           - type: heading
             tag: h1
-            text: '<u style="color: #ff455b;">Our Mission</u> is to create a better way of getting work done !'
+            text: '<u style="color: #ff455b;">Our Mission</u> is to create a better way of getting work done!'
             id: 989178b
             css:
               self:
@@ -147,7 +147,7 @@ sections:
                 d: color:#041D41;font-family:'Poppins',sans-serif;font-size:28px;font-weight:600
           - type: heading
             tag: h2
-            text: Wow , you made my workday better
+            text: Wow, you made my workday better
             id: 40e0a0c
             css:
               self:
@@ -262,7 +262,7 @@ sections:
             items:
               - type: text
                 html: >-
-                  <p>Recognized as the <span style="color: #976ee8;">Best MSE Exporter by The Economic Times,</span>our
+                  <p>Recognized with the <span style="color: #976ee8;">MSME Best Exporter award from the MSME organisation and The Economic Times,</span> our
                   achievements are further highlighted by the accolades received from our esteemed partner Alcon.</p>
                 id: 8e0b715
                 css:
@@ -520,7 +520,7 @@ sections:
                 d: color:#041D41;font-family:'Poppins',sans-serif;font-size:58px;font-weight:700
                 t: font-size:30px
           - type: text
-            html: "<p>Our values give us a framework for leadership and daily decisions, and help us enjoy our time at work. Sounds simple, but too often companies get caught up in politics, ivory-tower attitudes, and market mania instead of focusing on the things that probably made them successful in the first place. Customer and people values detailed below is what defines us at Agiledge.\_</p>"
+            html: "<p>Our values give us a framework for leadership and daily decisions, and help us enjoy our time at work. Sounds simple, but too often companies get caught up in politics, ivory-tower attitudes, and market mania instead of focusing on the things that probably made them successful in the first place. Customer and people values detailed below are what define us at Agiledge.\_</p>"
             id: 7d206b0
             css:
               self:
@@ -662,7 +662,7 @@ sections:
                 items:
                   - type: text
                     html: >-
-                      <p>We believe that Customer service is not a department, its everyone's job to delight and ensure
+                      <p>We believe that Customer service is not a department, it's everyone's job to delight and ensure
                       a wow experience for our clients.</p>
                     id: 16333bb
                     css:
@@ -901,7 +901,7 @@ sections:
                 t: font-size:30px;line-height:40px
                 m: font-size:16px;line-height:30px
           - type: text
-            html: "<p>We are always lookout for talented folks. so feel free to\_ E-mail us at <span style=\"color: #ff455b;\"><strong>recruiter@agiledgesolutions.com</strong></span></p>"
+            html: "<p>We are always on the lookout for talented folks, so feel free to email us at <span style=\"color: #ff455b;\"><strong>recruiter@agiledgesolutions.com</strong></span></p>"
             id: 86ff6c9
             css:
               self:

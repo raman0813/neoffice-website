@@ -72,7 +72,7 @@ A well-planned seat schedule can contribute to increased productivity. By provid
 
 ### Assess Space Requirements:
 
-Before implementing a **seating schedule in hybrid environment**, evaluate your workspace to determine the number of seats available and the capacity of each area. Consider factors such as social distancing requirements and any specific needs of different departments or teams.
+Before implementing a **seating schedule in a hybrid environment**, evaluate your workspace to determine the number of seats available and the capacity of each area. Consider factors such as social distancing requirements and any specific needs of different departments or teams.
 
 ### Flexibility and Employee Choice:
 
@@ -94,12 +94,12 @@ Consider implementing agile workstations that can be easily reconfigured to acco
 
 Properly communicate the seat schedule policy to all employees and provide them with clear guidelines on how to use the system effectively. Conduct training sessions if necessary and address any concerns or questions they may have.
 
-Designing a hybrid workplace that effectively manages space is crucial for organizations transitioning to a flexible work model. Implementing a seating schedule in a hybrid environment not only optimizes space utilization but also fosters collaboration, enhances productivity, and provides employees with a sense of structure. By assessing space requirements, offering flexibility, integrating technology, creating collaboration zones, and promoting effective communication, you can successfully design a hybrid workplace that maximizes space management and supports your employees' needs in the post-pandemic era. Our Neoffice hybrid workspace solution does just what you need and more!
+Designing a hybrid workplace that effectively manages space is crucial for organizations transitioning to a flexible work model. Implementing a seating schedule in a hybrid environment not only optimizes space utilization but also fosters collaboration, enhances productivity, and provides employees with a sense of structure. By assessing space requirements, offering flexibility, integrating technology, creating collaboration zones, and promoting effective communication, you can successfully design a hybrid workplace that maximizes space management and supports your employees' needs in the post-pandemic era. Our NeOffice hybrid workspace solution does just what you need and more!
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
-The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
+The solution comes with 9 features on one single app – Team Planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All features are modular, and clients can choose to subscribe to the ones they need.
 
-To know more about the solution, do drop a mail to **_sales@neoffice.ai or a call us on our Helpline +91 93 5377 6558_**
+To know more about the solution, drop us an email at **_sales@neoffice.ai or call us on our helpline +91 93 5377 6558_**

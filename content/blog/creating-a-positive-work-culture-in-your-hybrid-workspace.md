@@ -51,7 +51,7 @@ While all employees want to feel like they’re making an impact at work, it’s
 
 Recognition should also be timely; it should happen within hours if possible, or ideally immediately after someone has done something well (or poorly). If you wait too long to praise good behavior then it might be forgotten by the time you get around to acknowledging it!
 
-This brings us onto our next point: public praise. It may seem obvious but people perform best when they know their boss is watching them – even if only subconsciously! Make sure that any positive feedback is shared publicly with everyone else on your team so everyone knows who is doing well and how much they are appreciated by management.
+This brings us to our next point: public praise. It may seem obvious but people perform best when they know their boss is watching them – even if only subconsciously! Make sure that any positive feedback is shared publicly with everyone else on your team so everyone knows who is doing well and how much they are appreciated by management.
 
 ## When you focus on the positive, you'll get more of it.
 
@@ -69,20 +69,20 @@ Another way is by using meeting room booking that automates scheduling requests 
 
 This type of software also allows employees to see what's available before going into the office or logging into their computers at home. This means that no one will be wasting time trying to find an open room when there isn't one available!
 
-Neoffice is a revolutionary meeting room booking software that will make your workplace more productive. It's intuitive and innovative, and it's designed to help you save time and energy so you can focus on what matters most.
+NeOffice is a revolutionary meeting room booking software that will make your workplace more productive. It's intuitive and innovative, and it's designed to help you save time and energy so you can focus on what matters most.
 
-Neoffice is the first of its kind to offer a completely digital booking system for meeting spaces. This means that you no longer need to waste time arranging for meetings, calling up colleagues and asking them if they're free, or waiting around for someone to respond to your email—the software does it all for you!
+NeOffice is the first of its kind to offer a completely digital booking system for meeting spaces. This means that you no longer need to waste time arranging for meetings, calling up colleagues and asking them if they're free, or waiting around for someone to respond to your email—the software does it all for you!
 
-Neoffice is not only convenient, but also efficient, and thereby helping to foster a positive work culture in your hybrid workspace.
+NeOffice is not only convenient, but also efficient, thereby helping to foster a positive work culture in your hybrid workspace.
 
 On an ending note
 
 Work culture is a challenging thing to define, but we hope that this article has helped you get started. By focusing on the positive and wisely integrating technology into your workspace you can create a work culture that is more supportive and welcoming of people from all backgrounds and experiences.
 
-## Neoffice Hybrid Workplace Management Solution
+## NeOffice Hybrid Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
-The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
+The solution comes with 9 features on one single app – Team Planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), Meeting room Booking, [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](https://www.agiledgesolutions.com/employee-transport-management-solution/), [Survey forms](/products/survey-forms/). All features are modular, and clients can choose to subscribe to the ones they need.
 
-To know more about the solution, do drop a mail to **_sales@neoffice.ai or a call us on our Helpline +91 93 5377 6558_**
+To know more about the solution, drop us an email at **_sales@neoffice.ai or call us on our helpline +91 93 5377 6558_**

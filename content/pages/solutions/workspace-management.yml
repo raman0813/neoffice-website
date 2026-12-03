@@ -350,8 +350,8 @@ sections:
             html: >-
               <a style="text-decoration: none; color: #ff455b; font-weight: bold;"
               href="/workspace/visitor-management-system/">Desk Booking</a> With our workspace management system,
-              employees can see in real-time their desk bookings status for days they plan to work from office , where
-              they will be seated, and which colleagues are also coming in on same day.
+              employees can see in real-time their desk booking status for the days they plan to work from the office, where
+              they will be seated, and which colleagues are also coming in on the same day.
             id: 7830ffc
             css:
               self:
@@ -611,7 +611,7 @@ sections:
           - type: text
             html: >-
               <p><span style="white-space: pre-wrap;">Maximize office real estate &amp; productivity by adapting to the
-              new normal of working and meeting employees' changing needs that can be clearly measure through our
+              new normal of working and meeting employees' changing needs that can be clearly measured through our
               workspace <a href="https://en.wikipedia.org/wiki/Integrated_workplace_management_system">management
               system</a>.</span></p>
             id: 0f39237

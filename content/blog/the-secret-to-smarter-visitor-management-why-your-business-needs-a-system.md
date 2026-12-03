@@ -33,7 +33,7 @@ By using an electronic system, you can easily track who is entering and exiting 
 
 ### Efficient Workflow
 
-A visitor management system simplifies and [automates the check-in process](/say-goodbye-to-paper-logs-why-every-office-needs-visitor-management-system/), making it more efficient for both your staff and visitors. Instead of manually recording visitor details, the system collects and stores information electronically. This eliminates errors, reduces paperwork, and saves time. Visitors can swiftly check-in using self-service kiosks, mobile apps, or even pre-registration, which expedites the process and eliminates long queues at the reception area.
+A visitor management system simplifies and [automates the check-in process](/say-goodbye-to-paper-logs-why-every-office-needs-visitor-management-system/), making it more efficient for both your staff and visitors. Instead of manually recording visitor details, the system collects and stores information electronically. This eliminates errors, reduces paperwork, and saves time. Visitors can swiftly check in using self-service kiosks, mobile apps, or even pre-registration, which expedites the process and eliminates long queues at the reception area.
 
 Additionally, a visitor management system enables you to notify hosts about the arrival of their guests via SMS or email. This ensures that the host is prepared and can provide a warm welcome, enhancing the visitor's experience and leaving a positive impression of your business.
 
@@ -53,7 +53,7 @@ Investing in a visitor management system is no longer a luxury but a necessity f
 
 As businesses continue to adapt to the evolving needs of the digital age, integrating a smart visitor management system becomes an essential step towards modernization. Embrace the [power of technology](/revolutionize-office-experience-with-cutting-edge-visitor-management-software/) and unlock the secret to smarter visitor management for your organization today.
 
-### Increasing popularity of the visitor management systems
+### Increasing popularity of visitor management systems
 
 In recent years, the popularity of visitor management systems has skyrocketed across various industries. With the advancement of technology and a growing focus on security and efficiency, businesses are recognizing the value of implementing visitor management systems. These systems offer a wide range of use cases that cater to the unique needs of organizations, making them an indispensable tool in today's fast-paced world.
 
@@ -93,10 +93,10 @@ The increasing popularity of visitor management systems can be attributed to the
 
 As technology continues to evolve, visitor management systems will play an increasingly significant role in ensuring seamless visitor experiences, optimizing operations, and adhering to compliance standards. Embracing these systems can help businesses and organizations stay ahead in a competitive landscape while prioritizing the safety and satisfaction of their visitors.
 
-## Neoffice Workplace Management Solution
+## NeOffice Workplace Management Solution
 
-[Neoffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
+[NeOffice](/) is built with a suite of workspace tools that help employees choose how and where they work while providing organizations with a platform to manage their hybrid workplace with ease and complete control.
 
-The solution comes with 9 features on one single app – Team planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All Features are modular and the client can choose to subscribe to the relevant solution.
+The solution comes with 9 features on one single app – Team Planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All features are modular, and clients can choose to subscribe to the ones they need.
 
-To know more about the solution, do drop a mail to **_sales@neoffice.ai or a call us on our Helpline +91 93 5377 6558_**
+To know more about the solution, drop us an email at **_sales@neoffice.ai or call us on our helpline +91 93 5377 6558_**
