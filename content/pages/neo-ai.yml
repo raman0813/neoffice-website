@@ -387,7 +387,7 @@ sections:
             html: >-
               <p>NEO AI works across the NeOffice super app.</p><ul><li>Employee transport: shift transport, airport
               transfers and on-call booking.</li><li>Seat and meeting room booking, parking and visitor
-              management.</li><li>Cafeteria meal booking.</li></ul>
+              management.</li><li>The Cafe App, for cafeteria meal booking.</li></ul>
             id: 21813d6
             css:
               self:

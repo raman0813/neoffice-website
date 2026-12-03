@@ -1,8 +1,8 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
-title: 'NeOffice | The Workplace OS: Employee Transport, Seats, Visitors & Cafeteria'
+title: NeOffice | Employee Transport and Cafe Management, on One Workplace OS
 description: >-
-  NeOffice is the workplace OS: employee transport, seat and meeting room booking, visitor management, parking and
-  cafeteria on one super app, with NEO AI.
+  NeOffice is the workplace OS. Run employee transport and on-call booking, and manage your cafeteria with the Cafe App,
+  a complete B2B cafe management platform. Seats, visitors and parking are included too.
 url: /
 sections:
   - type: section
@@ -34,7 +34,7 @@ sections:
         items:
           - type: heading
             tag: h1
-            text: The Workplace OS,<br> from the commute to the desk
+            text: The Workplace OS,<br> from the commute to the cafe
             id: 3875b58
             css:
               ' > .wc':
@@ -47,8 +47,8 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p>NeOffice runs your workplace on one platform. Plan employee transport, book seats and meeting rooms,
-              welcome visitors, manage parking and run the cafeteria, all from one super app with NEO AI.</p>
+              <p>NeOffice runs employee transport and on-call booking, and the Cafe App runs your cafeteria, all on one
+              platform with NEO AI. Seat, meeting room, visitor and parking booking are part of the same super app.</p>
             id: 43f2b77
             css:
               self:
@@ -132,7 +132,7 @@ sections:
         items:
           - type: heading
             tag: h2
-            text: One super app for every part of the working day
+            text: Transport and cafe, on one super app
             id: caf750b
             css:
               self:
@@ -148,8 +148,8 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p>From the cab that brings employees in, to the seat, meeting room and meal waiting for them, NeOffice
-              connects it all. One size does not fit all, so every module is fully customizable to your needs.</p>
+              <p>From the cab that brings employees in to the meal waiting for them, NeOffice connects it all. One size
+              does not fit all, so every module is fully customizable to your needs.</p>
             id: 203119e
             css:
               self:
@@ -204,8 +204,8 @@ sections:
                         t: font-size:16px
                   - type: text
                     html: >-
-                      <p>Shift transport, airport transfers and on-call booking, with intelligent routing, live tracking
-                      and SOS safety features.</p>
+                      <p>Shift transport with intelligent routing, live tracking, SOS safety features and a dedicated
+                      compliance dashboard.</p>
                     id: ce279ea
                     css:
                       self:
@@ -240,15 +240,15 @@ sections:
                     m: padding:0 0 0 0;margin:0 0 25px 0
                 items:
                   - type: image
-                    src: /wp-content/uploads/2022/06/meeting-room-booking.gif
-                    alt: meeting-room-booking
+                    src: /wp-content/uploads/2023/04/lady-in-cab.jpg
+                    alt: On-call cab booking
                     id: af7f530
                     css:
                       ' > .wc':
                         d: margin:0 -2px 0 -2px;padding:0 -3px 0 -3px
                   - type: heading
                     tag: h4
-                    text: Seat & Meeting Room Booking
+                    text: On-Call Booking
                     id: 456cf47
                     css:
                       ' > .wc':
@@ -259,8 +259,8 @@ sections:
                         t: font-size:16px
                   - type: text
                     html: >-
-                      Hybrid rostering, hot desking and meeting rooms on a digital floor plan, with Outlook and Teams
-                      calendar integration.
+                      On-call cabs and airport transfers that employees book from the app, on the same platform as shift
+                      transport.
                     id: 2faae6e
                     css:
                       self:
@@ -270,7 +270,7 @@ sections:
                         t: margin:0 0 0 0;padding:0 25px 0 10px
                   - type: button
                     text: Read More
-                    link: /workspace/desk-booking-software/
+                    link: /on-demand-travel/
                     size: sm
                     icon: fas fa-arrow-right
                     iconAlign: right
@@ -295,15 +295,15 @@ sections:
                     m: padding:0 0 0 0;margin:0 0 0 0
                 items:
                   - type: image
-                    src: /wp-content/uploads/2022/06/visitor-management.gif
-                    alt: visitor-management
+                    src: /wp-content/uploads/2026/cafeteria-apps.webp
+                    alt: NeOffice Cafe App
                     id: 41d58d7
                     css:
                       ' > .wc':
                         d: margin:0 -2px 0 -2px;padding:0 -3px 0 -3px
                   - type: heading
                     tag: h4
-                    text: Visitor Management
+                    text: Cafe App
                     id: 4dd7ce6
                     css:
                       ' > .wc':
@@ -314,8 +314,8 @@ sections:
                         t: font-size:16px
                   - type: text
                     html: >-
-                      Custom sign-in, visitor screening, photo capture, badge printing and instant host notifications,
-                      with QR code self check-in.
+                      A complete B2B cafe management platform: meal booking, QR check-in, real-time demand for vendors
+                      and less food wastage.
                     id: '0705060'
                     css:
                       self:
@@ -325,7 +325,7 @@ sections:
                         t: margin:0 0 0 0;padding:0 35px 0 10px
                   - type: button
                     text: Read More
-                    link: /workspace/visitor-management-system/
+                    link: /workspace/cafeteria-management-system/
                     size: sm
                     icon: fas fa-arrow-right
                     iconAlign: right
@@ -559,7 +559,7 @@ sections:
                     t: padding:0 0 0 0;margin:0 0 0 0;align-content:center
                 items:
                   - type: image
-                    src: /wp-content/uploads/2022/01/Frame-5410.png
+                    src: /wp-content/uploads/2022/01/Group-5412.png
                     alt: Parking-slot-booking-in-hybrid-workplace-solution
                     id: 3d1fa74
                     css:
@@ -574,7 +574,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: p
-                    text: Seat Booking & Rostering
+                    text: Cafe App
                     id: bd10ee7
                     css:
                       self:
@@ -605,7 +605,7 @@ sections:
                     t: padding:0 0 0 0;margin:0 0 0 0
                 items:
                   - type: image
-                    src: /wp-content/uploads/2022/01/Group-5413.png
+                    src: /wp-content/uploads/2022/01/Frame-5410.png
                     alt: Team-planner​
                     id: 64c6194
                     css:
@@ -620,7 +620,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: p
-                    text: Meeting Rooms
+                    text: Seat Booking & Rostering
                     id: a05f806
                     css:
                       self:
@@ -651,7 +651,7 @@ sections:
                     t: padding:0 0 0 0;margin:0 0 0 0
                 items:
                   - type: image
-                    src: /wp-content/uploads/2022/01/Group-5412.png
+                    src: /wp-content/uploads/2022/01/Group-5413.png
                     alt: Visitor-management-system-in-hybrid-workplace-solution​
                     id: be082ff
                     css:
@@ -666,7 +666,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: p
-                    text: Visitor Management
+                    text: Meeting Rooms
                     id: 6b21833
                     css:
                       self:
@@ -743,7 +743,7 @@ sections:
                     t: padding:0 0 0 0;margin:0 0 0 0
                 items:
                   - type: image
-                    src: /wp-content/uploads/2022/01/Group-5947.png
+                    src: /wp-content/uploads/2022/01/Group-5412.png
                     alt: Seat-scheduling-rostering-in-hybrid-workplace-solution
                     id: 765c274
                     css:
@@ -758,7 +758,7 @@ sections:
                         m: width:26px;height:26px
                   - type: heading
                     tag: p
-                    text: Cafeteria Meal Booking
+                    text: Visitor Management
                     id: d52a161
                     css:
                       self:

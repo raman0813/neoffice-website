@@ -1,8 +1,8 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
-title: Cafeteria Management System | Meal Booking | NeOffice
+title: NeOffice Cafe App | B2B Cafe Management Platform
 description: >-
-  Let employees book breakfast, lunch and dinner in advance and check in with a QR code, while vendors see real-time
-  demand and food wastage goes down.
+  The NeOffice Cafe App is a complete B2B cafe management platform: meal booking, QR check-in, real-time demand for
+  vendors, operational reports and less food wastage.
 url: /workspace/cafeteria-management-system/
 sections:
   - type: section
@@ -47,7 +47,7 @@ sections:
                   10px 10px 10px
           - type: heading
             tag: h1
-            text: Smart <span style="color:#2EBCF0;">cafeteria management</span> for your workplace
+            text: 'The <span style="color:#2EBCF0;">Cafe App</span>: complete B2B cafe management'
             id: f4acd74
             css:
               ' > .wc':
@@ -60,8 +60,9 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p>Let employees book meals in advance and check in with a QR code, while vendors see real-time demand.
-              Reduce food wastage and keep inventory predictable.</p>
+              <p>One platform for your workplace cafeteria, its vendors and your employees. Employees book meals and
+              check in with a QR code, vendors see real-time demand, and you cut food wastage and keep inventory
+              predictable.</p>
             id: 36ccea8
             css:
               self:
@@ -438,7 +439,7 @@ sections:
         items:
           - type: heading
             tag: h2
-            text: What is a cafeteria management system?
+            text: What is the NeOffice Cafe App?
             id: 7edf71e
             css:
               ' > .wc':
@@ -451,10 +452,10 @@ sections:
                 m: font-size:20px
           - type: text
             html: >-
-              <p>A cafeteria management system lets employees book meals before they arrive and check in with a QR code,
-              and gives cafeteria vendors a live view of demand. In NeOffice it sits in the same super app as employee
-              transport, seat booking, parking and visitor management, so food planning follows real office
-              attendance.</p>
+              <p>The NeOffice Cafe App is a B2B cafe management platform for workplace cafeterias. Employees book
+              breakfast, lunch and dinner before they arrive and check in with a QR code, and cafeteria vendors get a
+              live view of demand, orders and operational reports. It sits in the same super app as employee transport,
+              seat booking, parking and visitor management, so food planning follows real office attendance.</p>
             id: 7fbed57
             css:
               self:

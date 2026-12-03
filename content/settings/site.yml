@@ -4,7 +4,9 @@ nav:
     href: /employee-transport-management-system/
     children:
       - { label: Employee Transport System, href: /employee-transport-management-system/ }
-      - { label: On-Call & Airport Transfers, href: /on-demand-travel/ }
+      - { label: On-Call Booking & Airport Transfers, href: /on-demand-travel/ }
+  - label: Cafe App
+    href: /workspace/cafeteria-management-system/
   - label: Workplace
     href: /workspace/desk-booking-software/
     children:
@@ -12,7 +14,6 @@ nav:
       - { label: Meeting Room Booking, href: /workspace/meeting-room-booking-software/ }
       - { label: Visitor Management, href: /workspace/visitor-management-system/ }
       - { label: Parking Management, href: /workspace/parking-management-system/ }
-      - { label: Cafeteria Management, href: /workspace/cafeteria-management-system/ }
   - label: Platform
     href: /neo-ai/
     children:
@@ -34,17 +35,17 @@ nav:
   - { label: Pricing, href: /pricing-plans/ }
   - { label: Contact Us, href: /contact-us/ }
 footer:
-  - title: Transport
+  - title: Transport & Cafe
     links:
       - { label: Employee Transport System, href: /employee-transport-management-system/ }
-      - { label: On-Call & Airport Transfers, href: /on-demand-travel/ }
+      - { label: On-Call Booking & Airport Transfers, href: /on-demand-travel/ }
+      - { label: Cafe App, href: /workspace/cafeteria-management-system/ }
   - title: Workplace
     links:
       - { label: Seat & Desk Booking, href: /workspace/desk-booking-software/ }
       - { label: Meeting Room Booking, href: /workspace/meeting-room-booking-software/ }
       - { label: Visitor Management, href: /workspace/visitor-management-system/ }
       - { label: Parking Management, href: /workspace/parking-management-system/ }
-      - { label: Cafeteria Management, href: /workspace/cafeteria-management-system/ }
   - title: Platform
     links:
       - { label: NEO AI, href: /neo-ai/ }
