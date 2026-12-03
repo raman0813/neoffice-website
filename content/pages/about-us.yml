@@ -262,7 +262,7 @@ sections:
             items:
               - type: text
                 html: >-
-                  <p>Recognized with the <span style="color: #976ee8;">MSME Best Exporter award by The Economic Times,</span> our
+                  <p>Recognized with the <span style="color: #976ee8;">MSME Best Exporter award from the MSME organisation and The Economic Times,</span> our
                   achievements are further highlighted by the accolades received from our esteemed partner Alcon.</p>
                 id: 8e0b715
                 css:
