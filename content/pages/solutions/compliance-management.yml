@@ -1,5 +1,5 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
-title: Compliance Management | Workplace Experience | NeOffice
+title: Security & Compliance | Enterprise-Grade Security | NeOffice
 description: >-
   NeOffice's compliance management offers enhanced security & privacy features for all industries and regional
   requirements of our clients.
@@ -48,8 +48,8 @@ sections:
           - type: heading
             tag: h1
             text: |-
-              Guaranteed Workplace Security
-              & Compliance Management
+              Enterprise-Grade Security
+              & Compliance
             id: e187ef3
             css:
               ' > .wc':
@@ -62,8 +62,8 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p>NeOffice offers enhanced security, advanced privacy features, and built-in compliance management
-              options for industry and regional requirements, allowing you to securely meet and collaborate.</p>
+              <p>NeOffice protects your data with strong encryption, secure AWS infrastructure and regularly tested
+              applications. It is GDPR compliant and ISO 27001 certified.</p>
             id: 73af601
             css:
               self:
@@ -166,10 +166,8 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              We follow strict privacy policies and encryption standards, and we go to great lengths to keep customer
-              information safe. This includes using single sign-on (SSO) authentication, logging administrator actions,
-              tracking access grants using verified policies for compliance management and a consistent and safe
-              customer experience.
+              Your data is encrypted at every step: AES 256-bit encryption for PII data, bcrypt algorithms for
+              authentication and TLS 1.3 for data in transit.
             id: 4a1b0b5
             css:
               self:
@@ -233,8 +231,9 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              Our secure-at-source infrastructure, commitment to reliability, and third-party testing ensure that your
-              data is completely protected.
+              Our infrastructure runs on AWS with AWS Shield, WAF, GuardDuty, KMS and logical segregation, with a CIS
+              Foundation benchmark score of 91. The application offers optional MFA, controlled session management, a
+              strong password policy and CSRF protection, and goes through regular VAPT testing.
             id: 5a5f032
             css:
               self:
@@ -280,8 +279,8 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>In addition to enhancing our own body of certifications, we're committed to assisting you with your
-              compliance management strategies.</p>
+              <p>NeOffice is GDPR compliant and ISO 27001 certified, with an industry-standard IAM policy, MFA and
+              restricted access controls.</p>
             id: d1e73c0
             css:
               self:

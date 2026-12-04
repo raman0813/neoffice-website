@@ -53,6 +53,7 @@ content:
       - { name: demoUrl, label: Book Demo link, type: string }
       - { name: calendlyUrl, label: Calendly link, type: string }
       - { name: email, label: Sales email, type: string }
+      - { name: whatsapp, label: WhatsApp Business number (digits with country code; empty hides the button), type: string }
       - { name: phones, label: Phone numbers, type: string, list: true }
       - { name: address, label: Address, type: text }
       - { name: mapUrl, label: Map link, type: string }
