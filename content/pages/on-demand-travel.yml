@@ -122,7 +122,7 @@ sections:
             t: padding:0 0 0 0;margin:0 0 0 0;align-content:center
         items:
           - type: image
-            src: /wp-content/uploads/2023/08/on-demand-travel.png
+            src: /wp-content/uploads/2023/08/on-demand-travel.webp
             alt: on-demand travel
             id: b9441d8
   - type: section
@@ -898,41 +898,41 @@ sections:
                 m: font-size:20px;line-height:1.5em
           - type: carousel
             images:
-              - src: /wp-content/uploads/clients/rockwell-automation.png
+              - src: /wp-content/uploads/clients/rockwell-automation.webp
                 alt: Rockwell Automation
               - src: /wp-content/uploads/clients/safran.png
                 alt: Safran
               - src: /wp-content/uploads/clients/tata.png
                 alt: Tata
-              - src: /wp-content/uploads/clients/molex.png
+              - src: /wp-content/uploads/clients/molex.webp
                 alt: Molex
-              - src: /wp-content/uploads/clients/allianz.png
+              - src: /wp-content/uploads/clients/allianz.webp
                 alt: Allianz
-              - src: /wp-content/uploads/clients/ge-healthcare.png
+              - src: /wp-content/uploads/clients/ge-healthcare.webp
                 alt: GE HealthCare
-              - src: /wp-content/uploads/clients/scribe-emr.png
+              - src: /wp-content/uploads/clients/scribe-emr.webp
                 alt: ScribeEMR
               - src: /wp-content/uploads/clients/siemens.png
                 alt: Siemens
-              - src: /wp-content/uploads/clients/acn.png
+              - src: /wp-content/uploads/clients/acn.webp
                 alt: ACN
-              - src: /wp-content/uploads/clients/alcon.png
+              - src: /wp-content/uploads/clients/alcon.webp
                 alt: Alcon
-              - src: /wp-content/uploads/clients/aditya-birla-grasim.png
+              - src: /wp-content/uploads/clients/aditya-birla-grasim.webp
                 alt: Aditya Birla Grasim
-              - src: /wp-content/uploads/clients/geodis.png
+              - src: /wp-content/uploads/clients/geodis.webp
                 alt: Geodis
-              - src: /wp-content/uploads/clients/mahindra-logistics.png
+              - src: /wp-content/uploads/clients/mahindra-logistics.webp
                 alt: Mahindra Logistics
-              - src: /wp-content/uploads/clients/smartship-logistics.png
+              - src: /wp-content/uploads/clients/smartship-logistics.webp
                 alt: SmartShip Logistics
-              - src: /wp-content/uploads/clients/sarjak-container-lines.png
+              - src: /wp-content/uploads/clients/sarjak-container-lines.webp
                 alt: Sarjak Container Lines
-              - src: /wp-content/uploads/clients/travelsworld.png
+              - src: /wp-content/uploads/clients/travelsworld.webp
                 alt: TravelsWorld
-              - src: /wp-content/uploads/clients/tredence.png
+              - src: /wp-content/uploads/clients/tredence.webp
                 alt: Tredence
-              - src: /wp-content/uploads/clients/servion.png
+              - src: /wp-content/uploads/clients/servion.webp
                 alt: Servion
             perView: 4
             id: 16013ee
@@ -1430,7 +1430,7 @@ sections:
             d: flex-direction:column;gap:0px
         items:
           - type: image
-            src: /wp-content/uploads/2023/09/Group-6145.jpg
+            src: /wp-content/uploads/2023/09/Group-6145.webp
             alt: Group 6145
             id: 9b0262a
       - type: container
@@ -1572,7 +1572,7 @@ sections:
             d: flex-direction:column
         items:
           - type: image
-            src: /wp-content/uploads/2023/09/Group-6125-1.png
+            src: /wp-content/uploads/2023/09/Group-6125-1.webp
             alt: Group 6125 (1)
             id: d0cb386
   - type: section

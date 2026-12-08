@@ -229,11 +229,11 @@ sections:
         items:
           - type: carousel
             images:
-              - src: /wp-content/uploads/2023/08/Best-MSME-Neoffice-2.png
+              - src: /wp-content/uploads/2023/08/Best-MSME-Neoffice-2.webp
                 alt: ''
-              - src: /wp-content/uploads/2023/08/India-MSME-2.png
+              - src: /wp-content/uploads/2023/08/India-MSME-2.webp
                 alt: ''
-              - src: /wp-content/uploads/2023/08/Alcon-facility-partners-meet-2.png
+              - src: /wp-content/uploads/2023/08/Alcon-facility-partners-meet-2.webp
                 alt: ''
             perView: 1
             id: d3f6ca6

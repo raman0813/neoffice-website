@@ -147,7 +147,7 @@ sections:
           ' > .wrap':
             d: >-
               padding:10px;padding:0 0 0 0;margin:0 0 0
-              0;background-image:url(/wp-content/uploads/2022/03/unsplash_E7Tzh2TTS6c-1.png);background-position:center
+              0;background-image:url(/wp-content/uploads/2022/03/unsplash_E7Tzh2TTS6c-1.webp);background-position:center
               center;background-size:cover;background-repeat:no-repeat
             t: background-position:center center;background-repeat:no-repeat
             m: padding:0 0 0 0;margin:0 0 0 0
@@ -309,7 +309,7 @@ sections:
           ' > .wrap':
             d: >-
               padding:10px;padding:0 0 0 0;margin:0 0 0
-              0;background-image:url(/wp-content/uploads/2022/03/unsplash_E7Tzh2TTS6c-1.png);background-position:center
+              0;background-image:url(/wp-content/uploads/2022/03/unsplash_E7Tzh2TTS6c-1.webp);background-position:center
               center;background-size:cover;background-repeat:no-repeat
         items:
           - type: image

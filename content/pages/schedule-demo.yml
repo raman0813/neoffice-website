@@ -154,7 +154,7 @@ sections:
                 t: font-size:15px
                 m: font-size:13px;line-height:1.7em;letter-spacing:0.3px
           - type: image
-            src: /wp-content/uploads/2023/05/demo-page.jpg
+            src: /wp-content/uploads/2023/05/demo-page.webp
             alt: demo-page
             id: 65541c8
             css:

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "@fontsource-variable/inter/wght.css";
-import "@fortawesome/fontawesome-free/css/all.min.css";
+import "./fa-lite.css";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer, { PreFooter } from "@/components/Footer";

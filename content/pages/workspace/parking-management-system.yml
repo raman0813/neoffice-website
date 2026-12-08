@@ -119,7 +119,7 @@ sections:
             t: padding:0 0 0 0;margin:0 0 0 0;align-content:center
         items:
           - type: image
-            src: /wp-content/uploads/2023/10/parking-image.png
+            src: /wp-content/uploads/2023/10/parking-image.webp
             alt: parking image
             id: 7a19b13
             css:
@@ -178,7 +178,7 @@ sections:
             t: padding:0 0 0 0;margin:0 0 0 0
         items:
           - type: image
-            src: /wp-content/uploads/2023/10/easy-parking.png
+            src: /wp-content/uploads/2023/10/easy-parking.webp
             alt: easy parking
             id: 681fee9
             css:
@@ -280,7 +280,7 @@ sections:
             t: padding:0 0 0 0;margin:0 0 0 0
         items:
           - type: image
-            src: /wp-content/uploads/2023/10/opex.png
+            src: /wp-content/uploads/2023/10/opex.webp
             alt: opex
             id: 5c994eb
             css:
@@ -407,7 +407,7 @@ sections:
             t: padding:0 0 0 0;margin:0 0 0 0
         items:
           - type: image
-            src: /wp-content/uploads/2023/10/car-park.png
+            src: /wp-content/uploads/2023/10/car-park.webp
             alt: car park
             id: 7984c7e
             css:
