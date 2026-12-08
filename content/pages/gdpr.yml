@@ -117,7 +117,7 @@ sections:
           - type: heading
             tag: h2
             text: >-
-              <b>Section 1 . Data Processing</b><br><br><b>1.1 Scope and Roles.</b>This DPA applies when user’s Personal
+              <b>Section 1. Data Processing</b><br><br><b>1.1 Scope and Roles.</b>This DPA applies when user’s Personal
               data, Personally identifiable information is processed through Agiledge’s   neOffice or myATOm product
               platforms.  In this context, Agiledge will act as “processor” to Customer/ Partner who may act as
               “controller” with respect to user’s personal data, personally identifiable information.
@@ -152,7 +152,7 @@ sections:
               right of retaining end users data, personally identifiable information up to 1 year, and post termination
               of employment of user /data subject with Customer / Partner in order to comply with statutory and legal
               obligations. The controller of the data would remain the customer of Agiledge and Agiledge would follow
-              the controllers guidance wrt to data retention and deletion.<br><br><b>1.3.3 Purpose.</b>The purpose of
+              the controllers guidance with regard to data retention and deletion.<br><br><b>1.3.3 Purpose.</b>The purpose of
               the data processing under this DPA is the provision of the services of featured in Agiledge ‘s neOffice or
               myATOm product platforms used by Customer/ Partner from time to time.<br><br><b>1.3.4 Nature of the
               processing: </b>Storage, Profiling, Modification, Reporting using personal data, personally identifiable
@@ -226,7 +226,7 @@ sections:
             text: >-
               <b>5. Sub-processing.</b><br><b>5.1 Authorised Sub-processors.</b><br>Customer/ Partner agrees that
               Agiledge may use sub-processors ( They are named as “Supplier”/ “ Vendors” with whom Agiledge has service
-              contracts , to fulfil its contractual obligations and clauses under this DPA or to provide certain
+              contracts, to fulfil its contractual obligations and clauses under this DPA or to provide certain
               services on its behalf.
             id: '3929e19'
             css:

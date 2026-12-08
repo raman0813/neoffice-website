@@ -1,7 +1,7 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
-title: Most Admired Visitor Management System | Neoffice
+title: Most Admired Visitor Management System | NeOffice
 description: >-
-  Enhance your guest experience with Neoffice's Visitor Management System. Gain real-time insights into visitor data and
+  Enhance your guest experience with NeOffice's Visitor Management System. Gain real-time insights into visitor data and
   user analytics.
 url: /workspace/visitor-management-system/
 sections:
@@ -450,7 +450,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 30px 0 0
                 m: margin:-15px 0 0 0;padding:0 0 0 0
           - type: button
-            text: make Your Office Auto Alert
+            text: Make Your Office Auto Alert
             link: /schedule-demo/
             size: sm
             icon: fas fa-arrow-right
@@ -687,7 +687,7 @@ sections:
           - type: text
             html: >-
               <p>We optimize your visitor management system by giving insight into visitor logs, which visitors are most
-              frequent, who hosts mosts visitor, visitor volume and much more. You can also export reports and store
+              frequent, who hosts the most visitors, visitor volume and much more. You can also export reports and store
               them offline.</p>
             id: '0121775'
             css:
@@ -871,7 +871,7 @@ sections:
                   - type: text
                     html: >-
                       <p>Ensure that employees understand the specifics of your visitor policy. Include a review of the
-                      policy, case studies, and a Q&amp;A session. as part of staff onboarding and make it available
+                      policy, case studies, and a Q&amp;A session as part of staff onboarding and make it available
                       on-demand.</p>
                     id: '3269994'
                     css:
@@ -977,8 +977,7 @@ sections:
                   - type: text
                     html: >-
                       <p>Redesign your lobby area for visitors to provide comfortable seating, offer refreshments and
-                      display your company booklets or magazines to get them better acquainted about your
-                      organisation</p>
+                      display your company booklets or magazines to get them better acquainted with your organisation</p>
                     id: f331fd8
                     css:
                       self:
@@ -1023,7 +1022,7 @@ sections:
                         t: font-size:16px
                         m: font-size:16px
                   - type: text
-                    html: "<p>Closing a visit on a positive note will reflect well on your team, organisation, and brand, Take feedback to ensure a better experience\_</p>"
+                    html: "<p>Closing a visit on a positive note will reflect well on your team, organisation, and brand. Take feedback to ensure a better experience\_</p>"
                     id: acc71df
                     css:
                       self:

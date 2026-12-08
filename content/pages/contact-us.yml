@@ -49,7 +49,7 @@ sections:
                 t: font-size:30px
                 m: font-size:20px
           - type: text
-            html: <p>Simply fill the contact form with your details and our team will get in touch with you soon</p>
+            html: <p>Simply fill in the contact form with your details and our team will get in touch with you soon</p>
             id: 022401c
             css:
               self:
@@ -212,7 +212,7 @@ sections:
         items:
           - type: heading
             tag: h2
-            text: Clients who have chosen Neoffice as their Workplace Automation Partner
+            text: Clients who have chosen NeOffice as their Workplace Automation Partner
             id: a823775
             css:
               self:
@@ -231,99 +231,6 @@ sections:
         d: flex-direction:column;max-width:1140px
     items:
       - type: image
-        src: /wp-content/uploads/2023/10/contact-us-customers.png
-        alt: our customers
+        src: /wp-content/uploads/clients/clients-strip.webp
+        alt: 'Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN, Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines, TravelsWorld, Tredence, Servion'
         id: 6cd3729
-  - type: section
-    id: f788aae
-    css:
-      self:
-        d: margin:20px 0 50px 0
-        m: display:none
-        dd: display:none
-        to: display:none
-      ' > .row':
-        d: max-width:1140px
-    columns:
-      - type: column
-        id: e4763d8
-        css:
-          self:
-            d: width:20%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/11/logos.png
-            alt: ''
-            id: 3426d85
-            css:
-              ' > .wc':
-                d: border-radius:15px 15px 15px 15px
-      - type: column
-        id: 9107c68
-        css:
-          self:
-            d: width:20%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/11/1.png
-            alt: ''
-            id: '3634015'
-            css:
-              ' > .wc':
-                d: border-radius:15px 15px 15px 15px
-      - type: column
-        id: d93937b
-        css:
-          self:
-            d: width:20%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/07/India-First-1.webp
-            alt: ''
-            id: 6aa3ec9
-            css:
-              ' > .wc':
-                d: border-radius:15px 15px 15px 15px
-              ' .w-el':
-                d: border-radius:18px 18px 18px 18px
-      - type: column
-        id: 4a13ecd
-        css:
-          self:
-            d: width:20%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/11/2.png
-            alt: ''
-            id: 4ddf407
-            css:
-              ' > .wc':
-                d: border-radius:15px 15px 15px 15px
-      - type: column
-        id: 5cfbc4f
-        css:
-          self:
-            d: width:20%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-        items:
-          - type: image
-            src: /wp-content/uploads/2022/11/4.png
-            alt: ''
-            id: 9bacb4a
-            css:
-              ' > .wc':
-                d: border-radius:15px 15px 15px 15px

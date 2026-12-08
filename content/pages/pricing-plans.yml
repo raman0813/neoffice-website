@@ -30,7 +30,7 @@ sections:
         items:
           - type: heading
             tag: h1
-            text: Choose the products that&nbsp; work for you.
+            text: Choose the products that work for you.
             id: 69425ed
             css:
               self:
@@ -48,9 +48,8 @@ sections:
           - type: text
             html: >-
               <p><strong>We believe that the best way to help a client to manage their office and support hybrid work is
-              a simple pricing plan</strong></p><p>In a hybrid work environment , one asset would be shared by multiple
-              employee hence , to keep the billing simple we offer our products on per asset per month basis so you
-              <strong>pay only for the active desks, parking slot or meeting room etc..</strong></p>
+              a simple pricing plan.</strong></p><p>In a hybrid work environment, one asset is shared by multiple employees, so to keep the billing simple we offer our products on per asset per month basis so you
+              <strong>pay only for the active desks, parking slot or meeting room, etc.</strong></p>
             id: e01aa59
             css:
               self:
@@ -200,7 +199,7 @@ sections:
                       - text: Real Time desk availability dashboard
                         icon:
                           svg: /wp-content/uploads/2022/02/check.svg
-                      - text: Options for Hot Desking , Team Scheduling , Rostering
+                      - text: Options for Hot Desking, Team Scheduling, Rostering
                         icon:
                           svg: /wp-content/uploads/2022/02/check.svg
                       - text: Desk Booking Linked to Holiday Planner
@@ -212,7 +211,7 @@ sections:
                       - text: Seamless Desk allocation and Management
                         icon:
                           svg: /wp-content/uploads/2022/02/check.svg
-                      - text: Physical distance planning in seat avaiability
+                      - text: Physical distance planning in seat availability
                         icon:
                           svg: /wp-content/uploads/2022/02/check.svg
                       - text: QR code Based login and log off   and many more features
@@ -383,7 +382,7 @@ sections:
                       - text: Walk-up booking
                         icon:
                           svg: /wp-content/uploads/2022/02/check1.svg
-                      - text: Booking on Mobile App/Web / Calender
+                      - text: Booking on Mobile App/Web / Calendar
                         icon:
                           svg: /wp-content/uploads/2022/02/check1.svg
                       - text: Calendar Plugins (Outlook)
@@ -599,7 +598,7 @@ sections:
                       - text: Custom Declaration workflow for Visitors
                         icon:
                           svg: /wp-content/uploads/2022/02/check2.svg
-                      - text: Contact less Visitors Check-in
+                      - text: Contactless Visitor Check-in
                         icon:
                           svg: /wp-content/uploads/2022/02/check2.svg
                       - text: Ad Hoc visitor Registration
@@ -643,7 +642,7 @@ sections:
                       - text: Dashboards
                         icon:
                           svg: /wp-content/uploads/2022/02/check2.svg
-                      - text: Tab Display app for self service available on Ios and Android
+                      - text: Tab Display app for self service available on iOS and Android
                         icon:
                           svg: /wp-content/uploads/2022/02/check2.svg
                     id: 69468b4

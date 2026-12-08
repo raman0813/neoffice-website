@@ -186,8 +186,8 @@ sections:
                   - type: text
                     html: >-
                       <p>With Workplace Flexibility now becoming the future of work, where employees are given the
-                      flexibility to choose to work ,from home or office where could meet &amp; collaborate with their
-                      colleagues or clients. Hence, a workspace management solutions can help ensure spaces are socially
+                      flexibility to choose to work from home or from the office, where they can meet &amp; collaborate with their
+                      colleagues or clients. Hence, a workspace management solution can help ensure spaces are socially
                       distanced and safe thereby giving employees the confidence needed to return to the office.</p>
                     id: 972a521
                     css:
@@ -266,7 +266,7 @@ sections:
             html: >-
               <p>Provide employees the flexibility to search and manage their seats and meeting room when they are back
               to work at office. Devise a seating strategy that works for all your stakeholders with the help of your
-              office floor plan (i.e. flexible desks, fixed desks or a blend of both. )</p>
+              office floor plan (i.e. flexible desks, fixed desks or a blend of both).</p>
             id: 9d318bf
             css:
               self:
@@ -487,7 +487,7 @@ sections:
                   - type: text
                     html: >-
                       <p>Plan the seating of your team who are coming back to work at office on our scheduling tool or
-                      book a seat closer to your colleague in a few clicks our mobile app.&nbsp;</p>
+                      book a seat closer to your colleague in a few clicks on our mobile app.&nbsp;</p>
                     id: 5b4395a
                     css:
                       self:
@@ -556,8 +556,7 @@ sections:
                 m: font-size:20px
           - type: text
             html: >-
-              <p>Bring employees safely back to work by conducting health surveys and vaccination verifications prior to
-              them come to office</p>
+              <p>Bring employees safely back to work by conducting health surveys and vaccination verifications before they come to the office</p>
             id: 4e33c2f
             css:
               self:
@@ -712,7 +711,7 @@ sections:
                         m: font-size:16px
                   - type: text
                     html: >-
-                      <p>Set capacity limits of how many employee can come to office at one time and avoid over crowding
+                      <p>Set capacity limits of how many employees can come to office at one time and avoid overcrowding
                       of employees and visitors at the office.</p>
                     id: 0d362df
                     css:
@@ -781,9 +780,8 @@ sections:
                   - type: text
                     html: >-
                       <p>Using the Mobile phone bluetooth, real time alerts can be given to employee of close proximity
-                      interactions. These are also captured in a employee interaction network map which enables contact
-                      tracing if any employee becomes covid positive. Employee who have had close interaction with
-                      infected employee can be informed to take precaution measures.</p>
+                      interactions. These are also captured in an employee interaction network map which enables contact
+                      tracing if any employee becomes covid positive. Employees who have had close interaction with an infected employee can be informed to take precautionary measures.</p>
                     id: '2034411'
                     css:
                       self:
@@ -851,7 +849,7 @@ sections:
                 t: font-size:30px
                 m: font-size:20px
           - type: text
-            html: <p>Get analytics on office occupancy and gain insights how to improve space utilisation.</p>
+            html: <p>Get analytics on office occupancy and gain insights into how to improve space utilisation.</p>
             id: 230f37b
             css:
               self:
@@ -1290,7 +1288,7 @@ sections:
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
-                    html: <p>Create meeting invites through Neoffice using Google Calendar or Microsoft Outlook.</p>
+                    html: <p>Create meeting invites through NeOffice using Google Calendar or Microsoft Outlook.</p>
                     id: 53878a1
                     css:
                       self:
@@ -1354,7 +1352,7 @@ sections:
                         m: font-size:16px
                   - type: text
                     html: >-
-                      <p>Authenticate login using SSO, SAML ,Active Directory or LDAP and keep employee details
+                      <p>Authenticate login using SSO, SAML, Active Directory or LDAP and keep employee details
                       up-to-date through auto-sync.</p>
                     id: 2d611d0
                     css:

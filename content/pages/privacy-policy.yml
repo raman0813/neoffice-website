@@ -101,11 +101,11 @@ sections:
           - type: heading
             tag: p
             text: >-
-              Agiledge Process Solutions &amp; Agiledge Neoffice are committed to protecting and respecting your
+              Agiledge Process Solutions &amp; Agiledge NeOffice are committed to protecting and respecting your
               privacy.<br><br>This policy, together with any other documents referred to in it, sets out the basis on
               which any personal data we collect from you, or that you provide to us, will be processed by us.&nbsp;
               Please read the following carefully to understand our views and practices regarding your personal data and
-              how we will treat it.<br><br>By visiting this website neoffice.ai , you are accepting and consenting to
+              how we will treat it.<br><br>By visiting this website neoffice.ai, you are accepting and consenting to
               the
 
               practices described in this policy.
@@ -150,7 +150,7 @@ sections:
             tag: p
             text: >-
               The information you give us will include your name, address, e-mail address and phone number, as well as
-              preliminary information about your business, interest on our product , services etc.
+              preliminary information about your business, interest on our product, services etc.
             id: 4ca64d2
             css:
               ' .w-el':
@@ -165,7 +165,7 @@ sections:
               using small data files called “cookies”.&nbsp; This information helps us to provide you with a good
               experience when you browse the Site and also to indicate where the site requires improvement. More
               information on how cookies work, what cookies we use and why can be found in our Cookie Policy which is
-              part of this page below .
+              part of this page below.
             id: 831f840
             css:
               ' .w-el':
@@ -453,7 +453,7 @@ sections:
                 m: font-size:12px;line-height:18px
           - type: heading
             tag: span
-            text: "<br><b>How to Delete and Block our Cookies</b><br> By indicating your consent to the use of cookies, you agree that we can place cookies on your device. If you do not consent, no cookies will be placed on your device, and no data will be collected.\_ You may also block or delete cookies by activating the setting on your browser that allows you to refuse the setting of all or some cookies. However, please note that if you use your browser settings to block all cookies (including essential cookies) you may not be able to access all or parts of our website.<br><br>For more information on how to delete or block cookies, See\_\nhttp://www.aboutcookies.org/\_<br>or\_http://w w.cookiecentral.com/faq/"
+            text: "<br><b>How to Delete and Block our Cookies</b><br> By indicating your consent to the use of cookies, you agree that we can place cookies on your device. If you do not consent, no cookies will be placed on your device, and no data will be collected.\_ You may also block or delete cookies by activating the setting on your browser that allows you to refuse the setting of all or some cookies. However, please note that if you use your browser settings to block all cookies (including essential cookies) you may not be able to access all or parts of our website.<br><br>For more information on how to delete or block cookies, See\_\nhttp://www.aboutcookies.org/\_<br>or\_http://www.cookiecentral.com/faq/"
             id: e7afa31
             css:
               ' .w-el':

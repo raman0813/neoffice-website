@@ -138,7 +138,7 @@ sections:
     items:
       - type: heading
         tag: h3
-        text: Customers who chose Neoffice as their workplace partner
+        text: Customers who chose NeOffice as their workplace partner
         id: 22baf97
         css:
           self:
@@ -154,8 +154,8 @@ sections:
         d: flex-direction:column;max-width:1140px
     items:
       - type: image
-        src: /wp-content/uploads/2023/10/customers.png
-        alt: customers
+        src: /wp-content/uploads/clients/clients-grid.webp
+        alt: 'Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN, Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines, TravelsWorld, Tredence, Servion'
         id: 5156cfa
   - type: section
     id: f8615b2
@@ -339,8 +339,7 @@ sections:
           - type: text
             html: >-
               <p>"Our advanced parking system offers unmatched flexibility, adapting as your organization
-              evolves."</p><ul><li>Individually Allocated Parking</li><li>First-Come, First-Served
-              Parkings</li><li>Convenient Two-Wheeler Parking Slots</li></ul>
+              evolves."</p><ul><li>Individually Allocated Parking</li><li>First-Come, First-Served Parking</li><li>Convenient Two-Wheeler Parking Slots</li></ul>
             id: 200ad05
             css:
               self:
@@ -437,7 +436,7 @@ sections:
         items:
           - type: heading
             tag: h2
-            text: What is parking management System?
+            text: What is a Parking Management System?
             id: 7edf71e
             css:
               ' > .wc':
