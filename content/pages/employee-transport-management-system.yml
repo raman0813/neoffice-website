@@ -44,7 +44,7 @@ sections:
                 t: margin:0 15px 0 0
               ' .w-el':
                 d: >-
-                  background-color:#FFFFFF;color:#041D41;font-family:'Poppins',sans-serif;font-size:16px;font-weight:600;border-radius:10px
+                  background-color:#FFFFFF;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:600;border-radius:10px
                   10px 10px 10px
                 t: font-size:14px
           - type: heading
@@ -57,7 +57,7 @@ sections:
                 t: padding:0 0 0 0
                 m: margin:025px 25px 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:48px;font-weight:700;line-height:64px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:48px;font-weight:700;line-height:64px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -67,7 +67,7 @@ sections:
             id: 2e70043
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:32px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
                 t: font-size:16px;line-height:25px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -88,7 +88,7 @@ sections:
                 m: margin:0 8px 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#FF455B;color:#F3FBFF;font-family:'Poppins',sans-serif;font-size:18px;font-weight:600;padding:20px
+                  background-color:#E23C54;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
                   22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 25px 20px 25px
@@ -107,7 +107,7 @@ sections:
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#61CE7000;color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:600;padding:18px
+                  background-color:#61CE7000;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:18px
                   22px 18px 22px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 30px 16px 30px
@@ -154,7 +154,7 @@ sections:
             id: 894192c
             css:
               self:
-                d: color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -192,7 +192,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:20px
           - type: text
@@ -203,7 +203,7 @@ sections:
             id: 0eaf1bd
             css:
               self:
-                d: color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -279,7 +279,7 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          color:#000000;font-family:'Poppins',sans-serif;font-size:23px;font-weight:bold;line-height:33px
+                          color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:23px;font-weight:bold;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
                   - type: heading
@@ -298,7 +298,7 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:normal;line-height:33px
+                          color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:normal;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -352,7 +352,7 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          color:#000000;font-family:'Poppins',sans-serif;font-size:23px;font-weight:bold;line-height:33px
+                          color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:23px;font-weight:bold;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
                   - type: heading
@@ -367,7 +367,7 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:normal;line-height:33px
+                          color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:normal;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -421,7 +421,7 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          color:#000000;font-family:'Poppins',sans-serif;font-size:23px;font-weight:bold;line-height:33px
+                          color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:23px;font-weight:bold;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
                   - type: heading
@@ -436,7 +436,7 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:normal;line-height:33px
+                          color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:normal;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -490,7 +490,7 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          color:#000000;font-family:'Poppins',sans-serif;font-size:23px;font-weight:bold;line-height:33px
+                          color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:23px;font-weight:bold;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
                   - type: heading
@@ -505,7 +505,7 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:normal;line-height:33px
+                          color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:normal;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
   - type: section
@@ -538,7 +538,7 @@ sections:
                 t: padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700;line-height:55px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: carousel
@@ -614,7 +614,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:20px
           - type: text
@@ -622,7 +622,7 @@ sections:
             id: 4fe7fd1
             css:
               self:
-                d: color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -660,7 +660,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:18px
           - type: text
@@ -669,7 +669,7 @@ sections:
             css:
               self:
                 d: >-
-                  text-align:left;color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                  text-align:left;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -686,7 +686,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:26px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                 t: font-size:30px
                 m: font-size:18px
           - type: section
@@ -732,7 +732,7 @@ sections:
                         t: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -778,7 +778,7 @@ sections:
                         t: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -824,7 +824,7 @@ sections:
                         t: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -871,7 +871,7 @@ sections:
                         t: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -917,7 +917,7 @@ sections:
                         t: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -963,7 +963,7 @@ sections:
                         t: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
       - type: column
@@ -1039,7 +1039,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:18px
           - type: text
@@ -1050,7 +1050,7 @@ sections:
             css:
               self:
                 d: >-
-                  text-align:left;color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                  text-align:left;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -1067,7 +1067,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:26px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                 t: font-size:30px
                 m: font-size:18px
           - type: section
@@ -1121,7 +1121,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1175,7 +1175,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1231,7 +1231,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1285,7 +1285,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
   - type: section
@@ -1319,7 +1319,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:18px
           - type: text
@@ -1328,7 +1328,7 @@ sections:
             css:
               self:
                 d: >-
-                  text-align:left;color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                  text-align:left;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -1385,7 +1385,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1438,7 +1438,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1491,7 +1491,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1546,7 +1546,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1599,7 +1599,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
       - type: column
@@ -1674,7 +1674,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:18px
           - type: section
@@ -1728,7 +1728,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1782,7 +1782,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1836,7 +1836,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1890,7 +1890,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1944,7 +1944,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -1998,7 +1998,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -2052,7 +2052,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
   - type: section
@@ -2086,7 +2086,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:18px
           - type: text
@@ -2097,7 +2097,7 @@ sections:
             css:
               self:
                 d: >-
-                  text-align:left;color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                  text-align:left;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -2155,7 +2155,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -2208,7 +2208,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -2261,7 +2261,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
       - type: column
@@ -2335,7 +2335,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:18px
           - type: text
@@ -2344,7 +2344,7 @@ sections:
             css:
               self:
                 d: >-
-                  text-align:left;color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                  text-align:left;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -2405,7 +2405,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -2462,7 +2462,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -2517,7 +2517,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
   - type: section
@@ -2551,7 +2551,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:18px
           - type: section
@@ -2606,7 +2606,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -2661,7 +2661,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
       - type: column
@@ -2735,7 +2735,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:18px
           - type: text
@@ -2746,7 +2746,7 @@ sections:
             css:
               self:
                 d: >-
-                  text-align:left;color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                  text-align:left;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -2784,7 +2784,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:18px
           - type: text
@@ -2793,7 +2793,7 @@ sections:
             css:
               self:
                 d: >-
-                  text-align:left;color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                  text-align:left;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -2851,7 +2851,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -2906,7 +2906,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -2961,7 +2961,7 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
       - type: column
@@ -3015,7 +3015,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:20px
           - type: text
@@ -3025,7 +3025,7 @@ sections:
             id: 9521fe3
             css:
               self:
-                d: color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -3095,7 +3095,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3141,7 +3141,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3187,7 +3187,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3233,7 +3233,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
       - type: column
@@ -3291,7 +3291,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3338,7 +3338,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3385,7 +3385,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3432,7 +3432,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
   - type: section
@@ -3466,7 +3466,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:20px
   - type: section
@@ -3521,7 +3521,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:bold
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:bold
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3568,7 +3568,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3615,7 +3615,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3662,7 +3662,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3709,7 +3709,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3756,7 +3756,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
       - type: column
@@ -3799,7 +3799,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:bold
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:bold
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3845,7 +3845,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3891,7 +3891,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -3938,7 +3938,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
   - type: section
@@ -3991,7 +3991,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:bold
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:bold
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -4037,7 +4037,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -4083,7 +4083,7 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:600
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
       - type: column
@@ -4145,7 +4145,7 @@ sections:
                 m: margin:0 0 0 0;padding:0 4px 0 0
               ' .w-el':
                 d: >-
-                  color:#041D41;font-family:'Poppins',sans-serif;font-size:42px;font-weight:700;line-height:55px;text-transform:capitalize
+                  color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px;text-transform:capitalize
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
   - type: section
@@ -4179,7 +4179,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:36px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700
                 t: font-size:30px
                 m: font-size:20px
           - type: text
@@ -4194,7 +4194,7 @@ sections:
             id: e5968a2
             css:
               self:
-                d: color:#1D3444;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -4234,7 +4234,7 @@ sections:
                 t: padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
   - type: section

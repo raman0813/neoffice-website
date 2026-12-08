@@ -31,7 +31,7 @@ sections:
         items:
           - type: heading
             tag: h1
-            text: '<u style="color: #ff455b;">Our Mission</u> is to create a better way of getting work done!'
+            text: '<u style="color: #E23C54;">Our Mission</u> is to create a better way of getting work done!'
             id: 989178b
             css:
               self:
@@ -39,13 +39,13 @@ sections:
               ' > .wc':
                 d: margin:0 0 0 0;padding:50px 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:58px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:58px;font-weight:700
           - type: text
             html: <p>From Anywhere, At Anytime</p>
             id: da83da3
             css:
               self:
-                d: text-align:center;color:#041D41;font-family:'Poppins',sans-serif;font-size:35px;font-weight:700
+                d: text-align:center;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:35px;font-weight:700
                 t: font-size:30px
               ' > .wc':
                 d: margin:75px 0 26px 0;padding:0 0 0 0
@@ -144,7 +144,7 @@ sections:
               self:
                 d: text-align:center
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:28px;font-weight:600
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:28px;font-weight:600
           - type: heading
             tag: h2
             text: Wow, you made my workday better
@@ -155,7 +155,7 @@ sections:
               ' > .wc':
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#FF455B;font-family:'Poppins',sans-serif;font-size:45px;font-weight:700
+                d: color:#E23C54;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:45px;font-weight:700
                 m: font-size:30px;line-height:40px
   - type: section
     id: a9b13cb
@@ -185,7 +185,7 @@ sections:
               self:
                 d: text-align:center
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:45px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:45px;font-weight:700
                 t: font-size:30px;line-height:30px
                 m: line-height:40px
   - type: section
@@ -251,7 +251,7 @@ sections:
             id: 3380c06
             css:
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:42px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700
           - type: container
             id: eb35f9b
             css:
@@ -268,7 +268,7 @@ sections:
                 id: 8e0b715
                 css:
                   self:
-                    d: color:#1B1C31;font-family:'Poppins',sans-serif;font-size:21px;font-weight:500;line-height:36px
+                    d: color:#1B1C31;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:21px;font-weight:500;line-height:36px
   - type: section
     id: 9c6656f
     css:
@@ -341,7 +341,7 @@ sections:
                       self:
                         m: text-align:center
                       ' .w-el':
-                        d: color:#041D41;font-family:'Poppins',sans-serif;font-size:56px;font-weight:700
+                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:56px;font-weight:700
                         t: font-size:40px
               - type: column
                 id: 5ff87a9
@@ -395,7 +395,7 @@ sections:
                 d: margin:0 0 0 18px
                 m: margin:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Roboto',sans-serif;font-size:24px;font-weight:600
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                 t: font-size:20px;line-height:30px
           - type: heading
             tag: h2
@@ -408,7 +408,7 @@ sections:
                 d: margin:-12px 0 0 18px
                 m: margin:0 0 0 0
               ' .w-el':
-                d: color:#FF455B;font-family:'Roboto',sans-serif;font-size:18px;font-weight:500
+                d: color:#E23C54;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500
                 t: font-size:16px
   - type: section
     id: 5cdb033
@@ -436,14 +436,14 @@ sections:
             id: 0ee8412
             css:
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:58px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:58px;font-weight:700
                 t: font-size:30px
           - type: text
             html: "<p>Our values give us a framework for leadership and daily decisions, and help us enjoy our time at work. Sounds simple, but too often companies get caught up in politics, ivory-tower attitudes, and market mania instead of focusing on the things that probably made them successful in the first place. Customer and people values detailed below are what define us at Agiledge.\_</p>"
             id: 7d206b0
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
                 t: font-size:16px;line-height:30px
               ' > .wc':
                 d: padding:0 30px 0 0
@@ -498,7 +498,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 15px 0 15px
                 m: padding:0 0 0 0
               ' .w-el':
-                d: color:#43DF94;font-family:'Poppins',sans-serif;font-size:37px;font-weight:700
+                d: color:#43DF94;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:37px;font-weight:700
                 t: font-size:30px
           - type: section
             id: 620bf02
@@ -542,7 +542,7 @@ sections:
                     id: 53e8a30
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Poppins',sans-serif;font-size:17px;font-weight:500;line-height:30px
+                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500;line-height:30px
                         t: font-size:16px
           - type: section
             id: 7c33772
@@ -586,7 +586,7 @@ sections:
                     id: 16333bb
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Poppins',sans-serif;font-size:17px;font-weight:500;line-height:30px
+                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500;line-height:30px
                         t: font-size:16px
   - type: section
     id: f191a2d
@@ -615,7 +615,7 @@ sections:
             id: b4fb12f
             css:
               ' .w-el':
-                d: color:#FFB51F;font-family:'Poppins',sans-serif;font-size:37px;font-weight:700
+                d: color:#FFB51F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:37px;font-weight:700
           - type: section
             id: b16c962
             css:
@@ -656,7 +656,7 @@ sections:
                     id: 80a6f03
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Poppins',sans-serif;font-size:17px;font-weight:500;line-height:30px
+                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500;line-height:30px
           - type: section
             id: aa50080
             css:
@@ -697,7 +697,7 @@ sections:
                     id: 01b6a95
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Poppins',sans-serif;font-size:17px;font-weight:500;line-height:30px
+                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500;line-height:30px
           - type: section
             id: dc37b76
             css:
@@ -738,7 +738,7 @@ sections:
                     id: 3e642e1
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Poppins',sans-serif;font-size:17px;font-weight:500;line-height:30px
+                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500;line-height:30px
       - type: column
         id: 6d208a1
         css:
@@ -816,17 +816,17 @@ sections:
                 d: margin:0 0 0 0;padding:0 70px 0 0
                 m: padding:0 0 0 0
               ' .w-el':
-                d: color:#FF455B;font-family:'Poppins',sans-serif;font-size:42px;font-weight:700
+                d: color:#E23C54;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700
                 t: font-size:30px;line-height:40px
                 m: font-size:16px;line-height:30px
           - type: text
             html: >-
               <p>We are always on the lookout for talented folks, so feel free to email us at <span style="color:
-              #ff455b;"><strong>recruiter@agiledgesolutions.com</strong></span></p>
+              #E23C54;"><strong>recruiter@agiledgesolutions.com</strong></span></p>
             id: 86ff6c9
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:400
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400
                 t: font-size:16px
                 m: text-align:center
               ' > .wc':
@@ -849,7 +849,7 @@ sections:
             m: display:none
             to: display:none
           ' .w-el':
-            d: color:#263035;font-family:'Poppins',sans-serif;font-size:35px;font-weight:700
+            d: color:#263035;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:35px;font-weight:700
   - type: container
     id: 855715a
     css:
@@ -880,14 +880,14 @@ sections:
                 id: b3eba38
                 css:
                   ' .w-el':
-                    d: color:#1D3843;font-family:'Poppins',sans-serif;font-weight:500
+                    d: color:#1D3843;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-weight:500
               - type: heading
                 tag: h4
                 text: Bangalore
                 id: 9a3d7da
                 css:
                   ' .w-el':
-                    d: color:#516168;font-family:'Poppins',sans-serif;font-size:16px;font-weight:400
+                    d: color:#516168;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:400
       - type: container
         id: 11aca34
         css:
@@ -905,7 +905,7 @@ sections:
               self:
                 d: text-align:right
               ' .w-el':
-                d: background-color:#FF455B;border-radius:25px 25px 25px 25px
+                d: background-color:#E23C54;border-radius:25px 25px 25px 25px
   - type: container
     id: 50a5973
     css:
@@ -957,14 +957,14 @@ sections:
                 id: '4232243'
                 css:
                   ' .w-el':
-                    d: color:#1D3843;font-family:'Poppins',sans-serif;font-weight:500
+                    d: color:#1D3843;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-weight:500
               - type: heading
                 tag: h4
                 text: Bangalore
                 id: c2c54bb
                 css:
                   ' .w-el':
-                    d: color:#516168;font-family:'Poppins',sans-serif;font-size:16px;font-weight:400
+                    d: color:#516168;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:400
       - type: container
         id: 5fde3db
         css:
@@ -982,7 +982,7 @@ sections:
               self:
                 d: text-align:right
               ' .w-el':
-                d: background-color:#FF455B;border-radius:25px 25px 25px 25px
+                d: background-color:#E23C54;border-radius:25px 25px 25px 25px
   - type: container
     id: 7db70eb
     css:
@@ -1034,14 +1034,14 @@ sections:
                 id: 72cf04a
                 css:
                   ' .w-el':
-                    d: color:#1D3843;font-family:'Poppins',sans-serif;font-weight:500
+                    d: color:#1D3843;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-weight:500
               - type: heading
                 tag: h4
                 text: Bangalore
                 id: 7ab7eb8
                 css:
                   ' .w-el':
-                    d: color:#516168;font-family:'Poppins',sans-serif;font-size:16px;font-weight:400
+                    d: color:#516168;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:400
       - type: container
         id: 89e9310
         css:
@@ -1059,7 +1059,7 @@ sections:
               self:
                 d: text-align:right
               ' .w-el':
-                d: background-color:#FF455B;border-radius:25px 25px 25px 25px
+                d: background-color:#E23C54;border-radius:25px 25px 25px 25px
   - type: container
     id: 7d3cb41
     css:
@@ -1111,14 +1111,14 @@ sections:
                 id: 3826eb4
                 css:
                   ' .w-el':
-                    d: color:#1D3843;font-family:'Poppins',sans-serif;font-weight:500
+                    d: color:#1D3843;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-weight:500
               - type: heading
                 tag: h4
                 text: Bangalore
                 id: 6e9fbf1
                 css:
                   ' .w-el':
-                    d: color:#516168;font-family:'Poppins',sans-serif;font-size:16px;font-weight:400
+                    d: color:#516168;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:400
       - type: container
         id: 76f8324
         css:
@@ -1136,7 +1136,7 @@ sections:
               self:
                 d: text-align:right
               ' .w-el':
-                d: background-color:#FF455B;border-radius:25px 25px 25px 25px
+                d: background-color:#E23C54;border-radius:25px 25px 25px 25px
   - type: container
     id: 25b79e8
     css:
@@ -1188,14 +1188,14 @@ sections:
                 id: 47b45d7
                 css:
                   ' .w-el':
-                    d: color:#1D3843;font-family:'Poppins',sans-serif;font-weight:500
+                    d: color:#1D3843;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-weight:500
               - type: heading
                 tag: h4
                 text: Bangalore
                 id: 072a4d2
                 css:
                   ' .w-el':
-                    d: color:#516168;font-family:'Poppins',sans-serif;font-size:16px;font-weight:400
+                    d: color:#516168;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:400
       - type: container
         id: 3274cae
         css:
@@ -1213,7 +1213,7 @@ sections:
               self:
                 d: text-align:right
               ' .w-el':
-                d: background-color:#FF455B;border-radius:25px 25px 25px 25px
+                d: background-color:#E23C54;border-radius:25px 25px 25px 25px
   - type: container
     id: 7ea609d
     css:

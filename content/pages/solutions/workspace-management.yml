@@ -43,7 +43,7 @@ sections:
                 d: margin:0 14px 30px 0
               ' .w-el':
                 d: >-
-                  background-color:#FFFFFF;color:#041D41;font-family:'Poppins',sans-serif;font-size:16px;font-weight:600;border-radius:10px
+                  background-color:#FFFFFF;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:600;border-radius:10px
                   10px 10px 10px
           - type: heading
             tag: h1
@@ -55,7 +55,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 25px 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:48px;font-weight:700;line-height:64px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:48px;font-weight:700;line-height:64px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -63,7 +63,7 @@ sections:
             id: b115396
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:32px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -85,7 +85,7 @@ sections:
                 m: margin:0 8px 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#2EBCF0;color:#F3FBFF;font-family:'Poppins',sans-serif;font-size:18px;font-weight:600;padding:20px
+                  background-color:#2EBCF0;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
                   22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 25px 20px 25px
@@ -104,7 +104,7 @@ sections:
                 m: margin:0 0 6px 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#61CE7000;color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:600;padding:18px
+                  background-color:#61CE7000;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:18px
                   22px 18px 22px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 30px 16px 30px
@@ -157,7 +157,7 @@ sections:
                 d: margin:0 0 0 0;padding:0 0 0 0
                 t: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:42px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -165,7 +165,7 @@ sections:
             id: 2951da9
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -213,7 +213,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:32px;font-weight:700;line-height:48px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:32px;font-weight:700;line-height:48px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -223,7 +223,7 @@ sections:
             id: 9d318bf
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -330,7 +330,7 @@ sections:
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#FF455B;color:#F3FBFF;font-family:'Poppins',sans-serif;font-size:18px;font-weight:600;padding:20px
+                  background-color:#E23C54;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
                   22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:015px 020px 015px 20px
@@ -348,14 +348,14 @@ sections:
         items:
           - type: text
             html: >-
-              <a style="text-decoration: none; color: #ff455b; font-weight: bold;"
+              <a style="text-decoration: none; color: #E23C54; font-weight: bold;"
               href="/workspace/visitor-management-system/">Desk Booking</a> With our workspace management system,
               employees can see in real-time their desk booking status for the days they plan to work from the office, where
               they will be seated, and which colleagues are also coming in on the same day.
             id: 7830ffc
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -416,7 +416,7 @@ sections:
             id: 6b5a15e
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -462,7 +462,7 @@ sections:
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#FFB51F;color:#F3FBFF;font-family:'Poppins',sans-serif;font-size:18px;font-weight:600;padding:20px
+                  background-color:#FFB51F;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
                   22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:015px 020px 015px 20px
@@ -543,7 +543,7 @@ sections:
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#976EE8;color:#F3FBFF;font-family:'Poppins',sans-serif;font-size:18px;font-weight:600;padding:20px
+                  background-color:#976EE8;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
                   22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:015px 020px 015px 20px
@@ -569,7 +569,7 @@ sections:
             id: bd27fe9
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -605,7 +605,7 @@ sections:
                 d: margin:0 0 0 0;padding:0 0 0 0
                 t: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:32px;font-weight:700;line-height:48px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:32px;font-weight:700;line-height:48px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px
           - type: text
@@ -617,7 +617,7 @@ sections:
             id: 0f39237
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -717,13 +717,13 @@ sections:
         items:
           - type: text
             html: >-
-              <p><span style="color: #ff455b;"><strong>Utilize space efficiently</strong></span> Seamlessly manage
+              <p><span style="color: #E23C54;"><strong>Utilize space efficiently</strong></span> Seamlessly manage
               office space and employee demand with NeOffice technology. To avoid negative impacts on operations and
               productivity, match employee demand with office space by offering flexible work arrangements.</p>
             id: a5a100f
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -784,7 +784,7 @@ sections:
             id: beb8314
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -894,7 +894,7 @@ sections:
             id: c1397a8
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':

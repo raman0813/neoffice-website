@@ -45,7 +45,7 @@ sections:
               self:
                 d: text-align:left
               ' .w-el':
-                d: color:#976EE8;font-family:'Poppins',sans-serif;font-size:38px;font-weight:700
+                d: color:#976EE8;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:38px;font-weight:700
                 t: font-size:30px
                 m: font-size:20px
           - type: text
@@ -53,7 +53,7 @@ sections:
             id: 022401c
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:22px;font-weight:500
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:22px;font-weight:500
                 t: font-size:16px
                 m: font-size:12px;line-height:18px
           - type: section
@@ -94,7 +94,7 @@ sections:
                     id: 432d89c
                     css:
                       self:
-                        d: text-align:left;color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500
+                        d: text-align:left;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -135,7 +135,7 @@ sections:
                     id: c308232
                     css:
                       self:
-                        d: text-align:left;color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500
+                        d: text-align:left;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
                         t: font-size:16px
                         m: font-size:14px
       - type: column
@@ -219,7 +219,7 @@ sections:
                 d: text-align:center
                 m: text-align:left
               ' .w-el':
-                d: color:#976EE8;font-family:'Poppins',sans-serif;font-size:25px;font-weight:700
+                d: color:#976EE8;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:25px;font-weight:700
                 t: font-size:30px
                 m: font-size:22px
   - type: container
