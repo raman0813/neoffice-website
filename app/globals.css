@@ -177,3 +177,14 @@ h1, h2, h3 { letter-spacing: -0.015em; text-wrap: balance; }
 /* Homepage hero: product screens as a floating card */
 .e-2e9cb48 img { border-radius: 20px; box-shadow: 0 24px 60px rgba(20,38,63,.18); background: #fff; }
 .e-7867670 .heading-title { font-size: clamp(22px, 3.2vw, 34px) !important; line-height: 1.25 !important; }
+
+/* Sticky demo button, phones only */
+.sticky-demo { display: none; }
+@media (max-width: 767px) {
+  .sticky-demo { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 150; padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px)); background: rgba(255,255,255,.96); box-shadow: 0 -4px 18px rgba(20,38,63,.12); }
+  .sticky-demo a { display: block; text-align: center; background: var(--red); color: #fff; font-weight: 600; padding: 13px; border-radius: 10px; }
+  .sticky-demo a:hover { color: #fff; }
+  .cookie { bottom: 70px; }
+  body { padding-bottom: 66px; }
+  .whatsapp-float { bottom: 82px !important; }
+}

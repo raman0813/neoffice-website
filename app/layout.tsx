@@ -4,6 +4,7 @@ import "@fortawesome/fontawesome-free/css/all.min.css";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer, { PreFooter } from "@/components/Footer";
+import StickyDemo from "@/components/StickyDemo";
 import CookieBanner from "@/components/CookieBanner";
 import { site } from "@/lib/content";
 
@@ -19,6 +20,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-GB">
       <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          "@context": "https://schema.org", "@type": "Organization", name: "NeOffice", url: "https://neoffice.ai/",
+          logo: "https://neoffice.ai/wp-content/uploads/2022/01/logo.png",
+          description: "NeOffice is the workplace OS: employee transport, on-call booking, a cafe management app, seats, visitors and parking on one platform.",
+        }) }} />
         <a className="skip" href="#main">Skip to content</a>
         <Header site={s} />
         <main id="main">{children}</main>
@@ -29,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <i className="fab fa-whatsapp" />
           </a>
         ) : null}
+        <StickyDemo href={s.demoUrl} />
         <CookieBanner title={s.cookie.title} text={s.cookie.text} />
       </body>
     </html>
