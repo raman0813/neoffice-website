@@ -28,7 +28,7 @@ The end-to-end mobility of personnel from point A to point B is automated and st
 
 ## The need of the hour
 
-[Employee transport](/employee-transport/) is now one of the key elements in keeping employees. But transportation costs are high and can cause serious financial issues for any organisation. So how may the expense of employee transport be decreased to save valuable funds? Simply loading more employees into each vehicle is not the answer. The answer to this problem needs to be functional and economical while also giving the workers a sense of security and dependability in their mobility. All of these can be accomplished with the added benefit of cost savings thanks to a strong **employee transport management system**.
+[Employee transport](/employee-transport-management-system/) is now one of the key elements in keeping employees. But transportation costs are high and can cause serious financial issues for any organisation. So how may the expense of employee transport be decreased to save valuable funds? Simply loading more employees into each vehicle is not the answer. The answer to this problem needs to be functional and economical while also giving the workers a sense of security and dependability in their mobility. All of these can be accomplished with the added benefit of cost savings thanks to a strong **employee transport management system**.
 
 ## How To Lower The Cost Of Employee Transportation
 
