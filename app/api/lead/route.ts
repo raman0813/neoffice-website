@@ -21,7 +21,7 @@ export async function POST(req: Request) {
   const ip = (req.headers.get("x-forwarded-for") || "unknown").split(",")[0].trim();
   if (tooMany(ip)) return Response.json({ ok: false, error: "too many requests" }, { status: 429 });
   delete data.secs;
-  const lines = Object.entries(data).map(([k, v]) => `${k}: ${String(v).slice(0, 2000)}`).join("\n");
+  const lines = Object.entries(data).filter(([k, v]) => k !== "company_website" && k !== "secs" && String(v).trim() !== "" && !/^what do you want to solve/i.test(String(v))).map(([k, v]) => `${k}: ${String(v).slice(0, 2000)}`).join("\n");
   try {
     if (process.env.FORM_WEBHOOK_URL) {
       const r = await fetch(process.env.FORM_WEBHOOK_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
