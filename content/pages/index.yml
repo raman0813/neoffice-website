@@ -42,7 +42,9 @@ sections:
                 t: padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 25px 0 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:27px;line-height:30px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -53,7 +55,8 @@ sections:
             css:
               self:
                 d: >-
-                  width:auto;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
+                  width:auto;color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                 t: font-size:14px;line-height:20px
                 m: text-align:left;font-size:12px;line-height:20px
               ' > .wc':
@@ -61,7 +64,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 050px 0 0
           - type: button
-            text: Book a Demo
+            text: Book a 20-minute demo
             link: /schedule-demo/
             size: sm
             id: 79e79be
@@ -74,8 +77,8 @@ sections:
                 m: margin:0 8px 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#E23C54;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                  22px 20px 20px
+                  background-color:#E23C54;color:#F3FBFF;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 25px 20px 25px
           - type: button
@@ -93,8 +96,8 @@ sections:
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#61CE7000;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:18px
-                  22px 18px 22px
+                  background-color:#61CE7000;color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:18px 22px 18px 22px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 30px 16px 30px
       - type: column
@@ -107,9 +110,57 @@ sections:
             d: padding:10px
         items:
           - type: image
-            src: /wp-content/uploads/2022/06/Hybrid-workplace-solution.webp
-            alt: Hybrid-workplace-solution
+            src: /wp-content/uploads/2026/workplace-app-screens.webp
+            alt: NeOffice app screens for seat, parking and visitor booking
             id: 2e9cb48
+  - type: section
+    id: '2528612'
+    css:
+      self:
+        d: background-color:#F4F6FA;padding:34px 24px 26px 24px
+        t: padding:25px 0 5px 0;margin:0 0 0 0
+        m: padding:0 15px 0 15px;margin:25px 0 0 0
+      ' > .row':
+        d: max-width:1140px
+    columns:
+      - type: column
+        id: c19d039
+        css:
+          self:
+            d: width:100%
+            m: width:100%
+          ' > .wrap':
+            d: padding:10px
+            m: '--gap:8px'
+        items:
+          - type: heading
+            tag: h5
+            text: 250,000+ users · 15+ years · ISO 27001 · GDPR
+            id: '7867670'
+            css:
+              self:
+                d: text-align:center
+                m: text-align:left
+              ' > .wc':
+                m: margin:0 0 0 0;padding:0 0 0 0
+              ' .w-el':
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700
+                t: font-size:30px
+                m: font-size:20px;line-height:1.3em
+          - type: text
+            html: <p>Trusted across cities in India and Malaysia, with enterprise-grade security.</p>
+            id: 9c53d24
+            css:
+              self:
+                d: >-
+                  text-align:center;color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:32px
+                t: font-size:18px;line-height:32px
+                m: text-align:left;font-size:12px;line-height:20px
+              ' > .wc':
+                d: margin:0 250px 0 250px
+                t: margin:0 0 0 0;padding:0 50px 0 50px
+                m: margin:0 0 0 0;padding:0 0 0 0
   - type: section
     id: a3e4652
     css:
@@ -143,7 +194,9 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -154,7 +207,8 @@ sections:
             css:
               self:
                 d: >-
-                  text-align:center;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:33px
+                  text-align:center;color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:33px
                 t: font-size:18px;line-height:32px
                 m: text-align:left;font-size:12px;line-height:20px
               ' > .wc':
@@ -200,7 +254,9 @@ sections:
                         d: margin:0 0 0 25px
                         t: margin:0 0 0 0;padding:0 10px 0 10px
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
                         t: font-size:16px
                   - type: text
                     html: >-
@@ -209,12 +265,14 @@ sections:
                     id: ce279ea
                     css:
                       self:
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
                       ' > .wc':
                         d: margin:0 0 0 25px;padding:0 35px 0 0
                         t: margin:0 0 0 0;padding:0 1px 0 10px
                   - type: button
-                    text: Read More
+                    text: Get a transport quote
                     link: /employee-transport-management-system/
                     size: sm
                     icon: fas fa-arrow-right
@@ -225,7 +283,9 @@ sections:
                         d: margin:0 0 25px 25px
                         t: margin:0 0 0 0;padding:0 0 15px 10px
                       ' .w-el':
-                        d: background-color:#43DF94;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
+                        d: >-
+                          background-color:#43DF94;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
               - type: column
                 id: 2c43447
                 css:
@@ -255,7 +315,9 @@ sections:
                         d: margin:0 0 0 25px
                         t: margin:0 0 0 0;padding:0 0 0 10px
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
                         t: font-size:16px
                   - type: text
                     html: >-
@@ -264,12 +326,14 @@ sections:
                     id: 2faae6e
                     css:
                       self:
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
                       ' > .wc':
                         d: margin:0 0 0 25px;padding:0 35px 0 0
                         t: margin:0 0 0 0;padding:0 25px 0 10px
                   - type: button
-                    text: Read More
+                    text: See on-call booking
                     link: /on-demand-travel/
                     size: sm
                     icon: fas fa-arrow-right
@@ -280,7 +344,9 @@ sections:
                         d: margin:0 0 25px 25px
                         t: margin:0 0 0 0;padding:0 0 15px 10px
                       ' .w-el':
-                        d: background-color:#43DF94;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
+                        d: >-
+                          background-color:#43DF94;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
               - type: column
                 id: '3406455'
                 css:
@@ -310,7 +376,9 @@ sections:
                         d: margin:0 0 0 25px
                         t: margin:0 0 0 0;padding:0 0 0 10px
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
                         t: font-size:16px
                   - type: text
                     html: >-
@@ -319,12 +387,14 @@ sections:
                     id: '0705060'
                     css:
                       self:
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
                       ' > .wc':
                         d: margin:0 0 0 25px;padding:0 35px 0 0
                         t: margin:0 0 0 0;padding:0 35px 0 10px
                   - type: button
-                    text: Read More
+                    text: Explore the Cafe App
                     link: /workspace/cafeteria-management-system/
                     size: sm
                     icon: fas fa-arrow-right
@@ -336,7 +406,9 @@ sections:
                         t: margin:0 0 0 0;padding:0 0 0 10px
                         m: padding:0 0 15px 10px
                       ' .w-el':
-                        d: background-color:#43DF94;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
+                        d: >-
+                          background-color:#43DF94;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
   - type: section
     id: 14de624
     css:
@@ -370,7 +442,9 @@ sections:
                 t: padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: image
@@ -380,55 +454,6 @@ sections:
               Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines,
               TravelsWorld, Tredence, Servion
             id: '5257e74'
-  - type: section
-    id: '2528612'
-    css:
-      self:
-        d: background-color:#FFFFFF;padding:66px 66px 66px 66px
-        t: padding:25px 0 5px 0;margin:0 0 0 0
-        m: padding:0 15px 0 15px;margin:25px 0 0 0
-      ' > .row':
-        d: max-width:1140px
-    columns:
-      - type: column
-        id: c19d039
-        css:
-          self:
-            d: width:100%
-            m: width:100%
-          ' > .wrap':
-            d: padding:10px
-            m: '--gap:8px'
-        items:
-          - type: heading
-            tag: h5
-            text: Built for scale
-            id: '7867670'
-            css:
-              self:
-                d: text-align:center
-                m: text-align:left
-              ' > .wc':
-                m: margin:0 0 0 0;padding:0 0 0 0
-              ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700
-                t: font-size:30px
-                m: font-size:20px;line-height:1.3em
-          - type: text
-            html: >-
-              <p>More than 250,000 users served across cities in India, 15+ years of expertise, and a presence in India
-              and Malaysia.</p>
-            id: 9c53d24
-            css:
-              self:
-                d: >-
-                  text-align:center;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:32px
-                t: font-size:18px;line-height:32px
-                m: text-align:left;font-size:12px;line-height:20px
-              ' > .wc':
-                d: margin:0 250px 0 250px
-                t: margin:0 0 0 0;padding:0 50px 0 50px
-                m: margin:0 0 0 0;padding:0 0 0 0
   - type: section
     id: bdf059b
     css:
@@ -491,7 +516,9 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -537,7 +564,9 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -583,7 +612,9 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -629,7 +660,9 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -675,7 +708,9 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -721,7 +756,9 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -767,7 +804,9 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:600
                         t: font-size:16px
                         m: font-size:14px
       - type: column
@@ -826,7 +865,9 @@ sections:
                 t: margin:0 0 0 0;padding:25px 0 0 0
                 m: margin:25px 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
   - type: section
@@ -897,7 +938,9 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:-20px 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: >-
+                          color:#000000;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: font-size:18px;line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -944,7 +987,9 @@ sections:
                         d: margin:0 25px 0 0
                         m: margin:-20px 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: >-
+                          color:#000000;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: line-height:32px
                         m: font-size:12px;line-height:20px
           - type: section
@@ -990,7 +1035,9 @@ sections:
                       ' > .wc':
                         m: margin:-20px 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#000000;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
+                        d: >-
+                          color:#000000;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:33px
                         t: line-height:32px
                         m: font-size:12px;line-height:20px
                   - type: button
@@ -1009,8 +1056,9 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#E23C54;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                          22px 20px 20px
+                          background-color:#E23C54;color:#F3FBFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px
+                          20px
                         t: font-size:14px
                         m: font-size:12px;padding:15px 20px 15px 20px
       - type: column
@@ -1095,7 +1143,9 @@ sections:
                 t: padding:25px 0 25px 0
                 m: margin:0 0 0 0;padding:0 0 25px 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
   - type: section
@@ -1369,7 +1419,8 @@ sections:
                 m: margin:0 0 0 0;padding:0 4px 0 0
               ' .w-el':
                 d: >-
-                  color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px;text-transform:capitalize
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px;text-transform:capitalize
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -1380,7 +1431,8 @@ sections:
             css:
               self:
                 d: >-
-                  width:auto;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:32px
+                  width:auto;color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:32px
                 m: font-size:12px;line-height:20px
               ' > .wc':
                 d: margin:0 0 0 0;padding:0 0 0 0
@@ -1402,8 +1454,8 @@ sections:
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#E23C54;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                  22px 20px 20px
+                  background-color:#E23C54;color:#F3FBFF;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:15px 20px 15px 20px
   - type: section
@@ -1433,7 +1485,9 @@ sections:
               ' > .wc':
                 d: background-color:#FFFFFF;border-radius:15px 15px 15px 15px
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700;line-height:64px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:36px;font-weight:700;line-height:64px
       - type: column
         id: 91cab24
         css:
@@ -1546,7 +1600,9 @@ sections:
                 t: padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
   - type: section

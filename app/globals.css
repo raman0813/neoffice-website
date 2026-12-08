@@ -173,3 +173,7 @@ h4.heading-title { font-size: 22px; } h5.heading-title { font-size: 18px; } h6.h
 .btn-red:hover, .hdr-btns .book:hover, .lead-form button:hover { transform: translateY(-1px); box-shadow: 0 10px 22px rgba(226,60,84,.26); opacity: 1; }
 h1, h2, h3 { letter-spacing: -0.015em; text-wrap: balance; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Homepage hero: product screens as a floating card */
+.e-2e9cb48 img { border-radius: 20px; box-shadow: 0 24px 60px rgba(20,38,63,.18); background: #fff; }
+.e-7867670 .heading-title { font-size: clamp(22px, 3.2vw, 34px) !important; line-height: 1.25 !important; }
