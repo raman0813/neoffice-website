@@ -48,13 +48,15 @@ sections:
           - type: text
             html: >-
               <p><strong>We believe that the best way to help a client to manage their office and support hybrid work is
-              a simple pricing plan.</strong></p><p>In a hybrid work environment, one asset is shared by multiple employees, so to keep the billing simple we offer our products on per asset per month basis so you
+              a simple pricing plan.</strong></p><p>In a hybrid work environment, one asset is shared by multiple
+              employees, so to keep the billing simple we offer our products on per asset per month basis so you
               <strong>pay only for the active desks, parking slot or meeting room, etc.</strong></p>
             id: e01aa59
             css:
               self:
                 d: >-
-                  text-align:center;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
+                  text-align:center;color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
                 m: text-align:center;font-size:16px
               ' > .wc':
                 d: margin:0 180px 0 180px;padding:0 0 0 0
@@ -115,7 +117,9 @@ sections:
                         t: margin:0 0 0 40px;padding:0 0 0 0
                         m: margin:0 0 0 0;padding:20px 0 15px 15px
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                         t: font-size:24px
                         m: font-size:16px
                       ' .il-icon':
@@ -176,7 +180,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -223,7 +229,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -266,7 +274,8 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 10px 0
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF000;color:#2EBCF0;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
+                          background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
                           1px 1px 1px;border-color:#2EBCF0;border-radius:5px 5px 5px 5px;padding:16px 16px 16px 16px
                         t: font-size:14px
                         m: font-size:14px
@@ -283,7 +292,8 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF000;color:#2EBCF0;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
+                          background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
                           1px 1px 1px;border-color:#2EBCF0;border-radius:5px 5px 5px 5px;padding:16px 35px 16px 35px
                         t: font-size:14px
                         m: font-size:14px
@@ -342,7 +352,9 @@ sections:
                         t: margin:0 0 0 40px;padding:0 0 0 0
                         m: margin:0 0 0 0;padding:20px 0 15px 15px
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                         t: font-size:24px
                         m: font-size:16px
                       ' .il-icon':
@@ -397,7 +409,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -441,7 +455,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -485,7 +501,8 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF000;color:#976EE8;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
+                          background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
                           1px 1px 1px;border-color:#976EE8;border-radius:5px 5px 5px 5px;padding:16px 16px 16px 16px
                         t: font-size:14px
                         m: font-size:14px
@@ -504,7 +521,8 @@ sections:
                         m: margin:0 0 0 0;padding:15px 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF000;color:#976EE8;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
+                          background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
                           1px 1px 1px;border-color:#976EE8;border-radius:5px 5px 5px 5px;padding:16px 35px 16px 35px
                         m: font-size:14px
   - type: section
@@ -561,7 +579,9 @@ sections:
                         t: margin:0 0 0 030px;padding:0 0 0 0
                         m: margin:0 0 0 0;padding:20px 0 15px 5px
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                         t: font-size:24px
                         m: font-size:16px
                       ' .il-icon':
@@ -616,7 +636,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -651,7 +673,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -691,7 +715,8 @@ sections:
                         m: margin:0 0 15px 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF000;color:#FFB51F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
+                          background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
                           1px 1px 1px;border-color:#FFB51F;border-radius:5px 5px 5px 5px;padding:16px 16px 16px 16px
                         t: font-size:14px
                   - type: button
@@ -708,7 +733,8 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF000;color:#FFB51F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
+                          background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
                           1px 1px 1px;border-color:#FFB51F;border-radius:5px 5px 5px 5px;padding:16px 35px 16px 35px
                         t: font-size:14px
   - type: section
@@ -765,7 +791,9 @@ sections:
                         t: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0;padding:20px 0 15px 05px
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                         t: font-size:24px
                         m: font-size:16px
                       ' .il-icon':
@@ -811,7 +839,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -846,7 +876,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -886,7 +918,8 @@ sections:
                         m: margin:0 0 0 0;padding:0 6px 0 15px
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF000;color:#976EE8;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
+                          background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
                           1px 1px 1px;border-color:#976EE8;border-radius:5px 5px 5px 5px;padding:16px 16px 16px 16px
                         t: font-size:14px
                         m: line-height:20px;padding:16px 16px 16px 16px
@@ -955,7 +988,9 @@ sections:
                         t: margin:0 0 0 40px;padding:0 0 0 0
                         m: margin:0 0 0 0;padding:20px 0 15px 15px
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                         t: font-size:24px
                         m: font-size:16px
                       ' .il-icon':
@@ -998,7 +1033,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -1040,7 +1077,8 @@ sections:
                         m: margin:0 0 15px 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF000;color:#E23C54;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
+                          background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
                           1px 1px 1px;border-color:#E23C54;border-radius:5px 5px 5px 5px;padding:16px 16px 16px 16px
                         t: font-size:14px;line-height:19px
                   - type: button
@@ -1058,7 +1096,8 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF000;color:#E23C54;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
+                          background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
                           1px 1px 1px;border-color:#E23C54;border-radius:5px 5px 5px 5px;padding:16px 35px 16px 35px
                         t: font-size:14px;line-height:19px
       - type: column
@@ -1107,7 +1146,9 @@ sections:
                         t: margin:0 0 0 40px;padding:0 0 0 0
                         m: margin:0 0 0 0;padding:20px 0 15px 15px
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                         t: font-size:24px
                         m: font-size:16px
                       ' .il-icon':
@@ -1156,7 +1197,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -1215,7 +1258,9 @@ sections:
                         t: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0;padding:20px 0 15px 05px
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                         t: font-size:24px
                         m: font-size:16px
                       ' .il-icon':
@@ -1264,7 +1309,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -1302,7 +1349,9 @@ sections:
                         d: margin:0 0 0 30px;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' li':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:17px;font-weight:500
                         m: font-size:12px
                       ' .il-icon':
                         d: font-size:29px
@@ -1342,7 +1391,8 @@ sections:
                         m: margin:0 0 0 0;padding:0 6px 0 15px
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF000;color:#43DF94;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
+                          background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:700;border-style:solid;border-width:1px
                           1px 1px 1px;border-color:#43DF94;border-radius:5px 5px 5px 5px;padding:16px 16px 16px 16px
                         t: font-size:14px
                         m: line-height:20px;padding:16px 16px 16px 16px
@@ -1461,8 +1511,9 @@ sections:
                         m: margin:0 8px 0 5px;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#E23C54;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                          22px 20px 20px
+                          background-color:#E23C54;color:#F3FBFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px
+                          20px
                         t: font-size:14px
                         m: font-size:12px;padding:20px 25px 20px 25px
                   - type: button
@@ -1480,7 +1531,8 @@ sections:
                         m: margin:0 0 6px 8px;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#61CE7000;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;border-style:solid;border-width:2px
+                          background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;border-style:solid;border-width:2px
                           2px 2px 2px;border-color:#14263F;padding:18px 22px 18px 22px
                         t: font-size:14px
                         m: font-size:12px;padding:20px 25px 16px 25px

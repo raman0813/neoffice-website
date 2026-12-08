@@ -43,8 +43,8 @@ sections:
                 d: margin:0 14px 30px 0
               ' .w-el':
                 d: >-
-                  background-color:#FFFFFF;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:600;border-radius:10px
-                  10px 10px 10px
+                  background-color:#FFFFFF;color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:600;border-radius:10px 10px 10px 10px
           - type: heading
             tag: h1
             text: Make the Most of Your System with easy integrations
@@ -55,7 +55,9 @@ sections:
                 t: padding:0 0 0 0
                 m: margin:0 25px 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:64px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:64px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -65,7 +67,9 @@ sections:
             id: ddfbcbd
             css:
               self:
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -73,7 +77,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 35px 0 0
           - type: button
-            text: Book a Demo
+            text: Book a 20-minute demo
             link: /schedule-demo/
             size: sm
             id: 54919cb
@@ -86,8 +90,8 @@ sections:
                 m: margin:0 8px 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#976EE8;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                  22px 20px 20px
+                  background-color:#E23C54;color:#FFFFFF;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 25px 20px 25px
           - type: button
@@ -105,8 +109,8 @@ sections:
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#61CE7000;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:18px
-                  22px 18px 22px
+                  background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:18px 22px 18px 22px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 30px 16px 30px
       - type: column
@@ -168,7 +172,9 @@ sections:
             id: 2951da9
             css:
               self:
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -239,12 +245,15 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>You can book your space using MS Outlook or Google Calendar through Smart Calendar. Search for a space, check
-              its details and book, then relax as Smart Calendar automatically keeps meeting information up-to-date, even when changes are made.</p>
+              <p>You can book your space using MS Outlook or Google Calendar through Smart Calendar. Search for a space,
+              check its details and book, then relax as Smart Calendar automatically keeps meeting information
+              up-to-date, even when changes are made.</p>
             id: 7830ffc
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -318,7 +327,9 @@ sections:
             id: de3de9e
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -425,12 +436,14 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>Automatically send real-time notifications to employees in case of any updates on communication channels
-              like email, SMS and in-app notifications.</p>
+              <p>Automatically send real-time notifications to employees in case of any updates on communication
+              channels like email, SMS and in-app notifications.</p>
             id: 71efbc3
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -498,11 +511,14 @@ sections:
           - type: text
             html: >-
               <p>Our API (Application Program Interface) can be used to integrate our cloud-based services in a way that
-              will deliver a better workplace experience. Using our software, companies can create their own workflows that suit their specific needs.</p>
+              will deliver a better workplace experience. Using our software, companies can create their own workflows
+              that suit their specific needs.</p>
             id: cb6cfb9
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -604,8 +620,8 @@ sections:
                 m: margin:015px 0 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#976EE8;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                  22px 20px 20px
+                  background-color:#E23C54;color:#FFFFFF;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:015px 020px 015px 20px
       - type: column
@@ -640,7 +656,9 @@ sections:
             id: 7f6fa74
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -683,11 +701,14 @@ sections:
                 m: font-size:20px
           - type: text
             html: >-
-              <p>Our solution powers your workplace with multiple integrations. We can integrate with any cloud-based solution that has an API.</p>
+              <p>Our solution powers your workplace with multiple integrations. We can integrate with any cloud-based
+              solution that has an API.</p>
             id: d5ab1ad
             css:
               self:
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':

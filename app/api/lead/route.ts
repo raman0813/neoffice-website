@@ -2,9 +2,25 @@
 // Set ONE of these in Vercel > Settings > Environment Variables:
 //   FORM_WEBHOOK_URL  - any webhook (Zapier, Make, HubSpot, Google Apps Script...) that should get each lead
 //   RESEND_API_KEY + LEAD_EMAIL_TO - email each lead via resend.com
+// Simple per-server spam limits: 5 enquiries per 10 minutes from one address.
+const hits = new Map<string, number[]>();
+function tooMany(ip: string) {
+  const now = Date.now();
+  const recent = (hits.get(ip) || []).filter((t) => now - t < 10 * 60 * 1000);
+  recent.push(now);
+  hits.set(ip, recent);
+  if (hits.size > 5000) hits.clear();
+  return recent.length > 5;
+}
+
 export async function POST(req: Request) {
   const data = await req.json().catch(() => null);
   if (!data || typeof data !== "object") return Response.json({ ok: false }, { status: 400 });
+  // Spam trap filled in, or the form was submitted within 2 seconds: pretend it worked, send nothing.
+  if (data.company_website || (typeof data.secs === "number" && data.secs < 2)) return Response.json({ ok: true });
+  const ip = (req.headers.get("x-forwarded-for") || "unknown").split(",")[0].trim();
+  if (tooMany(ip)) return Response.json({ ok: false, error: "too many requests" }, { status: 429 });
+  delete data.secs;
   const lines = Object.entries(data).map(([k, v]) => `${k}: ${String(v).slice(0, 2000)}`).join("\n");
   try {
     if (process.env.FORM_WEBHOOK_URL) {

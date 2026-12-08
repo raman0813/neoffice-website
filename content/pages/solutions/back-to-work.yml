@@ -43,8 +43,8 @@ sections:
                 d: margin:0 14px 30px 0
               ' .w-el':
                 d: >-
-                  background-color:#FFFFFF;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:600;border-radius:10px
-                  10px 10px 10px
+                  background-color:#FFFFFF;color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:600;border-radius:10px 10px 10px 10px
           - type: heading
             tag: h1
             text: Back To Work made Simple
@@ -61,14 +61,16 @@ sections:
             id: 225380f
             css:
               self:
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
                 m: font-size:12px;line-height:20px
               ' > .wc':
                 d: margin:8px 0 0 0;padding:0 35px 0 0
                 t: margin:0 0 0 0;padding:0 10px 0 0
                 m: margin:10px 0 0 0;padding:0 30px 0 0
           - type: button
-            text: Book a Demo
+            text: Book a 20-minute demo
             link: /schedule-demo/
             size: sm
             id: 3aaf200
@@ -81,8 +83,8 @@ sections:
                 m: margin:0 8px 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#61CE70;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                  22px 20px 20px
+                  background-color:#E23C54;color:#FFFFFF;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 25px 20px 25px
           - type: button
@@ -100,8 +102,8 @@ sections:
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#61CE7000;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:18px
-                  22px 18px 22px
+                  background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:18px 22px 18px 22px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 30px 16px 30px
       - type: column
@@ -180,19 +182,24 @@ sections:
                         t: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:25px 15px 0 15px
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:50px;font-weight:700;line-height:75px
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:50px;font-weight:700;line-height:75px
                         t: font-size:30px;line-height:40px
                         m: font-size:20px;line-height:25px
                   - type: text
                     html: >-
                       <p>With Workplace Flexibility now becoming the future of work, where employees are given the
-                      flexibility to choose to work from home or from the office, where they can meet &amp; collaborate with their
-                      colleagues or clients. Hence, a workspace management solution can help ensure spaces are socially
-                      distanced and safe thereby giving employees the confidence needed to return to the office.</p>
+                      flexibility to choose to work from home or from the office, where they can meet &amp; collaborate
+                      with their colleagues or clients. Hence, a workspace management solution can help ensure spaces
+                      are socially distanced and safe thereby giving employees the confidence needed to return to the
+                      office.</p>
                     id: 972a521
                     css:
                       self:
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                         t: font-size:15px;line-height:30px
                       ' > .wc':
                         d: margin:0 0 26px 82px;padding:0 120px 0 0
@@ -270,7 +277,9 @@ sections:
             id: 9d318bf
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -349,7 +358,9 @@ sections:
                         d: margin:0 0 0 0
                         m: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
@@ -359,7 +370,9 @@ sections:
                     id: 9d070e4
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':
@@ -416,7 +429,9 @@ sections:
                         d: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
@@ -427,7 +442,9 @@ sections:
                     id: cde0c82
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':
@@ -481,7 +498,9 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
@@ -491,7 +510,9 @@ sections:
                     id: 5b4395a
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':
@@ -516,8 +537,9 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#61CE70;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                          22px 20px 20px
+                          background-color:#E23C54;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px
+                          20px
                         t: font-size:14px
                         m: font-size:12px;padding:015px 020px 015px 20px
   - type: section
@@ -556,11 +578,14 @@ sections:
                 m: font-size:20px
           - type: text
             html: >-
-              <p>Bring employees safely back to work by conducting health surveys and vaccination verifications before they come to the office</p>
+              <p>Bring employees safely back to work by conducting health surveys and vaccination verifications before
+              they come to the office</p>
             id: 4e33c2f
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -638,7 +663,9 @@ sections:
                         t: margin:0 0 0 0;padding:0 0 0 0
                         m: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
@@ -649,7 +676,9 @@ sections:
                     id: 1cd11d6
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':
@@ -706,7 +735,9 @@ sections:
                         t: margin:0 0 0 0;padding:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
@@ -716,7 +747,9 @@ sections:
                     id: 0d362df
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':
@@ -774,18 +807,23 @@ sections:
                         t: margin:0 0 0 0;padding:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
                     html: >-
                       <p>Using the Mobile phone bluetooth, real time alerts can be given to employee of close proximity
                       interactions. These are also captured in an employee interaction network map which enables contact
-                      tracing if any employee becomes covid positive. Employees who have had close interaction with an infected employee can be informed to take precautionary measures.</p>
+                      tracing if any employee becomes covid positive. Employees who have had close interaction with an
+                      infected employee can be informed to take precautionary measures.</p>
                     id: '2034411'
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: text-align:left;font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':
@@ -810,8 +848,9 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#61CE70;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                          22px 20px 20px
+                          background-color:#E23C54;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px
+                          20px
                         t: font-size:14px
                         m: font-size:12px;padding:015px 020px 015px 20px
   - type: section
@@ -853,7 +892,9 @@ sections:
             id: 230f37b
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:20px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -929,7 +970,9 @@ sections:
                         d: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
@@ -940,7 +983,9 @@ sections:
                     id: e0d8f51
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':
@@ -997,7 +1042,9 @@ sections:
                         d: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
@@ -1007,7 +1054,9 @@ sections:
                     id: '3315351'
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':
@@ -1064,7 +1113,9 @@ sections:
                         d: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
@@ -1074,7 +1125,9 @@ sections:
                     id: 4051c90
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':
@@ -1099,8 +1152,9 @@ sections:
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
                         d: >-
-                          background-color:#61CE70;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                          22px 20px 20px
+                          background-color:#E23C54;color:#FFFFFF;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px
+                          20px
                         t: font-size:14px
                         m: font-size:12px;padding:015px 020px 015px 20px
   - type: section
@@ -1144,7 +1198,9 @@ sections:
             id: c3231d8
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -1220,7 +1276,9 @@ sections:
                         d: margin:0 0 0 0
                         m: margin:0 0 0 0;padding:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
@@ -1230,7 +1288,9 @@ sections:
                     id: 1f455db
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':
@@ -1284,7 +1344,9 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
@@ -1292,7 +1354,9 @@ sections:
                     id: 53878a1
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':
@@ -1347,7 +1411,9 @@ sections:
                       ' > .wc':
                         d: margin:0 0 0 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700
                         t: font-size:20px
                         m: font-size:16px
                   - type: text
@@ -1357,7 +1423,9 @@ sections:
                     id: 2d611d0
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                         t: font-size:16px;line-height:30px
                         m: font-size:12px;line-height:18px
                       ' > .wc':

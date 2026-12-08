@@ -1,3 +1,6 @@
+import { readFileSync } from "fs";
+import { join } from "path";
+import { imageSize } from "image-size";
 // Renders page layouts imported from Elementor (content/pages/*.yml).
 // Each node carries its own CSS (desktop / tablet / mobile), collected into one <style> tag.
 import type { Css, Node } from "@/lib/content";
@@ -44,7 +47,15 @@ function Element({ n }: { n: Node }): ReactNode {
     case "section":
       return (
         <section className={`el-section e-${n.id}`} id={n.anchor}>
-          <div className="row">{(n.columns as Node[]).map((c) => <Element key={c.id} n={c} />)}</div>
+          {n.collapse ? (
+            // Long detail sections fold away on the page; the text stays in the HTML for search engines.
+            <details className="el-collapse">
+              <summary>{n.collapse}</summary>
+              <div className="row">{(n.columns as Node[]).map((c) => <Element key={c.id} n={c} />)}</div>
+            </details>
+          ) : (
+            <div className="row">{(n.columns as Node[]).map((c) => <Element key={c.id} n={c} />)}</div>
+          )}
         </section>
       );
     case "column":
@@ -80,6 +91,20 @@ export function Icon({ icon, className }: { icon?: string | { svg: string }; cla
 }
 const html = (s: string) => ({ __html: s });
 
+// Real width/height for local images, so the browser reserves space and the page does not jump while loading.
+const dimCache = new Map<string, { width: number; height: number } | null>();
+function dims(src?: string) {
+  if (!src || !src.startsWith("/") || src.endsWith(".svg")) return undefined;
+  if (dimCache.has(src)) return dimCache.get(src) || undefined;
+  let r: { width: number; height: number } | null = null;
+  try {
+    const d = imageSize(readFileSync(join(process.cwd(), "public", decodeURI(src))));
+    if (d.width && d.height) r = { width: d.width, height: d.height };
+  } catch {}
+  dimCache.set(src, r);
+  return r || undefined;
+}
+
 function Widget({ n }: { n: Node }): ReactNode {
   switch (n.type) {
     case "heading": {
@@ -89,7 +114,7 @@ function Widget({ n }: { n: Node }): ReactNode {
     case "text":
       return <div className="text-editor" dangerouslySetInnerHTML={html(n.html)} />;
     case "image":
-      return <A href={n.link}><img className="w-el" src={n.src} alt={n.alt || ""} loading="lazy" /></A>;
+      return <A href={n.link}><img className="w-el" src={n.src} alt={n.alt || ""} {...dims(n.src)} {...(n.priority ? { loading: "eager" as const, fetchPriority: "high" as const } : { loading: "lazy" as const })} /></A>;
     case "button":
       return (
         <a className={`w-el btn btn-${n.size || "sm"}`} href={n.link} {...(/^https?:/.test(n.link) ? { target: "_blank", rel: "noopener" } : {})}>

@@ -96,7 +96,7 @@ sections:
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#61CE7000;color:#14263F;font-family:'Inter
+                  background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
                   Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:18px 22px 18px 22px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 30px 16px 30px
@@ -113,6 +113,7 @@ sections:
             src: /wp-content/uploads/2026/workplace-app-screens.webp
             alt: NeOffice app screens for seat, parking and visitor booking
             id: 2e9cb48
+            priority: true
   - type: section
     id: '2528612'
     css:
@@ -284,7 +285,7 @@ sections:
                         t: margin:0 0 0 0;padding:0 0 15px 10px
                       ' .w-el':
                         d: >-
-                          background-color:#43DF94;font-family:'Inter
+                          background-color:#E23C54;font-family:'Inter
                           Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
               - type: column
                 id: 2c43447
@@ -345,7 +346,7 @@ sections:
                         t: margin:0 0 0 0;padding:0 0 15px 10px
                       ' .w-el':
                         d: >-
-                          background-color:#43DF94;font-family:'Inter
+                          background-color:#E23C54;font-family:'Inter
                           Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
               - type: column
                 id: '3406455'
@@ -407,7 +408,7 @@ sections:
                         m: padding:0 0 15px 10px
                       ' .w-el':
                         d: >-
-                          background-color:#43DF94;font-family:'Inter
+                          background-color:#E23C54;font-family:'Inter
                           Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
   - type: section
     id: 14de624
@@ -1439,7 +1440,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 15px 0 15px
                 m: margin:0 0 0 0;padding:0 0 0 0
           - type: button
-            text: Book a Demo
+            text: Book a 20-minute demo
             link: /schedule-demo/
             size: sm
             icon: fas fa-arrow-right

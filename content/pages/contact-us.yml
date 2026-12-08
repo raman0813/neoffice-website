@@ -38,7 +38,7 @@ sections:
                 t: width:50%
                 m: width:35%
           - type: heading
-            tag: h2
+            tag: h1
             text: Have Questions?
             id: 1e4d153
             css:
@@ -94,7 +94,9 @@ sections:
                     id: 432d89c
                     css:
                       self:
-                        d: text-align:left;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
+                        d: >-
+                          text-align:left;color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -135,7 +137,9 @@ sections:
                     id: c308232
                     css:
                       self:
-                        d: text-align:left;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
+                        d: >-
+                          text-align:left;color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
                         t: font-size:16px
                         m: font-size:14px
       - type: column
@@ -232,5 +236,8 @@ sections:
     items:
       - type: image
         src: /wp-content/uploads/clients/clients-strip.webp
-        alt: 'Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN, Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines, TravelsWorld, Tredence, Servion'
+        alt: >-
+          Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN,
+          Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines,
+          TravelsWorld, Tredence, Servion
         id: 6cd3729

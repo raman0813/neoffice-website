@@ -117,7 +117,7 @@ sections:
             m: margin:0 0 0 0
         items:
           - type: heading
-            tag: h2
+            tag: h1
             text: Schedule Demo
             id: 1e4d153
             css:
@@ -138,7 +138,8 @@ sections:
                 d: text-align:left
               ' .w-el':
                 d: >-
-                  color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:34px;letter-spacing:-0.2px
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:34px;letter-spacing:-0.2px
                 t: font-size:15px
                 m: font-size:13px;line-height:1.7em;letter-spacing:0.3px
           - type: heading
@@ -150,7 +151,8 @@ sections:
                 d: text-align:left
               ' .w-el':
                 d: >-
-                  color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:34px;letter-spacing:-0.2px
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:34px;letter-spacing:-0.2px
                 t: font-size:15px
                 m: font-size:13px;line-height:1.7em;letter-spacing:0.3px
           - type: image
@@ -204,7 +206,9 @@ sections:
                     id: 432d89c
                     css:
                       self:
-                        d: text-align:left;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
+                        d: >-
+                          text-align:left;color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
                         t: font-size:16px
                         m: font-size:14px
           - type: section
@@ -245,7 +249,9 @@ sections:
                     id: c308232
                     css:
                       self:
-                        d: text-align:left;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
+                        d: >-
+                          text-align:left;color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
                         t: font-size:16px
                         m: font-size:14px
       - type: column
@@ -261,36 +267,40 @@ sections:
         items:
           - type: form
             name: New Form
-            button: Schedule Demo
+            button: Book my demo
             fields:
               - name: name
                 type: text
                 label: ''
-                placeholder: Name
+                placeholder: Your name
                 required: true
               - name: email
                 type: email
                 label: ''
-                placeholder: Official Email
+                placeholder: Work email
+                required: true
+              - name: company
+                type: text
+                label: ''
+                placeholder: Company
                 required: true
               - name: field_e5f4ae6
                 type: tel
                 label: ''
-                placeholder: Contact Number
-                required: true
-              - name: field_b9c8831
-                type: text
-                label: ''
-                placeholder: City
-                required: true
-              - name: field_ce7bf59
-                type: textarea
-                label: Message box
-                placeholder: ''
-              - name: field_57d21e0
-                type: html
+                placeholder: Phone (optional)
+                required: false
+              - name: interest
+                type: select
                 label: ''
                 placeholder: ''
+                required: false
+                options:
+                  - What do you want to solve?
+                  - Employee transport
+                  - On-call booking and airport transfers
+                  - Cafe App
+                  - Seats, meeting rooms, visitors or parking
+                  - Not sure yet
             id: f13f7d2
             css:
               ' > .wc':
@@ -346,5 +356,8 @@ sections:
         items:
           - type: image
             src: /wp-content/uploads/clients/clients-grid.webp
-            alt: 'Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN, Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines, TravelsWorld, Tredence, Servion'
+            alt: >-
+              Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN,
+              Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines,
+              TravelsWorld, Tredence, Servion
             id: c1a0002

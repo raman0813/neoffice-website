@@ -188,3 +188,12 @@ h1, h2, h3 { letter-spacing: -0.015em; text-wrap: balance; }
   body { padding-bottom: 66px; }
   .whatsapp-float { bottom: 82px !important; }
 }
+
+/* Folded detail sections on long product pages */
+.el-collapse { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+.el-collapse > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 22px; margin: 10px 0; background: #fff; border: 1px solid #e3e8ef; border-radius: 12px; font-weight: 600; font-size: 18px; color: var(--navy); }
+.el-collapse > summary::-webkit-details-marker { display: none; }
+.el-collapse > summary::after { content: "+"; font-size: 26px; line-height: 1; color: var(--red); }
+.el-collapse[open] > summary::after { content: "\2212"; }
+.el-collapse > summary:hover { border-color: var(--red); }
+.e-3564fa4 { display: none; } /* demo pages: duplicate logo row under the header */

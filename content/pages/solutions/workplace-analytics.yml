@@ -1,7 +1,8 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
 title: Workplace Analytics & Trends | NeOffice Hybrid Solutions
 description: >-
-  Get insights on how your office space is being used with our workplace analytics & trends. Create a better workplace experience for employees.
+  Get insights on how your office space is being used with our workplace analytics & trends. Create a better workplace
+  experience for employees.
 url: /solutions/workplace-analytics/
 sections:
   - type: section
@@ -42,8 +43,8 @@ sections:
                 d: margin:0 14px 30px 0
               ' .w-el':
                 d: >-
-                  background-color:#FFFFFF;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:600;border-radius:10px
-                  10px 10px 10px
+                  background-color:#FFFFFF;color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:16px;font-weight:600;border-radius:10px 10px 10px 10px
           - type: heading
             tag: h1
             text: Workplace Analytics & Insights
@@ -54,7 +55,9 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 25px 0 0;padding:0 70px 0 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:64px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:64px
                 t: font-size:29px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -67,7 +70,9 @@ sections:
             id: 2015a43
             css:
               self:
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -75,7 +80,7 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 35px 0 0
           - type: button
-            text: Book a Demo
+            text: Book a 20-minute demo
             link: /schedule-demo/
             size: sm
             id: 20ef6f3
@@ -88,8 +93,8 @@ sections:
                 m: margin:0 8px 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#FFB51F;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                  22px 20px 20px
+                  background-color:#E23C54;color:#FFFFFF;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:20px 25px 20px 25px
           - type: button
@@ -107,8 +112,8 @@ sections:
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#61CE7000;color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:18px
-                  22px 18px 22px
+                  background-color:#E23C5400;color:#FFFFFF;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:18px 22px 18px 22px
                 m: font-size:12px;padding:20px 25px 16px 25px
       - type: column
         id: '9486715'
@@ -167,7 +172,9 @@ sections:
             id: 1a537f30
             css:
               self:
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:34px
                 t: font-size:15px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -232,7 +239,9 @@ sections:
                 t: padding:0 30px 0 0
                 m: padding:0 0 0 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700;text-decoration:none
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700;text-decoration:none
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -242,7 +251,9 @@ sections:
             id: 37a453bf
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -303,11 +314,14 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>Get detailed insights into how your desks, rooms &amp; visitor lobbies are being utilized and gather reports on KPIs to devise your own workplace strategy.</p>
+              <p>Get detailed insights into how your desks, rooms &amp; visitor lobbies are being utilized and gather
+              reports on KPIs to devise your own workplace strategy.</p>
             id: 50ceba16
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -375,7 +389,9 @@ sections:
             id: 2d738ce3
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -442,7 +458,9 @@ sections:
             id: 30ddcae6
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -467,8 +485,8 @@ sections:
                 m: margin:0 0 20px 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#FFB51F;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                  22px 20px 20px
+                  background-color:#E23C54;color:#FFFFFF;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:015px 020px 015px 20px
   - type: section
@@ -527,7 +545,9 @@ sections:
               ' > .wc':
                 d: margin:1em 0 0 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700;text-decoration:none
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:26px;font-weight:700;text-decoration:none
                 m: font-size:16px
           - type: text
             html: >-
@@ -536,7 +556,9 @@ sections:
             id: 15a6a0c7
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -601,7 +623,9 @@ sections:
             id: 5ec3b940
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -666,7 +690,9 @@ sections:
             id: 6bdaa716
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
   - type: section
@@ -724,11 +750,14 @@ sections:
           - type: text
             html: >-
               <p>Workplace analytics may help generate a clear image of how workplaces work, how people use them, and
-              which arrangements are more successful than others. These insights can thus be helpful to take long-term planning decisions for the company.</p>
+              which arrangements are more successful than others. These insights can thus be helpful to take long-term
+              planning decisions for the company.</p>
             id: 1f535dc7
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: font-size:12px;line-height:18px
               ' > .wc':
@@ -752,7 +781,7 @@ sections:
                 m: margin:0 0 20px 0;padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#FFB51F;color:#F3FBFF;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px
-                  22px 20px 20px
+                  background-color:#E23C54;color:#FFFFFF;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:600;padding:20px 22px 20px 20px
                 t: font-size:14px
                 m: font-size:12px;padding:015px 020px 015px 20px

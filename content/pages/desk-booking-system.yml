@@ -38,7 +38,9 @@ sections:
                 t: padding:0 0 0 0
                 m: margin:025px 25px 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:45px;font-weight:700;line-height:64px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:45px;font-weight:700;line-height:64px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -46,7 +48,9 @@ sections:
             id: cb8e066
             css:
               self:
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:500;line-height:32px
                 t: font-size:16px;line-height:25px
                 m: font-size:12px;line-height:20px
               ' > .wc':
@@ -91,7 +95,9 @@ sections:
                     id: f58b777
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500;line-height:22px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500;line-height:22px
                         t: font-size:12px;line-height:18px
                         m: font-size:12px
                       ' > .wc':
@@ -126,7 +132,9 @@ sections:
                     id: 4af4ffc
                     css:
                       self:
-                        d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500;line-height:22px
+                        d: >-
+                          color:#1D3444;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500;line-height:22px
                         t: font-size:12px
                         m: font-size:12px
                       ' > .wc':
@@ -211,7 +219,9 @@ sections:
                 t: margin:0 0 0 0;padding:0 0 0 0
                 m: margin:0 0 0 0;padding:0 0 0 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
   - type: section
@@ -233,7 +243,10 @@ sections:
         items:
           - type: image
             src: /wp-content/uploads/clients/clients-grid.webp
-            alt: 'Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN, Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines, TravelsWorld, Tredence, Servion'
+            alt: >-
+              Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN,
+              Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines,
+              TravelsWorld, Tredence, Servion
             id: c1a0002
   - type: section
     id: d0a4ff7
@@ -283,8 +296,9 @@ sections:
                         t: margin:0 0 0 0;padding:0 0 15px 10px
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF0;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500;padding:20px
-                          30px 20px 30px
+                          background-color:#E23C54;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500;padding:20px 30px 20px
+                          30px
   - type: section
     id: e47cc48
     css:
@@ -319,7 +333,9 @@ sections:
                 t: padding:25px 0 25px 0
                 m: margin:0 0 0 0;padding:0 0 25px 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
@@ -330,7 +346,8 @@ sections:
             css:
               self:
                 d: >-
-                  text-align:left;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:33px
+                  text-align:left;color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:33px
                 t: font-size:18px;line-height:32px
                 m: text-align:left;font-size:12px;line-height:20px
               ' > .wc':
@@ -369,8 +386,8 @@ sections:
           - type: icon-box
             title: Visually Interactive Floor Plan
             html: >-
-              Check desk availability at the office location of your choice on our interactive floor plan in the
-              Mobile / Web App.
+              Check desk availability at the office location of your choice on our interactive floor plan in the Mobile
+              / Web App.
             tag: h5
             position: top
             id: 0c34e72
@@ -410,8 +427,8 @@ sections:
           - type: icon-box
             title: Find a  Colleague
             html: >-
-              Need to collaborate with a colleague? Just search where they have booked their seat and block your
-              seat close to them.
+              Need to collaborate with a colleague? Just search where they have booked their seat and block your seat
+              close to them.
             tag: h5
             position: top
             id: b39128a
@@ -492,8 +509,8 @@ sections:
                 m: padding:0 0 0 0
               ' .w-el':
                 d: >-
-                  background-color:#2EBCF0;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500;padding:20px
-                  30px 20px 30px
+                  background-color:#E23C54;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500;padding:20px 30px 20px 30px
       - type: column
         id: 070d9c9
         css:
@@ -517,7 +534,8 @@ sections:
           - type: icon-box
             title: Avoid Ghost Booking
             html: >-
-              Log in to your desk with our QR code scanner. In case of a no-show, the booking is auto-cancelled and the seat goes back for bookings by other users.
+              Log in to your desk with our QR code scanner. In case of a no-show, the booking is auto-cancelled and the
+              seat goes back for bookings by other users.
             tag: h5
             position: top
             id: 3e4068e
@@ -565,17 +583,21 @@ sections:
                 t: padding:25px 0 25px 0
                 m: margin:0 0 0 0;padding:0 0 25px 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p><span style="white-space: pre-wrap;">NeOffice offers you 3 ways to manage your seat inventory planning and booking</span></p>
+              <p><span style="white-space: pre-wrap;">NeOffice offers you 3 ways to manage your seat inventory planning
+              and booking</span></p>
             id: 517fcc6
             css:
               self:
                 d: >-
-                  text-align:left;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:33px
+                  text-align:left;color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:33px
                 t: font-size:18px;line-height:32px
                 m: text-align:left;font-size:12px;line-height:20px
               ' > .wc':
@@ -642,21 +664,26 @@ sections:
                         d: margin:0 0 0 25px
                         t: margin:0 0 0 0;padding:0 10px 0 10px
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
                         t: font-size:16px
                   - type: text
                     html: >-
-                      <p>Your employees can book a hot desk of their choice in a jiffy from our mobile or web app. Three clicks and the booking is done. Check in from the QR code scanner and you are all set for a
+                      <p>Your employees can book a hot desk of their choice in a jiffy from our mobile or web app. Three
+                      clicks and the booking is done. Check in from the QR code scanner and you are all set for a
                       productive day.</p>
                     id: 988141c
                     css:
                       self:
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
                       ' > .wc':
                         d: margin:0 0 0 25px;padding:0 35px 0 0
                         t: margin:0 0 0 0;padding:0 0 0 9px
                   - type: button
-                    text: Read More
+                    text: Book a demo
                     link: '#demo'
                     size: sm
                     icon: fas fa-arrow-right
@@ -667,7 +694,9 @@ sections:
                         d: margin:0 0 25px 25px
                         t: margin:0 0 0 0;padding:0 0 15px 10px
                       ' .w-el':
-                        d: background-color:#43DF94;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
+                        d: >-
+                          background-color:#E23C54;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
               - type: column
                 id: 9f471e3
                 css:
@@ -702,21 +731,26 @@ sections:
                         d: margin:0 0 0 25px
                         t: margin:0 0 0 0;padding:0 0 0 10px
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
                         t: font-size:16px
                   - type: text
                     html: >-
-                      <p>Employees can request a desk for a specific time interval. The workplace team can check availability
-                      and reserve the same. Booking info pops up on the digital pass in the employee app.</p>
+                      <p>Employees can request a desk for a specific time interval. The workplace team can check
+                      availability and reserve the same. Booking info pops up on the digital pass in the employee
+                      app.</p>
                     id: 073ee56
                     css:
                       self:
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
                       ' > .wc':
                         d: margin:0 0 0 25px;padding:0 35px 0 0
                         t: margin:0 0 0 0;padding:0 25px 0 10px
                   - type: button
-                    text: Read More
+                    text: Book a demo
                     link: '#demo'
                     size: sm
                     icon: fas fa-arrow-right
@@ -727,7 +761,9 @@ sections:
                         d: margin:0 0 25px 25px
                         t: margin:0 0 0 0;padding:0 0 15px 10px
                       ' .w-el':
-                        d: background-color:#43DF94;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
+                        d: >-
+                          background-color:#E23C54;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
               - type: column
                 id: 92badf5
                 css:
@@ -762,7 +798,9 @@ sections:
                         d: margin:0 0 0 25px
                         t: margin:0 0 0 0;padding:0 0 0 10px
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:700
                         t: font-size:16px
                   - type: text
                     html: >-
@@ -771,12 +809,14 @@ sections:
                     id: 76e7d41
                     css:
                       self:
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:400;line-height:22px
                       ' > .wc':
                         d: margin:0 0 0 25px;padding:0 35px 0 0
                         t: margin:0 0 0 0;padding:0 30px 0 10px
                   - type: button
-                    text: Read More
+                    text: Book a demo
                     link: '#demo'
                     size: sm
                     icon: fas fa-arrow-right
@@ -788,7 +828,9 @@ sections:
                         t: margin:0 0 0 0;padding:0 0 0 10px
                         m: padding:0 0 15px 10px
                       ' .w-el':
-                        d: background-color:#43DF94;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
+                        d: >-
+                          background-color:#E23C54;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500
   - type: section
     id: 18bea7e
     css:
@@ -822,7 +864,9 @@ sections:
                 t: padding:25px 0 25px 0
                 m: margin:0 0 0 0;padding:0 0 25px 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
   - type: section
@@ -867,7 +911,9 @@ sections:
             id: f055f81
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: text-align:justify;font-size:14px;line-height:18px
               ' > .wc':
@@ -980,7 +1026,9 @@ sections:
             id: 8683a71
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: text-align:justify;font-size:14px;line-height:18px
               ' > .wc':
@@ -1048,11 +1096,14 @@ sections:
           - type: text
             html: >-
               <p>When an employee books a desk, a digital pass gets generated on the app which has all information
-              pertaining to the booking. The employee can reschedule the time or cancel the booking from the office pass section.</p>
+              pertaining to the booking. The employee can reschedule the time or cancel the booking from the office pass
+              section.</p>
             id: 1ec4b4d
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: text-align:justify;font-size:14px;line-height:18px
               ' > .wc':
@@ -1160,11 +1211,16 @@ sections:
                 m: font-size:16px
           - type: text
             html: >-
-              <p>Hybrid work is all about collaboration. Employees can plan their monthly schedule and mark the days they are WFH, WFO, on travel, etc. on the team planner. The team can view each other's schedules and plan in-person or virtual collaboration meetings based on this. Managers can use this tool to review schedules and smart-schedule seats for their team members.</p>
+              <p>Hybrid work is all about collaboration. Employees can plan their monthly schedule and mark the days
+              they are WFH, WFO, on travel, etc. on the team planner. The team can view each other's schedules and plan
+              in-person or virtual collaboration meetings based on this. Managers can use this tool to review schedules
+              and smart-schedule seats for their team members.</p>
             id: '2582e08'
             css:
               self:
-                d: color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:36px
+                d: >-
+                  color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:400;line-height:36px
                 t: font-size:16px;line-height:30px
                 m: text-align:justify;font-size:14px;line-height:18px
               ' > .wc':
@@ -1203,17 +1259,21 @@ sections:
                 t: padding:25px 0 25px 0
                 m: margin:0 0 0 0;padding:0 0 25px 0
               ' .w-el':
-                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                d: >-
+                  color:#14263F;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p>Our solution powers your workplace with multiple integrations. We can integrate with any cloud-based solution that has an API.</p>
+              <p>Our solution powers your workplace with multiple integrations. We can integrate with any cloud-based
+              solution that has an API.</p>
             id: 2e5bc4d
             css:
               self:
                 d: >-
-                  text-align:center;color:#1D3444;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:33px
+                  text-align:center;color:#1D3444;font-family:'Inter
+                  Variable',Inter,system-ui,sans-serif;font-size:18px;font-weight:400;line-height:33px
                 t: font-size:18px;line-height:32px
                 m: text-align:center;font-size:12px;line-height:20px
               ' > .wc':
@@ -1559,7 +1619,9 @@ sections:
                         t: padding:25px 0 25px 0
                         m: margin:0 0 0 0;padding:0 0 25px 0
                       ' .w-el':
-                        d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
+                        d: >-
+                          color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:42px;font-weight:700;line-height:55px
                         t: font-size:30px;line-height:40px
                         m: font-size:20px;line-height:30px
                   - type: button
@@ -1576,5 +1638,6 @@ sections:
                         t: margin:0 0 0 0;padding:0 0 15px 10px
                       ' .w-el':
                         d: >-
-                          background-color:#2EBCF0;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500;padding:20px
-                          30px 20px 30px
+                          background-color:#E23C54;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:14px;font-weight:500;padding:20px 30px 20px
+                          30px
