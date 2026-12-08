@@ -1,5 +1,5 @@
 # Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
-title: On-Demand Corporate Travel Booking | NeOffice
+title: On-Call Booking & Airport Transfers | NeOffice
 description: >-
   NeOffice corporate on-demand booking is a sophisticated and efficient travel management service tailored specifically
   for businesses
@@ -49,7 +49,7 @@ sections:
                 t: font-size:14px
           - type: heading
             tag: h1
-            text: Smart, Seamless, <span style="color:#976EE8";>On-Demand </span> Travel
+            text: On-call booking and <span style="color:#976EE8";>airport transfers</span>
             id: 0a006ef
             css:
               ' > .wc':
@@ -61,7 +61,9 @@ sections:
                 t: font-size:30px;line-height:40px
                 m: font-size:20px;line-height:30px
           - type: text
-            html: <p>Simple Solution for an Effortless On-Call Corporate Travel</p>
+            html: >-
+              <p>Let employees book cabs on call and for airport pickups and drops, on the same platform as your shift
+              transport.</p>
             id: c15c9ff
             css:
               self:

@@ -49,7 +49,7 @@ sections:
                 t: font-size:14px
           - type: heading
             tag: h1
-            text: Employee Transport Management System made safe and easy!
+            text: Employee transport that is safe, compliant and automated
             id: 0a006ef
             css:
               ' > .wc':
@@ -62,8 +62,8 @@ sections:
                 m: font-size:20px;line-height:30px
           - type: text
             html: >-
-              <p>The only Secure at Source Employee Transport Management Solution which has built-in compliance, safety
-              and security norms</p>
+              <p>One dashboard from planning to execution: shift transport, airport transfers and on-call booking, with
+              intelligent routing, live tracking and built-in safety and compliance.</p>
             id: 2e70043
             css:
               self:
@@ -148,8 +148,9 @@ sections:
         items:
           - type: text
             html: >-
-              <p>Managing employee transportation is complex. NeOffice offers an automation solution to simplify
-              operations and ensure a safe and stress-free commute for your employees.</p>
+              <p>Managing employee transportation is complex. NeOffice automates the whole cycle, from policy and demand
+              to routing, allocation, safety, billing and reports, with apps for employees, drivers and supervisors, and
+              NEO AI for instant answers.</p>
             id: 894192c
             css:
               self:
@@ -286,7 +287,8 @@ sections:
                     text: >-
                       Our solution stands out from the rest as it utilizes a unique Business Process Management System
                       (BPMS) architecture. This enables us to configure, customize, and adapt individual depths of
-                      complex functions like:<br><li>Safety<br></li><li>Security<br></li><li>Compliance<br></li><li>Adequate controls</li>
+                      complex functions
+                      like:<br><li>Safety<br></li><li>Security<br></li><li>Compliance<br></li><li>Adequate controls</li>
                     id: 5b81761
                     css:
                       self:
@@ -1274,8 +1276,7 @@ sections:
                 items:
                   - type: heading
                     tag: h6
-                    text: |-
-                      Only Solution with three routing options: Intelligent, Fixed and Mirror Routing
+                    text: 'Only Solution with three routing options: Intelligent, Fixed and Mirror Routing'
                     id: d0d2107
                     css:
                       self:
@@ -2090,7 +2091,8 @@ sections:
                 m: font-size:18px
           - type: text
             html: >-
-              <span style="white-space: pre-wrap;">No more waiting for bill approvals, our solution has an automated billing system. It is completely digitized for a hassle free billing.</span>
+              <span style="white-space: pre-wrap;">No more waiting for bill approvals, our solution has an automated
+              billing system. It is completely digitized for a hassle free billing.</span>
             id: 523276d
             css:
               self:
@@ -2450,7 +2452,8 @@ sections:
                   - type: heading
                     tag: h6
                     text: >-
-                      Communications can be sent by in-app notifications, SMS or email. Clients can send in any of these modes.
+                      Communications can be sent by in-app notifications, SMS or email. Clients can send in any of these
+                      modes.
                     id: 41a81a7
                     css:
                       self:
