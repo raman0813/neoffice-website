@@ -20,6 +20,7 @@ export default function LeadForm({ fields, button, name }: { fields?: Field[]; b
       const r = await fetch("/api/lead/", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ form: name, page: location.pathname, secs: Math.round((Date.now() - t0) / 1000), ...data }) });
       if (!r.ok) throw new Error();
       setState("done");
+      try { window.gtag?.("event", "generate_lead", { form: name || "form" }); } catch {}
       location.href = "/thank-you/";
     } catch { setState("error"); }
   }

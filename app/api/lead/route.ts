@@ -1,7 +1,7 @@
 // Receives the website's contact/demo forms.
 // Set ONE of these in Vercel > Settings > Environment Variables:
 //   FORM_WEBHOOK_URL  - any webhook (Zapier, Make, HubSpot, Google Apps Script...) that should get each lead
-//   RESEND_API_KEY + LEAD_EMAIL_TO - email each lead via resend.com
+//   RESEND_API_KEY - email each lead via resend.com. It goes to LEAD_EMAIL_TO, or raman@neoffice.ai if that is not set.
 // Simple per-server spam limits: 5 enquiries per 10 minutes from one address.
 const hits = new Map<string, number[]>();
 function tooMany(ip: string) {
@@ -26,10 +26,10 @@ export async function POST(req: Request) {
     if (process.env.FORM_WEBHOOK_URL) {
       const r = await fetch(process.env.FORM_WEBHOOK_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
       if (!r.ok) throw new Error(`webhook ${r.status}`);
-    } else if (process.env.RESEND_API_KEY && process.env.LEAD_EMAIL_TO) {
+    } else if (process.env.RESEND_API_KEY) {
       const r = await fetch("https://api.resend.com/emails", {
         method: "POST", headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
-        body: JSON.stringify({ from: process.env.LEAD_EMAIL_FROM || "NeOffice website <onboarding@resend.dev>", to: process.env.LEAD_EMAIL_TO.split(","), subject: `New website enquiry: ${data.form || "form"}`, text: lines }),
+        body: JSON.stringify({ from: process.env.LEAD_EMAIL_FROM || "NeOffice website <onboarding@resend.dev>", to: (process.env.LEAD_EMAIL_TO || "raman@neoffice.ai").split(",").map((x) => x.trim()), subject: `New website enquiry: ${data.form || "form"}`, text: lines }),
       });
       if (!r.ok) throw new Error(`resend ${r.status}`);
     } else {

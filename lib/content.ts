@@ -65,7 +65,7 @@ export type Site = {
   apps: { android: string; ios: string };
   cookie: { title: string; text: string };
   formEndpoint?: string;
-  whatsapp?: string;
+  whatsapp?: string; analyticsId?: string;
 };
 export function site(): Site {
   const read = (f: string) => yaml.load(fs.readFileSync(path.join(CONTENT, "settings", f), "utf8")) as object;

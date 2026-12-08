@@ -456,6 +456,33 @@ sections:
               TravelsWorld, Tredence, Servion
             id: '5257e74'
   - type: section
+    id: rs01
+    css:
+      self:
+        d: background-color:#F4F6FA;padding:50px 0
+        m: padding:30px 0
+      ' > .row':
+        d: max-width:1140px
+    columns:
+      - type: column
+        id: rs02
+        css:
+          self:
+            d: width:100%
+            m: width:100%
+          ' > .wrap':
+            d: padding:10px 20px
+        items:
+          - type: text
+            html: >-
+              <div class="res-band"><h2>Results, not feature lists</h2><p>What NeOffice customers have achieved.</p><div
+              class="res-grid"><a href="/case-studies/"><b>50% to 17%</b><span>transport no-shows at a 2,000+ employee
+              GCC</span></a><a href="/case-studies/"><b>$200,000</b><span>saved every month by a global tax advisory
+              firm</span></a><a href="/case-studies/"><b>$550K</b><span>saved by a global medical devices company across
+              seats, transport and meals</span></a></div><a class="res-link" href="/case-studies/">Read the case studies
+              →</a></div>
+            id: rs03
+  - type: section
     id: bdf059b
     css:
       self:

@@ -4,6 +4,7 @@ import "./fa-lite.css";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer, { PreFooter } from "@/components/Footer";
+import Analytics from "@/components/Analytics";
 import StickyDemo from "@/components/StickyDemo";
 import CookieBanner from "@/components/CookieBanner";
 import { site } from "@/lib/content";
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <i className="fab fa-whatsapp" />
           </a>
         ) : null}
+        {s.analyticsId ? <Analytics id={s.analyticsId} /> : null}
         <StickyDemo href={s.demoUrl} />
         <CookieBanner title={s.cookie.title} text={s.cookie.text} />
       </body>
