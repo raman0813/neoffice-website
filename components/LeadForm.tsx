@@ -9,6 +9,7 @@ export default function LeadForm({ fields, button, name }: { fields?: Field[]; b
   const list: Field[] = fields?.length ? fields : [
     { name: "name", type: "text", placeholder: "Your name", required: true },
     { name: "email", type: "email", placeholder: "Work email", required: true },
+    { name: "message", type: "textarea", placeholder: "Anything else you would like us to know? (optional)" },
   ];
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();

@@ -241,6 +241,11 @@ sections:
                 label: ''
                 placeholder: Company
                 required: true
+              - name: message
+                type: textarea
+                label: ''
+                placeholder: Anything else you would like us to know? (optional)
+                required: false
             id: f13f7d2
             css:
               ' > .wc':

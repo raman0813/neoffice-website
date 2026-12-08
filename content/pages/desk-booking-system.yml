@@ -180,6 +180,11 @@ sections:
                 label: ''
                 placeholder: Work email
                 required: true
+              - name: message
+                type: textarea
+                label: ''
+                placeholder: Anything else you would like us to know? (optional)
+                required: false
             id: 82f0fdf
             css:
               ' > .wc':
