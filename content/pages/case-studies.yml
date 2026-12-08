@@ -1,0 +1,91 @@
+# Page layout imported from WordPress/Elementor. Edit the text fields; leave 'id' and 'css' alone.
+title: Case studies | NeOffice
+description: How NeOffice cut transport no-shows from 50% to 17%, saved $200,000 a month on workspace, and saved $550K for
+  a global medical devices company.
+url: /case-studies/
+sections:
+- type: section
+  id: cs01
+  css:
+    self:
+      d: padding:50px 0 70px 0
+      m: padding:20px 0 40px 0
+    ' > .row':
+      d: max-width:1140px
+  columns:
+  - type: column
+    id: cs02
+    css:
+      self:
+        d: width:100%
+        m: width:100%
+      ' > .wrap':
+        d: padding:10px 20px
+    items:
+    - type: heading
+      tag: h1
+      text: Real results from real workplaces
+      id: cs03
+      css:
+        self:
+          d: text-align:center
+        ' .w-el':
+          d: font-size:40px;font-weight:700
+          m: font-size:28px
+    - type: text
+      html: <p class="cs-lead">Three NeOffice customers, what they were struggling with, and what changed. Customer names
+        are kept private.</p>
+      id: cs04
+    - type: text
+      html: <article class="cs-card"><span class="cs-tag">Hybrid workspace</span><h2>Growing from 200 to 500+ people without
+        more office space</h2><p class="cs-sub">A global tax advisory firm, about $8B in revenue</p><div class="cs-cols"><div><h3>The
+        challenge</h3><p>Sudden growth meant the firm needed 2.5 times the capacity, with no budget for extra real estate.</p><h3>What
+        NeOffice did</h3><ul><li>A hybrid workspace model with a 2:1 seat optimisation ratio, agreed with the business leaders.</li><li>Onsite
+        employees visit on set days, in designated areas, with an approval matrix for exceptions.</li><li>Real-time occupancy
+        tracking and control through the admin dashboard.</li></ul></div><div class="cs-res"><h3>The result</h3><div class="cs-nums"><div><b>$200,000</b><span>saved
+        every month</span></div><div><b>2:1</b><span>seat optimisation ratio</span></div></div><p>Employees kept their satisfaction
+        while the firm grew without taking on more space.</p></div></div></article>
+      id: cs05
+    - type: text
+      html: '<article class="cs-card"><span class="cs-tag">Employee transport</span><h2>Cutting transport no-shows from 50%
+        to 17%</h2><p class="cs-sub">A GCC with 2,000+ employees</p><div class="cs-cols"><div><h3>The challenge</h3><p>With
+        7 inbound and 8 outbound shifts, employees booked cabs and did not use them. Half of all booked seats sat empty.</p><h3>What
+        NeOffice did</h3><ul><li>Bookings limited to one week ahead, instead of one month.</li><li>Cancellation cut-offs:
+        4 hours before pick-ups and 2 hours before drops.</li><li>Auto-cancel: if an employee is absent inbound, the outbound
+        trip is cancelled.</li><li>Bulk cancellation before and after public holidays.</li></ul></div><div class="cs-res"><h3>The
+        result</h3><div class="cs-nums"><div><b>50% to 17%</b><span>no-show rate</span></div><div><b>~$40,000</b><span>saved
+        every month</span></div></div><p>The target is to bring no-shows below 10%.</p></div></div></article>'
+      id: cs06
+    - type: text
+      html: <article class="cs-card"><span class="cs-tag">Seats, transport and cafe</span><h2>Bringing 2,000+ employees back
+        to the office, with savings in three places</h2><p class="cs-sub">A global medical devices company</p><div class="cs-cols"><div><h3>The
+        challenge</h3><p>Seats, cabs and meals are linked, and each one drives cost. The company had to decide which floors
+        to open, how to contract cabs and how to plan meals by headcount.</p><h3>What NeOffice did</h3><ul><li>A team planner
+        so teams come in on coordinated days.</li><li>Seat booking linked to transport booking.</li><li>Meal reservation that
+        cancels automatically when a booking is cancelled.</li></ul></div><div class="cs-res"><h3>The result</h3><div class="cs-nums"><div><b>$400K</b><span>from
+        seat optimisation</span></div><div><b>$100K</b><span>from transport efficiency</span></div><div><b>$50K</b><span>from
+        less meal waste</span></div></div><p>Knowing exactly who comes in, and when, let the company plan seats, cabs and
+        food precisely.</p></div></div></article>
+      id: cs07
+    - type: heading
+      tag: h2
+      text: See what NeOffice could save you
+      id: cs08
+      css:
+        self:
+          d: text-align:center
+        ' .w-el':
+          d: font-size:30px;font-weight:700
+          m: font-size:24px
+    - type: button
+      text: Book a 20-minute demo
+      link: /schedule-demo/
+      size: md
+      id: cs09
+      css:
+        self:
+          d: text-align:center
+        ' > .wc':
+          d: display:flex;justify-content:center
+        ' .w-el':
+          d: background-color:#E23C54;color:#FFFFFF;font-weight:600

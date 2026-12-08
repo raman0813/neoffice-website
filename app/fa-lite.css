@@ -1,0 +1,21 @@
+/* Small icon set: only the 15 icons this site uses (replaces the full Font Awesome, about 270 KB). */
+@font-face{font-family:"FA Lite Solid";font-weight:900;font-display:swap;src:url(/fonts/fa-lite-solid.woff2) format("woff2")}
+@font-face{font-family:"FA Lite Brands";font-weight:400;font-display:swap;src:url(/fonts/fa-lite-brands.woff2) format("woff2")}
+.fas,.fa-solid{font-family:"FA Lite Solid";font-weight:900;font-style:normal}
+.fab,.fa-brands{font-family:"FA Lite Brands";font-weight:400;font-style:normal}
+.fas,.fab,.fa-solid,.fa-brands{display:inline-block;line-height:1;text-rendering:auto;-webkit-font-smoothing:antialiased}
+.fa-arrow-left::before{content:"\f060"}
+.fa-arrow-right::before{content:"\f061"}
+.fa-chevron-down::before{content:"\f078"}
+.fa-envelope::before{content:"\f0e0"}
+.fa-map-marker-alt::before{content:"\f3c5"}
+.fa-phone-alt::before{content:"\f879"}
+.fa-play::before{content:"\f04b"}
+.fa-apple::before{content:"\f179"}
+.fa-facebook-f::before{content:"\f39e"}
+.fa-google-play::before{content:"\f3ab"}
+.fa-instagram::before{content:"\f16d"}
+.fa-linkedin-in::before{content:"\f0e1"}
+.fa-medium::before{content:"\f23a"}
+.fa-twitter::before{content:"\f099"}
+.fa-whatsapp::before{content:"\f232"}

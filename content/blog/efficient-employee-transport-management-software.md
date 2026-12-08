@@ -28,7 +28,7 @@ The end-to-end mobility of personnel from point A to point B is automated and st
 
 ## The need of the hour
 
-[Employee transport](/employee-transport/) is now one of the key elements in keeping employees. But transportation costs are high and can cause serious financial issues for any organisation. So how may the expense of employee transport be decreased to save valuable funds? Simply loading more employees into each vehicle is not the answer. The answer to this problem needs to be functional and economical while also giving the workers a sense of security and dependability in their mobility. All of these can be accomplished with the added benefit of cost savings thanks to a strong **employee transport management system**.
+[Employee transport](/employee-transport-management-system/) is now one of the key elements in keeping employees. But transportation costs are high and can cause serious financial issues for any organisation. So how may the expense of employee transport be decreased to save valuable funds? Simply loading more employees into each vehicle is not the answer. The answer to this problem needs to be functional and economical while also giving the workers a sense of security and dependability in their mobility. All of these can be accomplished with the added benefit of cost savings thanks to a strong **employee transport management system**.
 
 ## How To Lower The Cost Of Employee Transportation
 
@@ -115,4 +115,4 @@ To know more about how NeOffice can help you in automating your employee transpo
 
 The solution comes with 9 features on one single app – Team Planner to manage a collaborative effort for a team, [Seat Scheduling](/workspace/desk-booking-software/), [Meeting room Booking](/workspace/meeting-room-booking-software/), [Hot Desking](/workspace/desk-booking-software/), [Car park Slot Booking](/products/facilities-booking/), [Digital cafeteria](/products/facilities-booking/) to pre-order your meals at work, [Employee commute solution](/employee-transport-management-system/), [Survey forms](/products/survey-forms/). All features are modular, and clients can choose to subscribe to the ones they need.
 
-To know more about the solution, drop us an email at **_sales@neoffice.ai or call us on our helpline +91 93 5377 6558_**
+To know more about the solution, drop us an email at **_sales@neoffice.ai_**

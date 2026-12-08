@@ -21,7 +21,7 @@ export default function Header({ site }: { site: Site }) {
             ))}
           </ul>
           <div className="hdr-btns">
-            <a className="signin" href={site.signInUrl}>Sign in</a>
+            {site.signInUrl ? <a className="signin" href={site.signInUrl}>Sign in</a> : null}
             <a className="book" href={site.demoUrl}>Book Demo</a>
           </div>
         </nav>

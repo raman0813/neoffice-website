@@ -5,25 +5,30 @@ type Field = { name: string; type: string; label?: string; placeholder?: string;
 
 export default function LeadForm({ fields, button, name }: { fields?: Field[]; button?: string; name?: string }) {
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
+  const [t0] = useState(() => Date.now());
   const list: Field[] = fields?.length ? fields : [
-    { name: "name", type: "text", placeholder: "Name", required: true },
-    { name: "email", type: "email", placeholder: "Official Email", required: true },
-    { name: "phone", type: "tel", placeholder: "Contact Number" },
-    { name: "message", type: "textarea", placeholder: "Message" },
+    { name: "name", type: "text", placeholder: "Your name", required: true },
+    { name: "email", type: "email", placeholder: "Work email", required: true },
+    { name: "message", type: "textarea", placeholder: "Anything else you would like us to know? (optional)" },
   ];
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setState("sending");
     const data = Object.fromEntries(new FormData(e.currentTarget).entries());
     try {
-      const r = await fetch("/api/lead/", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ form: name, page: location.pathname, ...data }) });
+      const r = await fetch("/api/lead/", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ form: name, page: location.pathname, secs: Math.round((Date.now() - t0) / 1000), ...data }) });
       if (!r.ok) throw new Error();
       setState("done");
+      try { window.gtag?.("event", "generate_lead", { form: name || "form" }); } catch {}
       location.href = "/thank-you/";
     } catch { setState("error"); }
   }
   return (
     <form className="lead-form" onSubmit={submit}>
+      {/* Spam trap: people never see or fill this; bots usually do. */}
+      <div aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, overflow: "hidden" }}>
+        <label>Leave this empty<input type="text" name="company_website" tabIndex={-1} autoComplete="off" /></label>
+      </div>
       {list.map((f) => {
         if (f.type === "html" || f.type === "hidden" || f.type === "step") return null;
         const id = `f-${name || "form"}-${f.name}`.replace(/\W+/g, "-");

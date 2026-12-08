@@ -49,7 +49,7 @@ export default function Footer({ site }: { site: Site }) {
         <div className="ft-col ft-contact">
           <h5>Contact Us</h5>
           <p>{site.company}</p>
-          {site.phones.map((p) => <p key={p}><a href={`tel:${p.replace(/\s/g, "")}`}><i className="fas fa-phone-alt" /> {p}</a></p>)}
+          {(site.phones || []).map((p) => <p key={p}><a href={`tel:${p.replace(/\s/g, "")}`}><i className="fas fa-phone-alt" /> {p}</a></p>)}
           <p><a href={`mailto:${site.email}`}><i className="fas fa-envelope" /> {site.email}</a></p>
           <p><a href={site.mapUrl} target="_blank" rel="noopener"><i className="fas fa-map-marker-alt" /> {site.address}</a></p>
           <div className="social">{site.social.map((s) => <a key={s.label} href={s.href} aria-label={s.label} target="_blank" rel="noopener"><i className={s.icon} /></a>)}</div>

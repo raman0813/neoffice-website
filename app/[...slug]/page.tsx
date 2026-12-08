@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const url = `/${slug.join("/")}/`;
   const page = getPage(url);
-  if (page) return { title: page.title, description: page.description, alternates: { canonical: url }, openGraph: { title: page.title, description: page.description, url } };
+  if (page) return { title: page.title, description: page.description, alternates: { canonical: url }, openGraph: { title: page.title, description: page.description, url, images: ["/og-default.png"] } };
   const post = slug.length === 1 ? getPost(slug[0]) : undefined;
   if (!post) return {};
   return {

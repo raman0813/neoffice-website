@@ -24,6 +24,7 @@ nav:
   - label: Resources
     href: /blogs/
     children:
+      - { label: Case Studies, href: /case-studies/ }
       - { label: Blogs, href: /blogs/ }
       - { label: About Us, href: /about-us/ }
       - { label: Join Us, href: "/about-us/#joinourteam" }
@@ -54,6 +55,7 @@ footer:
       - { label: Integrations, href: /solutions/integrations/ }
   - title: Resources
     links:
+      - { label: Case Studies, href: /case-studies/ }
       - { label: Blogs, href: /blogs/ }
       - { label: About Us, href: /about-us/ }
       - { label: Contact Us, href: /contact-us/ }

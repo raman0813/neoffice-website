@@ -23,6 +23,10 @@ const redirects: [string, string][] = [
 const nextConfig: NextConfig = {
   trailingSlash: true,
   poweredByHeader: false,
+  // The temporary *.vercel.app addresses must not be indexed by Google; neoffice.ai itself is unaffected.
+  async headers() {
+    return [{ source: "/:path*", has: [{ type: "host", value: "(?<h>.*\\.vercel\\.app)" }], headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }];
+  },
   async redirects() {
     return redirects.map(([source, destination]) => ({ source, destination, permanent: true }));
   },

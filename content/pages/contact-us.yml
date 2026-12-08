@@ -38,14 +38,14 @@ sections:
                 t: width:50%
                 m: width:35%
           - type: heading
-            tag: h2
+            tag: h1
             text: Have Questions?
             id: 1e4d153
             css:
               self:
                 d: text-align:left
               ' .w-el':
-                d: color:#976EE8;font-family:'Poppins',sans-serif;font-size:38px;font-weight:700
+                d: color:#976EE8;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:38px;font-weight:700
                 t: font-size:30px
                 m: font-size:20px
           - type: text
@@ -53,50 +53,9 @@ sections:
             id: 022401c
             css:
               self:
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:22px;font-weight:500
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:22px;font-weight:500
                 t: font-size:16px
                 m: font-size:12px;line-height:18px
-          - type: section
-            id: d591102
-            css:
-              ' > .row':
-                d: max-width:1140px
-            columns:
-              - type: column
-                id: 878cbb8
-                css:
-                  self:
-                    d: width:7.816%
-                    m: width:100%
-                  ' > .wrap':
-                    d: padding:10px;padding:0 0 0 0;margin:0 0 0 0;align-content:center
-                items:
-                  - type: image
-                    src: /wp-content/uploads/2022/03/call.png
-                    alt: ''
-                    id: 91b3c38
-                    css:
-                      self:
-                        d: text-align:left
-                      ' > .wc':
-                        d: margin:0 0 0 0;padding:0 0 0 0
-              - type: column
-                id: 32ef964
-                css:
-                  self:
-                    d: width:92.184%
-                    m: width:100%
-                  ' > .wrap':
-                    d: padding:10px;padding:0 0 0 0;margin:0 0 0 0
-                items:
-                  - type: text
-                    html: <p>+91 93 5377 6558</p><p>+91 80 7330 2920</p>
-                    id: 432d89c
-                    css:
-                      self:
-                        d: text-align:left;color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500
-                        t: font-size:16px
-                        m: font-size:14px
           - type: section
             id: a536ef9
             css:
@@ -135,7 +94,9 @@ sections:
                     id: c308232
                     css:
                       self:
-                        d: text-align:left;color:#041D41;font-family:'Poppins',sans-serif;font-size:20px;font-weight:500
+                        d: >-
+                          text-align:left;color:#14263F;font-family:'Inter
+                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
                         t: font-size:16px
                         m: font-size:14px
       - type: column
@@ -156,35 +117,18 @@ sections:
               - name: name
                 type: text
                 label: ''
-                placeholder: Name
+                placeholder: Your name
                 required: true
               - name: email
                 type: email
                 label: ''
-                placeholder: Official Email
+                placeholder: Work email
                 required: true
-              - name: field_e5f4ae6
-                type: tel
-                label: ''
-                placeholder: Contact Number
-                required: true
-              - name: field_a5e2b05
-                type: text
-                label: ''
-                placeholder: City
-                required: true
-              - name: field_ce7bf59
+              - name: message
                 type: textarea
-                label: Message box
-                placeholder: ''
-              - name: field_57d21e0
-                type: html
                 label: ''
-                placeholder: ''
-              - name: field_2d9750a
-                type: recaptcha_v3
-                label: ''
-                placeholder: ''
+                placeholder: Anything else you would like us to know? (optional)
+                required: false
             id: f13f7d2
             css:
               ' > .wc':
@@ -219,7 +163,7 @@ sections:
                 d: text-align:center
                 m: text-align:left
               ' .w-el':
-                d: color:#976EE8;font-family:'Poppins',sans-serif;font-size:25px;font-weight:700
+                d: color:#976EE8;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:25px;font-weight:700
                 t: font-size:30px
                 m: font-size:22px
   - type: container
@@ -232,5 +176,8 @@ sections:
     items:
       - type: image
         src: /wp-content/uploads/clients/clients-strip.webp
-        alt: 'Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN, Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines, TravelsWorld, Tredence, Servion'
+        alt: >-
+          Our customers: Rockwell Automation, Safran, Tata, Molex, Allianz, GE HealthCare, ScribeEMR, Siemens, ACN,
+          Alcon, Aditya Birla Grasim, Geodis, Mahindra Logistics, SmartShip Logistics, Sarjak Container Lines,
+          TravelsWorld, Tredence, Servion
         id: 6cd3729

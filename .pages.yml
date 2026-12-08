@@ -49,11 +49,12 @@ content:
     path: content/settings/contact.yml
     fields:
       - { name: name, label: Brand name, type: string }
-      - { name: signInUrl, label: Sign in link, type: string }
+      - { name: signInUrl, label: Sign in link (empty hides the Sign in button), type: string }
       - { name: demoUrl, label: Book Demo link, type: string }
       - { name: calendlyUrl, label: Calendly link, type: string }
       - { name: email, label: Sales email, type: string }
       - { name: whatsapp, label: WhatsApp Business number (digits with country code; empty hides the button), type: string }
+      - { name: analyticsId, label: Google Analytics Measurement ID (looks like G-ABC123XYZ; empty switches analytics off), type: string }
       - { name: phones, label: Phone numbers, type: string, list: true }
       - { name: address, label: Address, type: text }
       - { name: mapUrl, label: Map link, type: string }

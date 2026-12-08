@@ -31,7 +31,7 @@ sections:
             id: 621832d
             css:
               ' .w-el':
-                d: color:#041D41;font-family:'Poppins',sans-serif;font-size:40px;font-weight:700
+                d: color:#14263F;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:40px;font-weight:700
                 t: font-size:30px
                 m: font-size:30px;line-height:40px
   - type: section
@@ -61,7 +61,7 @@ sections:
             id: 033277d
             css:
               ' .w-el':
-                d: color:#A1ABBC;font-family:'Poppins',sans-serif;font-size:24px;font-weight:600
+                d: color:#A1ABBC;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                 m: font-size:20px
           - type: accordion
             items:
@@ -92,7 +92,7 @@ sections:
                   easily installed on desktop or mobile. Our team will work with you to understand your unique
                   requirements so you can get started without any difficulty.</p>
               - title: How do I get in touch with the team?
-                html: <p>Email us at <a href="mailto:sales@neoffice.ai">sales@neoffice.ai</a>, call +91 93 5377 6558, or <a href="/schedule-demo/">book a demo</a> and we will get back to you at the earliest.</p>
+                html: <p>Email us at <a href="mailto:sales@neoffice.ai">sales@neoffice.ai</a>, or <a href="/schedule-demo/">book a demo</a> and we will get back to you at the earliest.</p>
             id: 735b170
   - type: section
     id: ce483c3
@@ -121,7 +121,7 @@ sections:
             id: 464cab7
             css:
               ' .w-el':
-                d: color:#A1ABBC;font-family:'Poppins',sans-serif;font-size:24px;font-weight:600
+                d: color:#A1ABBC;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                 m: font-size:20px
           - type: accordion
             items:
@@ -190,7 +190,7 @@ sections:
             id: '1021879'
             css:
               ' .w-el':
-                d: color:#A1ABBC;font-family:'Poppins',sans-serif;font-size:24px;font-weight:600
+                d: color:#A1ABBC;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                 m: font-size:20px
           - type: accordion
             items:
@@ -242,7 +242,7 @@ sections:
             id: cb3a5f6
             css:
               ' .w-el':
-                d: color:#A1ABBC;font-family:'Poppins',sans-serif;font-size:24px;font-weight:600
+                d: color:#A1ABBC;font-family:'Inter Variable',Inter,system-ui,sans-serif;font-size:24px;font-weight:600
                 m: font-size:20px
           - type: accordion
             items:
