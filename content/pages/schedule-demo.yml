@@ -241,23 +241,6 @@ sections:
                 label: ''
                 placeholder: Company
                 required: true
-              - name: field_e5f4ae6
-                type: tel
-                label: ''
-                placeholder: Phone (optional)
-                required: false
-              - name: interest
-                type: select
-                label: ''
-                placeholder: ''
-                required: false
-                options:
-                  - What do you want to solve?
-                  - Employee transport
-                  - On-call booking and airport transfers
-                  - Cafe App
-                  - Seats, meeting rooms, visitors or parking
-                  - Not sure yet
             id: f13f7d2
             css:
               ' > .wc':

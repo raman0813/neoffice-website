@@ -117,35 +117,18 @@ sections:
               - name: name
                 type: text
                 label: ''
-                placeholder: Name
+                placeholder: Your name
                 required: true
               - name: email
                 type: email
                 label: ''
-                placeholder: Official Email
+                placeholder: Work email
                 required: true
-              - name: field_e5f4ae6
-                type: tel
-                label: ''
-                placeholder: Contact Number
-                required: true
-              - name: field_a5e2b05
-                type: text
-                label: ''
-                placeholder: City
-                required: true
-              - name: field_ce7bf59
+              - name: message
                 type: textarea
-                label: Message box
-                placeholder: ''
-              - name: field_57d21e0
-                type: html
                 label: ''
-                placeholder: ''
-              - name: field_2d9750a
-                type: recaptcha_v3
-                label: ''
-                placeholder: ''
+                placeholder: How can we help? (optional)
+                required: false
             id: f13f7d2
             css:
               ' > .wc':

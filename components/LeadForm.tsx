@@ -7,10 +7,8 @@ export default function LeadForm({ fields, button, name }: { fields?: Field[]; b
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [t0] = useState(() => Date.now());
   const list: Field[] = fields?.length ? fields : [
-    { name: "name", type: "text", placeholder: "Name", required: true },
-    { name: "email", type: "email", placeholder: "Official Email", required: true },
-    { name: "phone", type: "tel", placeholder: "Contact Number" },
-    { name: "message", type: "textarea", placeholder: "Message" },
+    { name: "name", type: "text", placeholder: "Your name", required: true },
+    { name: "email", type: "email", placeholder: "Work email", required: true },
   ];
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();

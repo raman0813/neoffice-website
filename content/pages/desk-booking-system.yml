@@ -168,21 +168,17 @@ sections:
                 t: font-size:18px
           - type: form
             name: New Form
-            button: Schedule a Demo
+            button: Book my demo
             fields:
               - name: name
                 type: text
-                label: Company Name
-                placeholder: Name
+                label: ''
+                placeholder: Your name
+                required: true
               - name: email
                 type: email
-                label: Email Id
-                placeholder: Email
-                required: true
-              - name: field_8e4d9df
-                type: tel
-                label: Phone Number
-                placeholder: Phone Number
+                label: ''
+                placeholder: Work email
                 required: true
             id: 82f0fdf
             css:

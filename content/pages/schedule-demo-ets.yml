@@ -224,40 +224,23 @@ sections:
         items:
           - type: form
             name: New Form
-            button: Schedule Demo
+            button: Book my demo
             fields:
               - name: name
                 type: text
                 label: ''
-                placeholder: Name
+                placeholder: Your name
                 required: true
               - name: email
                 type: email
                 label: ''
-                placeholder: Email ID
+                placeholder: Work email
                 required: true
-              - name: field_e5f4ae6
-                type: tel
-                label: ''
-                placeholder: Contact Number
-                required: true
-              - name: field_b9c8831
+              - name: company
                 type: text
                 label: ''
-                placeholder: Company Name
+                placeholder: Company
                 required: true
-              - name: field_ce7bf59
-                type: textarea
-                label: Message box
-                placeholder: ''
-              - name: field_57d21e0
-                type: html
-                label: ''
-                placeholder: ''
-              - name: field_2d9750a
-                type: recaptcha_v3
-                label: ''
-                placeholder: ''
             id: f13f7d2
             css:
               ' > .wc':
