@@ -10,9 +10,7 @@ email: sales@neoffice.ai
 whatsapp: ''
 # Google Analytics 4 Measurement ID (looks like G-ABC123XYZ). Leave empty to switch analytics off.
 analyticsId: ''
-phones:
-  - +91 93 5377 6558
-  - +91 80 7330 2920
+phones: []
 address: 6, 1st Floor, MLA Layout, RT Nagar, Bengaluru, Karnataka 560032
 mapUrl: https://share.google/8ClktSRaCj6aieJYS
 isoText: We are an ISO 27001 company

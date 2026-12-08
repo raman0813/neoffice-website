@@ -57,49 +57,6 @@ sections:
                 t: font-size:16px
                 m: font-size:12px;line-height:18px
           - type: section
-            id: d591102
-            css:
-              ' > .row':
-                d: max-width:1140px
-            columns:
-              - type: column
-                id: 878cbb8
-                css:
-                  self:
-                    d: width:7.816%
-                    m: width:100%
-                  ' > .wrap':
-                    d: padding:10px;padding:0 0 0 0;margin:0 0 0 0;align-content:center
-                items:
-                  - type: image
-                    src: /wp-content/uploads/2022/03/call.png
-                    alt: ''
-                    id: 91b3c38
-                    css:
-                      self:
-                        d: text-align:left
-                      ' > .wc':
-                        d: margin:0 0 0 0;padding:0 0 0 0
-              - type: column
-                id: 32ef964
-                css:
-                  self:
-                    d: width:92.184%
-                    m: width:100%
-                  ' > .wrap':
-                    d: padding:10px;padding:0 0 0 0;margin:0 0 0 0
-                items:
-                  - type: text
-                    html: <p>+91 93 5377 6558</p><p>+91 80 7330 2920</p>
-                    id: 432d89c
-                    css:
-                      self:
-                        d: >-
-                          text-align:left;color:#14263F;font-family:'Inter
-                          Variable',Inter,system-ui,sans-serif;font-size:20px;font-weight:500
-                        t: font-size:16px
-                        m: font-size:14px
-          - type: section
             id: a536ef9
             css:
               ' > .row':
