@@ -58,7 +58,7 @@ export const getPost = (slug: string) => allPosts().find((p) => p.slug === slug)
 
 export type NavLink = { label: string; href: string; children?: NavLink[] };
 export type Site = {
-  name: string; signInUrl: string; demoUrl: string; calendlyUrl: string; company: string;
+  name: string; signInUrl?: string; demoUrl: string; calendlyUrl: string; company: string;
   phones: string[]; email: string; address: string; mapUrl: string; isoText: string;
   nav: NavLink[]; footer: { title: string; links: NavLink[] }[];
   social: { label: string; icon: string; href: string }[];

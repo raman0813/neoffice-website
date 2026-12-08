@@ -49,7 +49,7 @@ content:
     path: content/settings/contact.yml
     fields:
       - { name: name, label: Brand name, type: string }
-      - { name: signInUrl, label: Sign in link, type: string }
+      - { name: signInUrl, label: Sign in link (empty hides the Sign in button), type: string }
       - { name: demoUrl, label: Book Demo link, type: string }
       - { name: calendlyUrl, label: Calendly link, type: string }
       - { name: email, label: Sales email, type: string }
